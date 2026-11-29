@@ -15499,12 +15499,14 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Tonico facial bloom mist repair de la marca Bloomshell. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bloomshell/skin care/bloomshell-crema-bloomrepair.webp",
+    "description": "Bloom Repair Mist combina péptidos y extractos botánicos en una fórmula ligera que hidrata y mejora visiblemente la apariencia de la piel. Refresca al instante, deja el rostro suave y luminoso, y es perfecta antes o después del maquillaje.",
+    "benefits": "Fórmula ligera con péptidos y extractos botánicos (Centella asiática, Ácido hialurónico, Hamamelis, Lavanda y Manzanilla). Hidrata profundamente, refresca al instante y aporta luminosidad natural.",
+    "howToUse": "Rociar suavemente sobre el rostro limpio a una distancia de 15-20 cm antes de tu rutina de cuidado facial o después del maquillaje para refrescar e hidratar la piel en cualquier momento del día.",
+    "mainImage": "/catalogo-img/Bloomshell/skin care/bloomshell - tonico facial - bloom repair mist.webp",
     "images": [
-      "/catalogo-img/Bloomshell/skin care/bloomshell-crema-bloomrepair.webp"
+      "/catalogo-img/Bloomshell/skin care/bloomshell - tonico facial - bloom repair mist.webp",
+      "/catalogo-img/Bloomshell/skin care/bloomshell - tonico facial - bloom repair mist detalle.webp",
+      "/catalogo-img/Bloomshell/skin care/bloomshell - tonico facial - bloom repair mist ingredientes.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
