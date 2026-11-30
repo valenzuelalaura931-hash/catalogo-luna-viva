@@ -1064,12 +1064,14 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Shampoo de leche y proteinas de la marca Click Hair. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "description": "El Shampoo de Leche & Proteínas de Click Hair es el primer paso de la rutina de reparación intensiva para cabello muy dañado, quebradizo y poroso. Limpia suavemente mientras empieza a repararlo desde la raíz, gracias a su avanzada fórmula con leche, péptidos, aminoácidos y ceramidas desarrollada con tecnología capilar coreana.\n\nSi tu cabello está maltratado por procesos químicos o térmicos, aquí comienza su rescate: fibra limpia, suave, elástica y lista para recibir los siguientes pasos del tratamiento.\n\nBeneficios y características:\n- Limpia suavemente mientras repara: elimina impurezas sin agredir la fibra capilar.\n- Activa el rescate desde la raíz: inicia la restauración estructural desde el primer lavado.\n- Prepara la fibra: maximiza la absorción de nutrientes para los siguientes pasos.\n- Tecnología coreana: enriquecido con leche, péptidos, aminoácidos y ceramidas.\n- Apto para todo tipo de cabello (seco, mixto o graso).\n\nModo de uso:\nAplica sobre el cabello húmedo, masajea el cuero cabelludo hasta formar una espuma cremosa y enjuaga con abundante agua. Repite si es necesario. Para mejores resultados, continúa la rutina con el Acondicionador de Leche & Proteínas y la Mascarilla + Booster de Proteínas.",
+    "benefits": "Reparación intensiva con tecnología coreana, leche, péptidos, aminoácidos y ceramidas. Limpia suavemente y restaura cabellos porosos y quebradizos.",
+    "howToUse": "Aplica sobre cabello húmedo, masajea hasta crear espuma y enjuaga con abundante agua. Repite si es necesario.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - shampoo - leche y proteinas splash.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Click Hair/capilar/click hair - shampoo - leche y proteinas splash.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - shampoo - leche y proteinas textura.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - shampoo - leche y proteinas rutina.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
