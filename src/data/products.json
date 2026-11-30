@@ -681,17 +681,18 @@
     "name": "Shampoo de aji",
     "brand": "Click Hair",
     "category": "Capilar",
-    "subcategory": "Capilar",
+    "subcategory": "Shampoo",
     "price": 45900,
     "stock": 6,
     "available": true,
     "isOut": false,
-    "description": "Shampoo de aji de la marca Click Hair. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "description": "Equilibra la salud de tu cabello con ingredientes naturales como el ají, borojó, arroz, limón y células madres, mejorando procesos de crecimiento, detención de la caída, aportando brillo y neutralizando tu tipo de cabello sea graso o seco.\n\nBeneficios:\n- Acelera el crecimiento y detiene la caída.\n- Aporta brillo intenso y suavidad.\n- Control de grasa.\n- Libre de sal y parabenos.\n- No modifica cabellos tinturados o con procesos químicos.",
+    "benefits": "Acelera el crecimiento, detiene la caída, control de grasa, aporta brillo y suavidad. Libre de sal y parabenos.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - shampoo - aji con ajies.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Click Hair/capilar/click hair - shampoo - aji con ajies.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - shampoo - aji textura goteo.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
