@@ -1039,12 +1039,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Tonico capilar de aji de la marca Click Hair. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "description": "El Tónico Capilar de Ají de Click Hair ofrece crecimiento acelerado (hasta 3 meses en 1), actuando directamente sobre el cuero cabelludo para ayudar a frenar la caída, estimular el crecimiento y fortalecer el folículo desde la raíz.\n\nSu fórmula con extracto de ají, café y menta revitaliza la raíz y potencia el crecimiento capilar.\n\nNota: ¡Nueva presentación, pero con la misma formulación efectiva! Puede llegarte la presentación nueva o la anterior, hasta agotar existencias.\n\nBeneficios:\n- Estimula el crecimiento acelerado (3 meses en 1).\n- Ayuda a frenar la caída y fortalece el folículo capilar.\n- Con extracto de ají, café y menta para revitalizar la raíz.\n- No deja sensación grasosa y no requiere enjuague.\n\nModo de uso:\nAplícalo diariamente en la mañana y en la noche únicamente sobre el cuero cabelludo, realizando masajes suaves con la yema de los dedos durante 1 minuto. Evita la exposición directa al sol inmediatamente después de aplicarlo. No requiere enjuague.",
+    "benefits": "Crecimiento intensivo hasta 3 meses en 1, frena la caída y fortalece el folículo con ají, café y menta. No requiere enjuague.",
+    "howToUse": "Aplica mañana y noche sobre el cuero cabelludo y masajea suavemente durante 1 minuto. Evita el sol tras la aplicación. No enjuagar.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - tonico - aji nueva presentacion.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Click Hair/capilar/click hair - tonico - aji nueva presentacion.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - tonico - aji modo de uso.jpg"
     ],
     "lunaRecommends": false,
     "isNew": false,
