@@ -787,12 +787,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Mascarilla de miel de la marca Click Hair. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "description": "La Mascarilla de Miel Brillo Intenso de Click Hair es un tratamiento intensivo para devolver el brillo, la suavidad y la hidratación al cabello seco, opaco o tratado químicamente. Su fórmula con miel de abejas natural potencia la luminosidad y deja el cabello ultra suave, hidratado y con un brillo intenso.\n\nBeneficios y características:\n- Brillo intenso: Devuelve la luminosidad al cabello.\n- Suavidad extrema: Deja el cabello ultra suave.\n- Hidratación: Mantiene el cabello hidratado.\n- Reposición de aminoácidos y alta concentración de vitaminas.\n- Sella la cutícula capilar y controla el frizz.",
+    "benefits": "Tratamiento intensivo con miel de abejas natural. Devuelve la luminosidad, sella la cutícula, aporta suavidad extrema y controla el frizz.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - mascarilla - miel con panal y rosa.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Click Hair/capilar/click hair - mascarilla - miel con panal y rosa.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - mascarilla - miel infografia.webp"
     ],
     "lunaRecommends": true,
     "isNew": true,
