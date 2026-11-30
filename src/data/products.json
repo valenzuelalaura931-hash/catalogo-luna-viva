@@ -731,17 +731,18 @@
     "name": "Shampoo de miel",
     "brand": "Click Hair",
     "category": "Capilar",
-    "subcategory": "Capilar",
+    "subcategory": "Shampoo",
     "price": 45900,
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Shampoo de miel de la marca Click Hair. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "description": "El Shampoo de Miel Brillo Intenso Click Hair es un limpiador de espuma lujosa y suave que va mucho más allá de limpiar: su fórmula con Miel de Abejas, Aceite de Argán, Aminoácidos y Aloe Vera nutre profundamente la fibra capilar desde la raíz, devuelve el brillo natural perdido, sella las cutículas y deja una suavidad aterciopelada incomparable desde la primera lavada. Ideal para cabello seco, maltratado y tratado químicamente — sin sal ni parabenos.\n\nLo que hace por tu cabello:\n- Brillo intenso desde la primera aplicación: sella cutículas y devuelve la luminosidad.\n- Hidratación y nutrición profunda: limpia sin resecar ni generar sensación de tirantez.\n- Restaura y reduce daños: repara la fibra capilar maltratada por calor y químicos.\n- Espuma lujosa y suave que respeta los tratamientos químicos.\n- Alta concentración de vitaminas que devuelven vitalidad al cabello opaco.\n- Nutre el folículo piloso y mantiene el cuero cabelludo sano.\n- Suavidad aterciopelada y cabello ultramanejable y desenredable.\n- Sin sal (NaCl) · Sin parabenos: no altera keratinas, alisados ni color.",
+    "benefits": "Brillo intenso, nutrición profunda, reparación y suavidad aterciopelada con miel de abejas, argán y aminoácidos. Sin sal ni parabenos.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - shampoo - miel producto.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Click Hair/capilar/click hair - shampoo - miel producto.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - shampoo - miel infografia.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
