@@ -989,12 +989,13 @@
     "stock": 4,
     "available": true,
     "isOut": false,
-    "description": "Perfume capilar golden toffe de la marca Click Hair. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "description": "Perfume para el cabello de alta duración con aroma a postre irresistible (toffee dorado, miel caliente y galleta crujiente). Contiene glitter que deja un acabado luminoso en el cabello y la piel, por lo que también puedes usarlo como body mist para completar tu rutina con un aroma delicioso hasta por 48 h.\n\nBeneficios:\n- Hasta 48 horas de duración.\n- Body mist con extra glow y destellos de glitter.\n- Nuevas fragancias gourmand.\n- Con aloe vera, aceite de argán y vitamina E.\n- Fórmula ligera sin sensación grasosa.\n\nModo de uso:\nAgita bien y aplica sobre el cuerpo como tu perfume habitual para dejar el aroma y los destellos de brillo. En el cabello aplícalo seco o húmedo a una distancia aproximada de 20 cm, entre 3 y 6 splash según el largo y el volumen. Puedes peinar después para distribuir el perfume uniformemente.\n\nIngredientes clave:\n- 🌿 Aloe vera: ayuda a hidratar y aportar suavidad.\n- ✨ Aceite de argán: ayuda a nutrir y aportar brillo.\n- 💛 Vitamina E: ayuda a proteger y cuidar la piel y el cabello.",
+    "benefits": "Hasta 48h de duración, aroma gourmand a toffee dorado, miel caliente y galleta con glitter luminoso. Con aloe vera, argán y vitamina E.",
+    "howToUse": "Agita bien y aplica sobre cuerpo o cabello (húmedo o seco a 20 cm, de 3 a 6 splash). Peina después para distribuir uniformemente.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - perfume capilar - golden toffee postre.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Click Hair/capilar/click hair - perfume capilar - golden toffee postre.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - perfume capilar - golden toffee botella.webp"
     ],
     "lunaRecommends": true,
     "isNew": false,
