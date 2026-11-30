@@ -1116,12 +1116,14 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Mascarilla de leche y proteinas de la marca Click Hair. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "description": "La Mascarilla de Leche & Proteínas de Click Hair es el rescate intensivo que tu cabello en emergencia estaba esperando. Su fórmula de reparación profesional reconstruye y recupera la fibra capilar muy dañada y porosa, devolviéndole la suavidad y una apariencia renovada. Desarrollada con leche, proteínas, aminoácidos, ceramidas, tecnología de reparación de enlaces y tecnología capilar coreana.\n\nIncluye el exclusivo Booster de Proteínas: al mezclarlo directamente con la mascarilla, una dosis extra concentrada transforma la crema en una textura rosada que intensifica la reparación y lleva el rescate capilar a un nivel superior. El ritual SOS definitivo para devolverle vida y fuerza al cabello maltratado.\n\nBeneficios y características:\n- Reconstruye la fibra desde el interior: repara profundamente el daño térmico y químico.\n- Rellena con proteínas la fibra porosa: aporta cuerpo, elasticidad y máxima resistencia.\n- Rescata cabellos con daño severo o quebradizos.\n- Recupera suavidad aterciopelada y brillo luminoso.\n- Incluye Booster de Proteínas para potencializar la fórmula en casa.\n\nModo de uso:\nDespués de lavar el cabello con el Shampoo de Leche & Proteínas, aplica la mascarilla sobre el cabello limpio y húmedo de medios a puntas. Para potenciar la reparación extrema, mezcla el sobre de Booster de Proteínas directamente en la mascarilla hasta obtener la mezcla rosada cremosa, distribuye en el cabello y deja actuar de 15 a 45 minutos. Enjuaga con abundante agua y finaliza con el acondicionador para sellar la cutícula.",
+    "benefits": "Reconstruye la fibra desde el interior y rellena con proteínas el cabello muy dañado. Incluye Booster de Proteínas con tecnología coreana para un rescate intensivo.",
+    "howToUse": "Aplica de medios a puntas sobre el cabello limpio y húmedo. Para máxima reparación, mezcla con el Booster de Proteínas y deja actuar de 15 a 45 minutos. Enjuaga con abundante agua.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - mascarilla - leche y proteinas splash y booster.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Click Hair/capilar/click hair - mascarilla - leche y proteinas splash y booster.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - mascarilla - leche y proteinas mezcla booster.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - acondicionador - leche y proteinas rutina.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
