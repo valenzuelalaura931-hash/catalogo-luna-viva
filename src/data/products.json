@@ -812,12 +812,13 @@
     "stock": 7,
     "available": true,
     "isOut": false,
-    "description": "Termoprotector bifasico leche y miel de la marca Click Hair. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "description": "Termoprotector nutritivo de Click Hair. Su fórmula bifásica con leche y miel protege tu cabello del calor de herramientas como el secador, la plancha y la pinza, mientras lo desenreda fácilmente y crea una barrera hidratante que ayuda a bloquear la humedad, controlar el frizz y evitar el esponjamiento.\n\nEstá enriquecido con proteínas y nutrientes naturales que aportan brillo intenso y suavidad.\n\nBeneficios:\n- Protección para herramientas de calor.\n- Antifrizz y antihumedad.\n- Desenredo inmediato.\n- Control del esponjamiento.\n- Brillo intenso.\n- Suavidad efecto seda.\n- Hidratación.",
+    "benefits": "Protección térmica para herramientas de calor, antifrizz, antihumedad, desenredo inmediato y suavidad efecto seda con leche y miel.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - termoprotector - leche y miel paisaje.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Click Hair/capilar/click hair - termoprotector - leche y miel paisaje.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - termoprotector - leche y miel estudio.jpg"
     ],
     "lunaRecommends": false,
     "isNew": true,
