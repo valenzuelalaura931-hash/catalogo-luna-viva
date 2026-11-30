@@ -10229,17 +10229,19 @@
     "name": "Tinta bloom latte Kiss",
     "brand": "Bloomshell",
     "category": "Maquillaje",
-    "subcategory": "Maquillaje",
+    "subcategory": "Labios",
     "price": 21000,
     "stock": 0,
     "available": false,
     "isOut": true,
-    "description": "Tinta bloom latte Kiss de la marca Bloomshell. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Bloom Latte Kiss Bloomshell es una tinta labial de textura ligera a base de agua que aporta un hermoso tono café de larga duración con un acabado natural y uniforme. Su fórmula se fija cómodamente sobre los labios sin sensación pesada, permitiendo un color modulable que se adapta tanto a maquillajes sutiles como a looks más sofisticados. Su aplicador de punta delgada ofrece máxima precisión para delinear y rellenar los labios con facilidad, mientras que su elegante presentación Luxury con charms decorativos la convierte en el complemento perfecto para llevar siempre contigo.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bloomshell/labios/bloomshell - lip gloss - bloom kiss tono rosa.webp",
+    "mainImage": "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios - bloom latte kiss portada.jpg",
     "images": [
-      "/catalogo-img/Bloomshell/labios/bloomshell - lip gloss - bloom kiss tono rosa.webp"
+      "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios - bloom latte kiss portada.jpg",
+      "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios - bloom latte kiss empaque.jpg",
+      "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios - bloom latte kiss abierto.webp"
     ],
     "lunaRecommends": true,
     "isNew": false,
