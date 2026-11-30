@@ -1090,12 +1090,14 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Acondicionador de leche y proteinas de la marca Click Hair. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "description": "El Acondicionador de Leche & Proteínas de Click Hair es el último paso de la rutina de reparación intensiva para el cabello muy dañado, quebradizo y con frizz. Sella la cutícula y atrapa en la fibra todos los activos de reparación de la rutina.\n\nSu avanzada fórmula con leche, proteínas, aminoácidos y ceramidas, desarrollada con tecnología capilar coreana, deja el cabello sin frizz, súper suave y fácil de peinar desde el primer uso.\n\nBeneficios y características:\n- Rellena la fibra porosa: aporta cuerpo, densidad y resistencia al cabello dañado.\n- Sella la cutícula y reduce el quiebre: protege la fibra capilar y disminuye la rotura.\n- Cabello ultra suave y fácil de peinar: manejabilidad inmediata y sedosidad extrema.\n- Desenreda y controla el frizz: disciplina el cabello y aplaca el esponjamiento rebelde.\n- Tecnología coreana: máxima retención de humedad y activos reparadores.\n\nModo de uso:\nDespués de lavar el cabello con el Shampoo de Leche & Proteínas y aplicar el tratamiento de mascarilla, aplica el acondicionador sobre el cabello húmedo, de medios a puntas. Deja actuar durante 5 minutos para sellar los nutrientes y enjuaga con abundante agua.",
+    "benefits": "Sella la cutícula, rellena la fibra porosa y reduce el quiebre. Con tecnología coreana, leche, proteínas, aminoácidos y ceramidas para un cabello ultra suave y sin frizz.",
+    "howToUse": "Aplica de medios a puntas sobre el cabello húmedo tras el lavado o tratamiento. Deja actuar 5 minutos y enjuaga con abundante agua.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - acondicionador - leche y proteinas splash.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Click Hair/capilar/click hair - acondicionador - leche y proteinas splash.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - acondicionador - leche y proteinas duo.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - acondicionador - leche y proteinas rutina.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
