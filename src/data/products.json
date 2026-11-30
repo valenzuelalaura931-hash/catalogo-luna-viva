@@ -862,12 +862,14 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Mini miel capilar de la marca Click Hair. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "description": "La Miel para el Cabello de Click Hair sella las puntas y deja un brillo inmediato, mientras ayuda a recuperar la suavidad, controlar el frizz y devolver la hidratación al cabello. Su fórmula con miel de abejas natural, aceite de argán y aceite de macadamia ayuda a retener la humedad, suavizar el cabello y facilitar el peinado. Un tratamiento concentrado en práctico formato mini de 20 ml, ideal para llevar siempre contigo.\n\nBeneficios y características:\n- Sellado de puntas: sella las puntas y ayuda a despedir el frizz.\n- Brillo inmediato: deja el cabello con brillo inmediato.\n- Control de frizz: controla el frizz y mantiene el cabello bajo control.\n\nModo de uso:\nAplica una o dos gotas en la palma de la mano, frota el producto y aplica de medios a puntas. Puedes reaplicar en poca cantidad durante el día. Para hidratación extrema impregna todo el cabello de medios a puntas, deja aplicado y después lávalo.",
+    "benefits": "Tratamiento concentrado mini 20 ml. Sella puntas, aporta brillo espejo y controla el frizz con miel de abejas natural, argán y macadamia.",
+    "howToUse": "Aplica 1-2 gotas en la palma, frota y aplica de medios a puntas. Puedes reaplicar durante el día o usar antes del lavado.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - mini miel para el cabello - portada infografia.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Click Hair/capilar/click hair - mini miel para el cabello - portada infografia.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - mini miel para el cabello - producto botella.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - mini miel para el cabello - modo de uso.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
