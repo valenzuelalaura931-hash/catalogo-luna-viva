@@ -912,12 +912,14 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Perfume capilar de miel y masmelo de la marca Click Hair. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "description": "El Perfume Capilar de Miel y Masmelo de Click Hair es un perfume gourmand de alta concentración con aroma a postre irresistible, que envuelve el cabello con una fragancia dulce, deliciosa y duradera. Su fórmula con extracto de miel natural, ácido hialurónico y aloe vera potencia el brillo del cabello, mientras su alta concentración mantiene el aroma hasta por 48 horas.\n\nNotas aromáticas:\nFragancia de malvavisco con notas de crema batida, azúcar, vainilla y coco.\n\nBeneficios y características:\n- Aroma gourmand de alta concentración de hasta 48 horas de duración.\n- Con extracto de miel natural, ácido hialurónico y aloe vera.\n- Potencia el brillo del cabello y no lo engrasa.\n- Aplicar de 3 a 6 pulverizaciones a 30 cm de distancia sobre cabello húmedo o seco.",
+    "benefits": "Perfume gourmand de alta concentración (hasta 48h) con notas de malvavisco, crema batida, azúcar, vainilla y coco. Enriquecido con ácido hialurónico y miel.",
+    "howToUse": "Aplica de 3 a 6 pulverizaciones a 30 cm de distancia sobre el cabello húmedo o seco en cualquier momento del día.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - perfume capilar - miel y masmelo botella.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Click Hair/capilar/click hair - perfume capilar - miel y masmelo botella.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - perfume capilar - linea miel trio.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - perfume capilar - modo de uso.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
