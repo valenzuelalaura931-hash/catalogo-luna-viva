@@ -11244,17 +11244,18 @@
     "name": "Lip gloss bloom rolon",
     "brand": "Bloomshell",
     "category": "Maquillaje",
-    "subcategory": "Maquillaje",
+    "subcategory": "Labios",
     "price": 18000,
     "stock": 0,
     "available": false,
     "isOut": true,
-    "description": "Lip gloss bloom rolon de la marca Bloomshell. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Hidratación y brillo en un práctico formato roll-on. El Bloom Rolon de Bloomshell es un producto para labios con aplicador de esfera que permite distribuir la fórmula de manera suave y uniforme, dejando los labios con una apariencia brillante, jugosa y cuidada.\n\nSu formato compacto es perfecto para llevar en la cosmetiquera y reaplicar fácilmente durante el día. El aplicador tipo rolón se desliza directamente sobre los labios para una aplicación rápida y cómoda.\n\nModo de uso: Deslizar el rolón directamente sobre los labios y reaplicar cuando lo desees.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bloomshell/labios/bloomshell - gloss brillante - bloom lip party tono rosa.webp",
+    "mainImage": "/catalogo-img/Bloomshell/labios/bloomshell - lip gloss - bloom rolon xl portada.jpg",
     "images": [
-      "/catalogo-img/Bloomshell/labios/bloomshell - gloss brillante - bloom lip party tono rosa.webp"
+      "/catalogo-img/Bloomshell/labios/bloomshell - lip gloss - bloom rolon xl portada.jpg",
+      "/catalogo-img/Bloomshell/labios/bloomshell - lip gloss - bloom rolon xl aplicador.webp"
     ],
     "lunaRecommends": true,
     "isNew": false,
