@@ -3170,17 +3170,17 @@
     "name": "Tonico facial de rosas",
     "brand": "Bonara",
     "category": "Skincare",
-    "subcategory": "Skincare",
+    "subcategory": "Tónicos",
     "price": 24000,
     "stock": 0,
     "available": false,
     "isOut": true,
-    "description": "Tonico facial de rosas de la marca Bonara. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "description": "Refresca y complementa tu rutina de cuidado facial con el Tónico de Extracto de Rosas + Elastina de Bonara Beauty, una fórmula reconfortante y humectante diseñada para aportar suavidad, hidratación y elasticidad a la piel.\n\nEl extracto de rosas ayuda a refrescar y calmar, mientras que la elastina contribuye a mantener una apariencia más flexible y tersa. Su fórmula se complementa con ingredientes como ácido hialurónico, niacinamida, colágeno, aloe vera, pepino, manzanilla, hamamelis y caléndula, dejando la piel confortable, suave y con un aspecto saludable y luminoso.\n\nIdeal para pieles:\n- Sensibles o reactivas.\n- Deshidratadas.\n- Con sensación de tirantez.\n- Que buscan mayor suavidad y elasticidad.\n\nBeneficios:\n- Ayuda a hidratar y refrescar la piel.\n- Aporta sensación de calma y confort.\n- Favorece una apariencia más suave, flexible y tersa.\n- Ayuda a disminuir la sensación de tirantez.\n- Complementa la rutina diaria de skincare.\n- Deja la piel con apariencia saludable y luminosa.",
+    "benefits": "Hidratante, calmante y revitalizante con extracto de rosas, elastina, ácido hialurónico, niacinamida, colágeno y extractos botánicos.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bioaqua/Rosas y acido hialuronico/bioaqua - tonico facial - rosas y acido hialuronico.webp",
+    "mainImage": "/catalogo-img/Bonara/skincare/bonara - tonico facial - rosas y elastina.webp",
     "images": [
-      "/catalogo-img/Bioaqua/Rosas y acido hialuronico/bioaqua - tonico facial - rosas y acido hialuronico.webp"
+      "/catalogo-img/Bonara/skincare/bonara - tonico facial - rosas y elastina.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
