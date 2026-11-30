@@ -837,12 +837,13 @@
     "stock": 4,
     "available": true,
     "isOut": false,
-    "description": "Miel para el cabello de la marca Click Hair. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "description": "La Miel para el Cabello de Click Hair sella las puntas y deja un brillo inmediato, mientras ayuda a recuperar la suavidad, controlar el frizz y devolver la hidratación al cabello. Su fórmula con miel de abejas natural, aceite de argán y aceite de macadamia ayuda a retener la humedad, suavizar el cabello y facilitar el peinado. Un tratamiento concentrado que transforma el cabello desde la primera aplicación.\n\nBeneficios y características:\n- Sellado de puntas: sella las puntas y ayuda a despedir el frizz.\n- Brillo inmediato: deja el cabello con brillo inmediato.\n- Control de frizz: controla el frizz y mantiene el cabello bajo control.\n\nModo de uso:\nAplica una o dos gotas en la palma de la mano, frota el producto y aplica de medios a puntas. Puedes reaplicar en poca cantidad durante el día. Para hidratación extrema impregna todo el cabello de medios a puntas, deja aplicado y después lávalo.",
+    "benefits": "Sella puntas abiertas, aporta brillo inmediato y controla el frizz con miel de abejas natural, aceite de argán y macadamia.",
+    "howToUse": "Aplica 1-2 gotas en la palma, frota y distribuye de medios a puntas. Puedes reaplicar durante el día o usar como tratamiento intensivo antes del lavado.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - miel para el cabello - producto pedestal.jpg",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Click Hair/capilar/click hair - miel para el cabello - producto pedestal.jpg",
+      "/catalogo-img/Click Hair/capilar/click hair - miel para el cabello - modo de uso.jpg"
     ],
     "lunaRecommends": false,
     "isNew": true,
