@@ -144,11 +144,15 @@ export function groupProducts(productsList, includeHidden = false) {
     const totalStock = group.variants.reduce((acc, v) => acc + (Number(v.stock) || 0), 0);
 
     // Colección de fotos limpia y sin duplicados para el card basada en la variante activa
+    // Priorizar siempre defaultVariant.mainImage como portada principal
     const authoritativeImages = (Array.isArray(defaultVariant?.images) && defaultVariant.images.length > 0)
       ? defaultVariant.images
       : (Array.isArray(group.images) && group.images.length > 0 ? group.images : [defaultVariant?.mainImage || group.mainImage].filter(Boolean));
 
     const cleanGroupImages = [];
+    if (defaultVariant?.mainImage) {
+      cleanGroupImages.push(defaultVariant.mainImage);
+    }
     authoritativeImages.forEach(img => {
       if (img && !cleanGroupImages.includes(img)) cleanGroupImages.push(img);
     });
@@ -161,6 +165,7 @@ export function groupProducts(productsList, includeHidden = false) {
     });
 
     group.images = cleanGroupImages.length > 0 ? cleanGroupImages : [group.mainImage || '/img/Logo luna sin fondo.png'];
+    group.mainImage = group.images[0];
 
     // Unificar descripción para todo el producto (única para todos los tonos/variantes)
     const isCustomDesc = (d) => Boolean(d && typeof d === 'string' && !d.includes('de la marca') && d.length > 20);

@@ -8,6 +8,8 @@ const SUPABASE_KEY = "sb_publishable__oG8sW5N2U7Bg018wfPL3w_3xWijWth";
 
 // Clave para guardar únicamente los campos editados por la administradora (ultra liviano, nunca supera cuota de localStorage)
 const STORAGE_KEY_OVERRIDES = "luna_viva_custom_overrides_v1";
+// Fecha del build oficial: los overrides locales anteriores a esta fecha quedan reemplazados por el JSON oficial
+const CATALOG_BUILD_DATE = "2026-12-01T15:50:00Z";
 
 // Mapa canónico de productos desde el JSON oficial (fotos y metadatos actualizados del build)
 const canonicalMap = new Map();
@@ -30,8 +32,31 @@ function applyCustomOverrides(baseList) {
       if (saved) {
         const overrides = JSON.parse(saved);
         if (overrides && typeof overrides === 'object') {
+          const buildTs = new Date(CATALOG_BUILD_DATE).getTime();
+          const activeOverrides = {};
+          let pruned = false;
+
+          Object.entries(overrides).forEach(([id, ovr]) => {
+            const ovrTs = ovr?.updatedAt ? new Date(ovr.updatedAt).getTime() : 0;
+            if (ovrTs > buildTs) {
+              activeOverrides[id] = ovr;
+            } else {
+              pruned = true;
+            }
+          });
+
+          if (pruned) {
+            if (Object.keys(activeOverrides).length > 0) {
+              localStorage.setItem(STORAGE_KEY_OVERRIDES, JSON.stringify(activeOverrides));
+            } else {
+              localStorage.removeItem(STORAGE_KEY_OVERRIDES);
+            }
+          }
+
+          if (Object.keys(activeOverrides).length === 0) return baseList;
+
           return baseList.map(p => {
-            const ovr = overrides[p.id];
+            const ovr = activeOverrides[p.id];
             if (!ovr) return p;
             const nextStock = ovr.stock !== undefined ? Number(ovr.stock) : p.stock;
             return {
