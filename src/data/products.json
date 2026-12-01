@@ -16518,12 +16518,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Paleta de cejas tono 3 de la marca Alissha. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "Paleta de Cejas Brown Perfect de Alissha Beauty: incluye una pomada y dos sombras compactas de larga duración, alta fijación y acabado mate, además de espejo incorporado y brocha doble (cepillo spoolie y pincel biselado).\n\nFormulada sin subtonos rojizos, se adapta perfectamente a todos los tonos de cejas para lograr un acabado natural, limpio y definido durante todo el día.\n\nBeneficios y características:\n- Kit completo 3 en 1: 1 pomada fijadora + 2 polvos compactos mate.\n- Alta fijación y larga duración.\n- Sin subtonos rojizos para un resultado totalmente natural.\n- Incluye espejo y brocha aplicadora doble.\n\nModo de uso:\nPeina las cejas con el cepillo spoolie, define y rellena con la pomada usando el extremo biselado, y sella con los tonos compactos mate para mayor fijación y naturalidad.",
+    "benefits": "Incluye pomada y 2 compactos mate de larga duración y alta fijación sin subtonos rojizos, con espejo y brocha doble.",
+    "howToUse": "Peina tus cejas, define con la pomada y sella con los compactos usando la brocha doble incluida.",
+    "mainImage": "/catalogo-img/Alissha/maquillaje/alissha - paleta de cejas - brown perfect portada.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Alissha/maquillaje/alissha - paleta de cejas - brown perfect portada.webp",
+      "/catalogo-img/Alissha/maquillaje/alissha - paleta de cejas - tonos 03 y 02.jpg"
     ],
     "lunaRecommends": false,
     "isNew": true,
