@@ -5763,7 +5763,9 @@
     "mainImage": "/catalogo-img/anik/polvos/Polvo Suelto bonita.webp",
     "images": [
       "/catalogo-img/anik/polvos/Polvo Suelto bonita.webp",
-      "/catalogo-img/anik/polvos/anik - Polvo suelto - Carlota translucido1.webp"
+      "/catalogo-img/anik/polvos/anik - Polvo suelto - Carlota translucido1.webp",
+      "/catalogo-img/anik/polvos/anik - Polvo suelto - carlota y scarlett tonos.jpg",
+      "/catalogo-img/anik/polvos/anik - Polvo suelto - scarlett tono banana.jpg"
     ],
     "lunaRecommends": false,
     "isNew": false,
@@ -15819,12 +15821,14 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Polvo suelto tono 02 scarlett de la marca Anik. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "¡Tu secreto para un makeup impecable y duradero!\n- Matifica \n- Larga duración \n- Sella el Maquillaje \n- Resistente al agua -Libre de Parabenos",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Matifica, sella el maquillaje, resistente al agua y libre de parabenos.",
+    "howToUse": "Aplicar suavemente con borla o brocha sobre las zonas deseadas para sellar y matificar el maquillaje. Conservar en un lugar fresco.",
+    "mainImage": "/catalogo-img/anik/polvos/anik - Polvo suelto - scarlett tono banana.jpg",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/anik/polvos/anik - Polvo suelto - scarlett tono banana.jpg",
+      "/catalogo-img/anik/polvos/anik - Polvo suelto - carlota y scarlett tonos.jpg",
+      "/catalogo-img/anik/polvos/Polvo Suelto bonita.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
