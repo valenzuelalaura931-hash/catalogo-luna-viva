@@ -16040,12 +16040,14 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Contorno en barra viajero tono toasted coconut de la marca Atenea. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "Los Bronzer Stick en formato viajero (3.3 g) de Atenea Collection tienen una textura cremosa, de fácil difuminación y alta pigmentación, por lo que te recomendamos ir construyendo poco a poco la tonalidad que deseas.\n\nIdeales para esculpir, dar calidez y definir tus facciones con un acabado natural, en un práctico tamaño compacto perfecto para llevar en tu cosmetiquera o de viaje.\n\nBeneficios y características:\n- Textura cremosa ultrasuave que se difumina sin esfuerzo.\n- Alta pigmentación modulable para construir desde un toque sutil hasta un contorno definido.\n- Práctico formato en barra viajero (3.3 g).\n- Tono: Toasted Coconut.\n\nModo de uso:\nAplica directamente la barra en los pómulos, sienes, frente o contorno de la mandíbula (o toma producto con una brocha) y difumina suavemente a toquecitos con brocha o esponja hasta integrar con la piel.",
+    "benefits": "Textura cremosa, fácil difuminación y alta pigmentación modulable en práctico formato barra viajero de 3.3 g.",
+    "howToUse": "Aplica en las zonas a definir y difumina suavemente con brocha o esponja construyendo la intensidad deseada.",
+    "mainImage": "/catalogo-img/atenea/bronzers/atenea - contorno en barra viajero - toasted coconut barra.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/atenea/bronzers/atenea - contorno en barra viajero - toasted coconut barra.webp",
+      "/catalogo-img/atenea/bronzers/atenea - contorno en barra viajero - toasted coconut caja.webp",
+      "/catalogo-img/atenea/bronzers/atenea - contorno en barra viajero - toasted coconut textura.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
