@@ -6336,12 +6336,13 @@
     "stock": 5,
     "available": true,
     "isOut": false,
-    "description": "Base matte de la marca Dolce bella. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "Base líquida Matte Liquid Foundation de Dolce Bella (30 ml): textura suave y de fácil difuminación que unifica el tono de la piel sin esfuerzo.\n\nBeneficios y características:\n- Cobertura media a alta, modulable y de larga duración.\n- Efecto completamente mate que controla el brillo.\n- Textura suave y ligera de fácil difuminación.\n- Práctico frasco con dispensador de 30 ml.\n\nModo de uso:\nAplica una pequeña cantidad sobre el rostro limpio e hidratado y difumina uniformemente con brocha o esponja húmeda hasta lograr la cobertura deseada.",
+    "benefits": "Base suave y de fácil difuminación con cobertura media/alta, larga duración y efecto completamente mate.",
+    "howToUse": "Aplica sobre la piel previamente preparada y difumina uniformemente con brocha o esponja.",
+    "mainImage": "/catalogo-img/Dolce Bella/maquillaje/dolce bella - base matte - botella 30ml.jpg",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Dolce Bella/maquillaje/dolce bella - base matte - botella 30ml.jpg",
+      "/catalogo-img/Dolce Bella/maquillaje/dolce bella - base matte - swatches tonos.jpg"
     ],
     "lunaRecommends": false,
     "isNew": false,
