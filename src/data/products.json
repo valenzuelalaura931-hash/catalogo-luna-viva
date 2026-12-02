@@ -16851,12 +16851,14 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Primer gummy con niacianamida de la marca Atenea. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "Nuevo Gummy Primer de Atenea (30 ml) con una fórmula a base de gel y 4% de niacinamida (vitamina B3) que favorece la regeneración celular, ayuda a controlar la producción de sebo y reduce visiblemente la apariencia de los poros.\n\nSu innovadora textura gomosa (grip) adhiere el maquillaje por más de 12 horas sin dejar sensación grasosa. Es apto para todo tipo de piel: seca, mixta o grasa.\n\nBeneficios y características:\n- Pre-base en gel enriquecida con 4% de niacinamida.\n- Adhiere y prolonga el maquillaje por más de 12 horas.\n- Controla el exceso de sebo y minimiza la apariencia de poros.\n- Apto para todo tipo de piel (seca, mixta o grasa) sin sensación grasosa.\n- Fórmula vegana, libre de parabenos y libre de crueldad animal.\n- Contenido: 30 ml (1.0 fl oz).\n\nModo de uso:\nAplica una pequeña cantidad sobre todo el rostro limpio e hidratado, haciendo énfasis en la zona T. Espera unos segundos a que se active su textura adherente y continúa con tu base o maquillaje habitual.",
+    "benefits": "Pre-base en gel con 4% niacinamida y textura gomosa que adhiere el maquillaje por +12 horas, controla el sebo y reduce poros. Vegano y libre de parabenos.",
+    "howToUse": "Aplica en pequeñas cantidades sobre todo el rostro haciendo énfasis en la zona T, deja activar unos segundos y maquilla.",
+    "mainImage": "/catalogo-img/atenea/primers/atenea - gummy primer - botella 30ml.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/atenea/primers/atenea - gummy primer - botella 30ml.webp",
+      "/catalogo-img/atenea/primers/atenea - gummy primer - textura dispensador.webp",
+      "/catalogo-img/atenea/primers/atenea - gummy primer - beneficios niacinamida.jpg"
     ],
     "lunaRecommends": false,
     "isNew": true,
