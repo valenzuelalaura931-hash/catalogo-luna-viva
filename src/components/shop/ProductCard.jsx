@@ -12,7 +12,7 @@ export function ProductCard({ product }) {
       if (window.scrollY > 0) {
         sessionStorage.setItem('lv_shop_scroll', window.scrollY.toString());
       }
-    } catch (e) {}
+    } catch (e) { }
   };
 
   // Manejo de variantes de tono si el producto está agrupado
@@ -78,7 +78,7 @@ export function ProductCard({ product }) {
     setCurrentImgIndex(prev => (prev === allImages.length - 1 ? 0 : prev + 1));
   };
 
-    const touchStartX = useRef(null);
+  const touchStartX = useRef(null);
 
   const handleTouchStart = (e) => {
     touchStartX.current = e.touches[0].clientX;
@@ -129,16 +129,16 @@ export function ProductCard({ product }) {
       }}
     >
       {/* Badges de Estado */}
-      <div style={{
-        position: 'absolute',
-        top: 'var(--space-2)',
-        left: 'var(--space-2)',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '4px',
-        zIndex: 10
-      }}>
-        {currentStock <= 0 ? (
+      {currentStock <= 0 && (
+        <div style={{
+          position: 'absolute',
+          top: 'var(--space-2)',
+          left: 'var(--space-2)',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '4px',
+          zIndex: 10
+        }}>
           <span style={{
             backgroundColor: '#e11d48',
             color: 'white',
@@ -150,35 +150,8 @@ export function ProductCard({ product }) {
           }}>
             🔴 AGOTADO
           </span>
-        ) : currentStock === 1 ? (
-          <span style={{
-            backgroundColor: '#ea580c',
-            color: 'white',
-            fontSize: '10px',
-            fontWeight: 'bold',
-            padding: '2px 8px',
-            borderRadius: 'var(--radius-full)'
-          }}>
-            ⚡ ¡Última unidad!
-          </span>
-        ) : null}
-
-        {product.lunaRecommends && currentStock > 0 && (
-          <span style={{
-            backgroundColor: 'var(--dorado-luna)',
-            color: 'white',
-            fontSize: '10px',
-            fontWeight: 'bold',
-            padding: '2px 8px',
-            borderRadius: 'var(--radius-full)',
-            display: 'flex',
-            alignItems: 'center',
-            gap: '4px'
-          }}>
-            🌙 Recomienda
-          </span>
-        )}
-      </div>
+        </div>
+      )}
 
       {/* Imagen del Producto con Slider Multi-Foto */}
       <div className="product-card-img-wrapper" style={{
@@ -227,7 +200,7 @@ export function ProductCard({ product }) {
           )}
         </Link>
 
-        
+
       </div>
 
       {/* Contenido */}
