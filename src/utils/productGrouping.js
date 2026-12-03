@@ -59,6 +59,16 @@ export function parseProductVariant(product) {
     }
   }
 
+  // 1b. Normalización para Corrector líquido Elaya (agrupa "Corrector tono 02", "Corrector elaya tono 03/2,5" y "Corrector liquido tono 04")
+  if (brand === 'elaya' && /^corrector(?:\s+(?:elaya|l[ií]quido))?\s*[-–—/]?\s*\btono\b\s*[:#]?\s*(.+)$/i.test(name)) {
+    const eMatch = name.match(/^corrector(?:\s+(?:elaya|l[ií]quido))?\s*[-–—/]?\s*\btono\b\s*[:#]?\s*(.+)$/i);
+    return {
+      baseName: 'Corrector liquido',
+      toneName: eMatch[1].trim(),
+      isTone: true
+    };
+  }
+
   // 2. Tonos de maquillaje estándar:
   // "Base my foundation tono 02" -> base: "Base my foundation", tone: "02"
   // "Polvo suelto mineral tono banana" -> base: "Polvo suelto mineral", tone: "banana"
