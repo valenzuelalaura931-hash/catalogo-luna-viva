@@ -17440,12 +17440,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Cosmetiquera pinky de la marca Anik. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "La Cosmetiquera Pinky es tu solución práctica para mantener tu kit de maquillaje en perfecto estado🌟 Medidas: Largo 27 cm - Ancho 11 cm - Alto 10.5 cm",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/anik/accesorios/anik - cosmetiquera pinky - vista superior.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/anik/accesorios/anik - cosmetiquera pinky - vista superior.webp",
+      "/catalogo-img/anik/accesorios/anik - cosmetiquera pinky - vista frontal.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
