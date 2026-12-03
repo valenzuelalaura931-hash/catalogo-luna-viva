@@ -1964,12 +1964,13 @@
     "stock": 0,
     "available": false,
     "isOut": true,
-    "description": "Agua Micelar + pomos de Algodon de la marca Elaya. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Agua micelar que ayuda a desmaquillar y eliminar impurezas mientras limpia suavemente la piel. Su fórmula con micelas captura residuos, grasa y suciedad, ayudando a dejar el rostro fresco, limpio y en equilibrio natural. Incluye pomos de algodón para una aplicación más práctica.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Purpure/Skincare/Purpure- Agua micelar con niacinamida - x220ml.webp",
+    "mainImage": "/catalogo-img/Elaya/skincare/elaya - agua micelar - botella pomos.webp",
     "images": [
-      "/catalogo-img/Purpure/Skincare/Purpure- Agua micelar con niacinamida - x220ml.webp"
+      "/catalogo-img/Elaya/skincare/elaya - agua micelar - botella pomos.webp",
+      "/catalogo-img/Elaya/skincare/elaya - agua micelar - detalle.webp"
     ],
     "lunaRecommends": true,
     "isNew": false,
