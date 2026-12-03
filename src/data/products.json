@@ -17517,12 +17517,13 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Set de brochas para ojos de la marca Anik. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Transforma tu rutina diaria con brochas de alta calidad para un maquillaje profesional y duradero.\nPotencia tu belleza natural con precisión y suavidad, resaltando tus rasgos únicos.\nAhorra tiempo y dinero con un kit completo que se adapta a tu estilo de vida activo y versátil.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/anik/accesorios/anik - set de brochas para ojos - kit x5.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/anik/accesorios/anik - set de brochas para ojos - kit x5.webp",
+      "/catalogo-img/anik/accesorios/anik - set de brochas para ojos - empaque.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
