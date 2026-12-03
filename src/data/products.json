@@ -1988,12 +1988,13 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Desmaquillador Bifasico de la marca Elaya. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Desmaquillante bifásico que ayuda a remover fácilmente el maquillaje de rostro, ojos y labios sin resecar la piel. Su mezcla de fase acuosa y oleosa limpia suavemente mientras aporta hidratación y deja la piel fresca y suave. Agita antes de usar.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/papelitos bloomshell.webp",
+    "mainImage": "/catalogo-img/Elaya/skincare/elaya - desmaquillador bifasico - botella 200ml.webp",
     "images": [
-      "/img/papelitos bloomshell.webp"
+      "/catalogo-img/Elaya/skincare/elaya - desmaquillador bifasico - botella 200ml.webp",
+      "/catalogo-img/Elaya/skincare/elaya - desmaquillador bifasico - dispensador uso.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
