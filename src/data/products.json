@@ -3570,12 +3570,13 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Fijador de maquillaje de la marca Elaya. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Spray de fijación con atomizador de bruma ligera, para finalizar el maquillaje, protege, mejora el acabado y fija los productos en la piel para prolongar su duración.\n\nPuede usarse también para refrescar y revitalizar el maquillaje durante el día.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bloomshell/fijadores/bloomshell-fijador de maquillaje en aerosol - grande.webp",
+    "mainImage": "/catalogo-img/Elaya/maquillaje/elaya - fijador de maquillaje - botella 100ml.webp",
     "images": [
-      "/catalogo-img/Bloomshell/fijadores/bloomshell-fijador de maquillaje en aerosol - grande.webp"
+      "/catalogo-img/Elaya/maquillaje/elaya - fijador de maquillaje - botella 100ml.webp",
+      "/catalogo-img/Elaya/maquillaje/elaya - fijador de maquillaje - atomizador abierto.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
