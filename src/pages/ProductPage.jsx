@@ -386,17 +386,6 @@ export function ProductPage() {
                 }}>
                   🔴 AGOTADO
                 </span>
-              ) : product.stock === 1 ? (
-                <span style={{
-                  backgroundColor: '#ffedd5',
-                  color: '#c2410c',
-                  padding: '4px 12px',
-                  borderRadius: 'var(--radius-full)',
-                  fontWeight: '700',
-                  fontSize: 'var(--text-xs)'
-                }}>
-                  ⚡ ¡Última unidad disponible!
-                </span>
               ) : null}
             </div>
 

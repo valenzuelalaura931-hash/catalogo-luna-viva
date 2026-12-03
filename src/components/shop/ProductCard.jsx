@@ -238,15 +238,11 @@ export function ProductCard({ product }) {
             }}>
               {currentPrice ? `$ ${currentPrice.toLocaleString('es-CO')}` : '[PRECIO POR DEFINIR]'}
             </span>
-            {currentStock <= 0 ? (
+            {currentStock <= 0 && (
               <span style={{ fontSize: '10px', color: '#e11d48', fontWeight: '700' }}>
                 Agotado
               </span>
-            ) : currentStock === 1 ? (
-              <span style={{ fontSize: '10px', color: '#ea580c', fontWeight: '700' }}>
-                ¡Última!
-              </span>
-            ) : null}
+            )}
           </div>
 
 
