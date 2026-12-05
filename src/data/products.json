@@ -2015,12 +2015,13 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Agua Micelar Todo en Uno X 100 ml de la marca Garnier. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El agua micelar todo en uno de Garnier cuenta con tecnología de micelas que actúan como un imán, remueve las impurezas y el maquillaje. Limpia, desmaquilla y tonifica, sin necesidad de frotar o enjuagar.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Purpure/Skincare/Purpure- Agua micelar con niacinamida - x220ml.webp",
+    "mainImage": "/catalogo-img/Garnier/skincare/garnier - agua micelar todo en uno 100ml - botella.webp",
     "images": [
-      "/catalogo-img/Purpure/Skincare/Purpure- Agua micelar con niacinamida - x220ml.webp"
+      "/catalogo-img/Garnier/skincare/garnier - agua micelar todo en uno 100ml - botella.webp",
+      "/catalogo-img/Garnier/skincare/garnier - agua micelar todo en uno 100ml - micelas.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
