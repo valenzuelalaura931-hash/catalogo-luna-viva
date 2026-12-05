@@ -16589,12 +16589,14 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Llavero bloom dolce destello de la marca Bloomshell. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El Bloom Dolce Destello es un aceite labial diseñado para aportar un brillo luminoso con destellos sutiles, sin añadir color, resaltando la belleza natural de tus labios.\n\nSu fórmula hidratante ayuda a mantener los labios suaves, nutridos y saludables, dejando una sensación cómoda y ligera durante todo el día.\n\nIncluye un llavero práctico con diseño especial, perfecto para llevarlo contigo a todas partes y retocar en cualquier momento.",
     "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Bloomshell/labios/bloomshell - llavero bloom dolce destello - empaque y llavero.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Bloomshell/labios/bloomshell - llavero bloom dolce destello - empaque y llavero.webp",
+      "/catalogo-img/Bloomshell/labios/bloomshell - llavero bloom dolce destello - aplicador.webp",
+      "/catalogo-img/Bloomshell/labios/bloomshell - llavero bloom dolce destello - detalle.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
