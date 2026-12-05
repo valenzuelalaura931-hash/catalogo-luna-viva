@@ -227,14 +227,14 @@ export function ProductPage() {
                 src={activeImage}
                 alt={`${product.name} - Foto ${currentImgIndex + 1}`}
                 style={{
-                  width: 'auto',
+                  width: '100%',
                   maxWidth: '100%',
-                  maxHeight: '650px',
+                  maxHeight: '580px',
                   height: 'auto',
+                  objectFit: 'contain',
                   borderRadius: '16px',
                   clipPath: 'inset(0 round 16px)',
                   WebkitClipPath: 'inset(0 round 16px)',
-                  boxShadow: '0 4px 20px rgba(0, 0, 0, 0.06)',
                   display: 'block',
                   transition: 'opacity 0.25s ease'
                 }}
