@@ -1600,12 +1600,13 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Paleta ferias y fiestas de la marca Engol. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "La paleta perfecta para el look perfecto. Con tonos 100% terracotas ideal para técnica foxy eyes y agatados. Con 21 pigmentos entre glitters, mineralizados, mattes y brillantes. Incluye espejo.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "mainImage": "/catalogo-img/Engol/maquillaje/engol - paleta ferias y fiestas - abierta espejo.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Engol/maquillaje/engol - paleta ferias y fiestas - abierta espejo.webp",
+      "/catalogo-img/Engol/maquillaje/engol - paleta ferias y fiestas - abierta y portada.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
