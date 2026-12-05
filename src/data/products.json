@@ -8,7 +8,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 28000,
-    "stock": 11,
+    "stock": 10,
     "available": true,
     "isOut": false,
     "description": "Polvo suelto mineral tono banana de la marca Raquel. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -22,7 +22,8 @@
     "lunaRecommends": true,
     "isNew": true,
     "isBestseller": true,
-    "hidden": false
+    "hidden": false,
+    "tone": "banana"
   },
   {
     "id": "LV-1618",
@@ -48,7 +49,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": true,
-    "hidden": false
+    "hidden": false,
+    "tone": "translucido"
   },
   {
     "id": "LV-1001",
@@ -59,7 +61,7 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 39000,
-    "stock": 4,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Shampoo miel rosada de la marca Lluvia de Estrellas. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -443,7 +445,7 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 20000,
-    "stock": 3,
+    "stock": 4,
     "available": true,
     "isOut": false,
     "description": "Termoprotector mini de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -467,9 +469,9 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 25000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
     "description": "Termoprotector azul de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -784,9 +786,9 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 52000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
     "description": "La Mascarilla de Miel Brillo Intenso de Click Hair es un tratamiento intensivo para devolver el brillo, la suavidad y la hidratación al cabello seco, opaco o tratado químicamente. Su fórmula con miel de abejas natural potencia la luminosidad y deja el cabello ultra suave, hidratado y con un brillo intenso.\n\nBeneficios y características:\n- Brillo intenso: Devuelve la luminosidad al cabello.\n- Suavidad extrema: Deja el cabello ultra suave.\n- Hidratación: Mantiene el cabello hidratado.\n- Reposición de aminoácidos y alta concentración de vitaminas.\n- Sella la cutícula capilar y controla el frizz.",
     "benefits": "Tratamiento intensivo con miel de abejas natural. Devuelve la luminosidad, sella la cutícula, aporta suavidad extrema y controla el frizz.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -1012,7 +1014,7 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 63000,
-    "stock": 3,
+    "stock": 2,
     "available": true,
     "isOut": false,
     "description": "Keratina mediana de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -1163,9 +1165,9 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 38000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
     "description": "Shampoo kids anti-nudos de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -1187,9 +1189,9 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 40000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
     "description": "Shampoo control grasa de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -1235,9 +1237,9 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 44900,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
     "description": "Shampoo control caspa de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -1283,9 +1285,9 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 12900,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
     "description": "Perfume mini irresistible de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -1331,7 +1333,7 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 12900,
-    "stock": 4,
+    "stock": 6,
     "available": true,
     "isOut": false,
     "description": "Perfume mini martina de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -1355,9 +1357,9 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 12900,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
     "description": "Perfume mini bali de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -1467,30 +1469,6 @@
     "hidden": false
   },
   {
-    "id": "LV-1059",
-    "sku": "LV-1059",
-    "barcode": "7709507915567",
-    "name": "Splash dorado pequeño",
-    "brand": "Glow Shine",
-    "category": "Corporal",
-    "subcategory": "Corporal",
-    "price": 26000,
-    "stock": 1,
-    "available": true,
-    "isOut": false,
-    "description": "Splash dorado pequeño de la marca Glow Shine. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
-    "images": [
-      "/img/Logo luna sin fondo.png"
-    ],
-    "lunaRecommends": false,
-    "isNew": false,
-    "isBestseller": false,
-    "hidden": false
-  },
-  {
     "id": "LV-1060",
     "sku": "LV-1060",
     "barcode": "7709507915529",
@@ -1498,8 +1476,8 @@
     "brand": "Glow Shine",
     "category": "Corporal",
     "subcategory": "Corporal",
-    "price": 26000,
-    "stock": 1,
+    "price": 25000,
+    "stock": 2,
     "available": true,
     "isOut": false,
     "description": "Mantequilla corporal mini dorada de la marca Glow Shine. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -1508,55 +1486,6 @@
     "mainImage": "/catalogo-img/Purpure/mantequilla pequeña/purpure - -mantequilla mini - coconut1.webp",
     "images": [
       "/catalogo-img/Purpure/mantequilla pequeña/purpure - -mantequilla mini - coconut1.webp"
-    ],
-    "lunaRecommends": false,
-    "isNew": false,
-    "isBestseller": false,
-    "hidden": false
-  },
-  {
-    "id": "LV-1061",
-    "sku": "LV-1061",
-    "barcode": "770895840830",
-    "name": "Splash grande rosado",
-    "brand": "Glow Shine",
-    "category": "Corporal",
-    "subcategory": "Corporal",
-    "price": 29500,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
-    "description": "Splash grande rosado de la marca Glow Shine. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Purpure/Splash/purpure - splash grande - birthday cake.webp",
-    "images": [
-      "/catalogo-img/Purpure/Splash/purpure - splash grande - birthday cake.webp"
-    ],
-    "lunaRecommends": false,
-    "isNew": false,
-    "isBestseller": false,
-    "hidden": false
-  },
-  {
-    "id": "LV-1062",
-    "sku": "LV-1062",
-    "barcode": "7709163330971",
-    "name": "Mantequilla rosada grande",
-    "brand": "Glow Shine",
-    "category": "Corporal",
-    "subcategory": "Corporal",
-    "price": 30000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
-    "description": "Mantequilla rosada grande de la marca Glow Shine. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Purpure/mantequilla grande/purpure -mantequilla grande - Birthday cake.webp",
-    "images": [
-      "/catalogo-img/Purpure/mantequilla grande/purpure -mantequilla grande - Birthday cake.webp",
-      "/catalogo-img/Purpure/mantequilla grande/purpure -mantequilla grande - Birthday cake1.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
@@ -1670,7 +1599,7 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 42000,
-    "stock": 2,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Mascarilla capilar ancestral de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -1742,7 +1671,7 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 36900,
-    "stock": 1,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Serum revitalizante de puntas de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -1790,7 +1719,7 @@
     "category": "Skincare",
     "subcategory": "Skincare",
     "price": 29000,
-    "stock": 1,
+    "stock": 4,
     "available": true,
     "isOut": false,
     "description": "Gel hidratante Aloe Vera de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -2105,14 +2034,14 @@
     "id": "LV-1085",
     "sku": "LV-1085",
     "barcode": "677144890097",
-    "name": "Splash Corporal de maracuya x 100 ml",
+    "name": "Splash Corporal de maracuyazo x 100 ml",
     "brand": "Purpure",
     "category": "Corporal",
     "subcategory": "Corporal",
     "price": 19000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
     "description": "Splash Corporal de maracuya x 100 ml de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -2356,7 +2285,7 @@
     "category": "Corporal",
     "subcategory": "Corporal",
     "price": 29000,
-    "stock": 3,
+    "stock": 5,
     "available": true,
     "isOut": false,
     "description": "Splash nuevo x200ml Bubble gum de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -2900,9 +2829,9 @@
     "category": "Corporal",
     "subcategory": "Corporal",
     "price": 44000,
-    "stock": 1,
-    "available": true,
-    "isOut": false,
+    "stock": 0,
+    "available": false,
+    "isOut": true,
     "description": "Kit corporal x3 sweet cherry de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -3566,14 +3495,14 @@
     "id": "LV-1145",
     "sku": "LV-1145",
     "barcode": "7707375604187",
-    "name": "Fijador de maquillaje",
+    "name": "Fijador de maquillaje tono Pepino",
     "brand": "Lula",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 18000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
     "description": "Fijador de maquillaje de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -3584,7 +3513,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "Pepino"
   },
   {
     "id": "LV-1146",
@@ -3620,9 +3550,9 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 49900,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
     "description": "Fijador extreme fix x120ml de la marca Naba. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -3644,7 +3574,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 32000,
-    "stock": 2,
+    "stock": 6,
     "available": true,
     "isOut": false,
     "description": "Fijador extreme fix x60ml de la marca Naba. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -3693,9 +3623,9 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 33000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 11,
+    "available": true,
+    "isOut": false,
     "description": "Fijador en aerosol pequeño de la marca Sagui. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -4111,7 +4041,7 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 39900,
-    "stock": 2,
+    "stock": 1,
     "available": true,
     "isOut": false,
     "description": "Shampoo de emergencia capilar de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -4159,7 +4089,7 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 39900,
-    "stock": 2,
+    "stock": 1,
     "available": true,
     "isOut": false,
     "description": "Tratamiento emergencia capilar de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -4692,7 +4622,7 @@
     "category": "Corporal",
     "subcategory": "Corporal",
     "price": 29000,
-    "stock": 2,
+    "stock": 1,
     "available": true,
     "isOut": false,
     "description": "Splash corporal paisita dulce de la marca Coco pink. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -4757,7 +4687,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1193",
@@ -4783,7 +4714,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04"
   },
   {
     "id": "LV-1194",
@@ -4809,7 +4741,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1195",
@@ -4946,9 +4879,9 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 39900,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
     "description": "Mascarilla capilar de cebolla de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -5067,7 +5000,7 @@
     "category": "Accesorios de Maquillaje",
     "subcategory": "Accesorios de Maquillaje",
     "price": 26000,
-    "stock": 2,
+    "stock": 1,
     "available": true,
     "isOut": false,
     "description": "cosmetiquera de tela de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -5090,8 +5023,8 @@
     "brand": "Sara marin",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 10000,
-    "stock": 7,
+    "price": 11500,
+    "stock": 8,
     "available": true,
     "isOut": false,
     "description": "Pestañas de tira de la marca Sara marin. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -5187,7 +5120,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 8500,
-    "stock": 4,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Pegante negro de pestañas de la marca Salon pro. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -5250,7 +5183,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "3 y 3,4 amelia y emma (mismo codigo)"
   },
   {
     "id": "LV-1214",
@@ -5274,7 +5208,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "2 y 1 Elena y mariana (mismo codigo)"
   },
   {
     "id": "LV-1215",
@@ -5348,7 +5283,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo base soft bloom compact tono 01.webp"
+    "image": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo base soft bloom compact tono 01.webp",
+    "tone": "01"
   },
   {
     "id": "LV-1218",
@@ -5359,7 +5295,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 33000,
-    "stock": 4,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Logra un acabado perfecto con el polvo base compacto efecto terciopelo (velvet), diseñado para brindarte una cobertura total y una piel suave, uniforme y sin imperfecciones.\n\nBeneficios:\n\n- Full cobertura para un acabado impecable\n- Efecto terciopelo: piel suave y lisa\n- Ayuda a controlar el brillo\n- Textura ligera y fácil de aplicar\n\nEnriquecido con: Centella asiática, extracto de arroz y caléndula",
@@ -5373,7 +5309,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo base soft bloom compact tono 02.webp"
+    "image": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo base soft bloom compact tono 02.webp",
+    "tone": "02"
   },
   {
     "id": "LV-1219",
@@ -5398,7 +5335,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo base soft bloom compact tono 03.webp"
+    "image": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo base soft bloom compact tono 03.webp",
+    "tone": "03"
   },
   {
     "id": "LV-1220",
@@ -5751,7 +5689,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 Carlota"
   },
   {
     "id": "LV-1234",
@@ -5800,7 +5739,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "arequipe"
   },
   {
     "id": "LV-1236",
@@ -5859,7 +5799,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 42000,
-    "stock": 3,
+    "stock": 1,
     "available": true,
     "isOut": false,
     "description": "Set de 2 polvos sueltos Bloomshell en un solo empaque. Disponible en 3 combinaciones:  02 Peach/Pink, 03 White/Natural y 04 Matte Pink/Luminoso Pink.",
@@ -5873,7 +5813,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo suelto x2 - set powder tono 03.webp"
+    "image": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo suelto x2 - set powder tono 03.webp",
+    "tone": "03 White/Natural"
   },
   {
     "id": "LV-1239",
@@ -5898,7 +5839,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo suelto x2 - set powder tono 02.webp"
+    "image": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo suelto x2 - set powder tono 02.webp",
+    "tone": "02 Peach/pink"
   },
   {
     "id": "LV-1240",
@@ -5909,7 +5851,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 24000,
-    "stock": 3,
+    "stock": 2,
     "available": true,
     "isOut": false,
     "description": "Polvo suelto traslucido de la marca Samy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -6059,7 +6001,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 8500,
-    "stock": 2,
+    "stock": 1,
     "available": true,
     "isOut": false,
     "description": "El Papel Absorbente de Rosas Paper Rose de Bloomshell es el aliado perfecto para mantener tu piel fresca y libre de brillo durante el día. Elaborado con extracto natural de rosas, equilibra la grasa facial sin resecar, dejando una sensación suave y limpia en cada uso. Su textura ultrafina absorbe el exceso de sebo al instante, ayudando a conservar el maquillaje intacto y un acabado natural. Ideal para pieles mixtas o grasas que buscan control y frescura en todo momento.",
@@ -6099,7 +6041,8 @@
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04"
   },
   {
     "id": "LV-1248",
@@ -6110,9 +6053,9 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 19000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
     "description": "Pegante de pestañas transparente de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -6149,7 +6092,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/polvos/bloomshell - papelitos con polvo - bloom powder paper tono1.webp"
+    "image": "/catalogo-img/Bloomshell/polvos/bloomshell - papelitos con polvo - bloom powder paper tono1.webp",
+    "tone": "01"
   },
   {
     "id": "LV-1250",
@@ -6174,7 +6118,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Bases/bloomshell- base en barra - bloom full cover tono 5.webp"
+    "image": "/catalogo-img/Bloomshell/Bases/bloomshell- base en barra - bloom full cover tono 5.webp",
+    "tone": "05"
   },
   {
     "id": "LV-1251",
@@ -6199,13 +6144,14 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Bases/bloomshell- base cushion - bloomcushion tono 3.webp"
+    "image": "/catalogo-img/Bloomshell/Bases/bloomshell- base cushion - bloomcushion tono 3.webp",
+    "tone": "03"
   },
   {
     "id": "LV-1252",
     "sku": "LV-1252",
     "barcode": "7707559884091",
-    "name": "Base 2 en 1 tono 01",
+    "name": "Base 2 en 1 tono 01 Katy",
     "brand": "Anik",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -6225,13 +6171,14 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 Katy"
   },
   {
     "id": "LV-1253",
     "sku": "LV-1253",
     "barcode": "7707559886453",
-    "name": "Base 2 en 1 tono 02",
+    "name": "Base 2 en 1 tono 02 Taylor",
     "brand": "Anik",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -6251,13 +6198,14 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 Taylor"
   },
   {
     "id": "LV-1254",
     "sku": "LV-1254",
     "barcode": "7707559882387",
-    "name": "Base 2 en 1 tono 03",
+    "name": "Base 2 en 1 tono 03 Dua",
     "brand": "Anik",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -6277,13 +6225,14 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 Dua"
   },
   {
     "id": "LV-1255",
     "sku": "LV-1255",
     "barcode": "7707559889867",
-    "name": "Base 2 en 1 tono 04",
+    "name": "Base 2 en 1 tono 04 Selena",
     "brand": "Anik",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -6303,7 +6252,8 @@
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04 Selena"
   },
   {
     "id": "LV-1256",
@@ -6328,7 +6278,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1257",
@@ -6353,7 +6304,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1258",
@@ -6378,7 +6330,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03"
   },
   {
     "id": "LV-1259",
@@ -6404,7 +6357,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 light"
   },
   {
     "id": "LV-1260",
@@ -6430,7 +6384,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 porcelain"
   },
   {
     "id": "LV-1261",
@@ -6456,7 +6411,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 cream"
   },
   {
     "id": "LV-1262",
@@ -6466,7 +6422,7 @@
     "brand": "Montoc",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 60000,
+    "price": 61000,
     "stock": 1,
     "available": true,
     "isOut": false,
@@ -6481,7 +6437,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "1.5"
   },
   {
     "id": "LV-1263",
@@ -6491,10 +6448,10 @@
     "brand": "Montoc",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 60000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "price": 61000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
     "description": "Tinta facial glow filter tono 2.0 de la marca Montoc. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -6506,7 +6463,8 @@
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "2.0"
   },
   {
     "id": "LV-1264",
@@ -6517,7 +6475,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 28000,
-    "stock": 2,
+    "stock": 4,
     "available": true,
     "isOut": false,
     "description": "Base mate tono 02 de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -6532,7 +6490,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1265",
@@ -6543,7 +6502,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 28000,
-    "stock": 2,
+    "stock": 5,
     "available": true,
     "isOut": false,
     "description": "Base mate tono 03 de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -6558,7 +6517,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03"
   },
   {
     "id": "LV-1266",
@@ -6584,7 +6544,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04"
   },
   {
     "id": "LV-1267",
@@ -6595,7 +6556,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 28000,
-    "stock": 2,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Base mate tono 05 de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -6610,7 +6571,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "05"
   },
   {
     "id": "LV-1268",
@@ -6636,7 +6598,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono2.webp"
+    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono2.webp",
+    "tone": "02"
   },
   {
     "id": "LV-1269",
@@ -6736,7 +6699,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "luce"
   },
   {
     "id": "LV-1273",
@@ -6760,13 +6724,14 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "4"
   },
   {
     "id": "LV-1274",
     "sku": "LV-1274",
     "barcode": "7707559882646",
-    "name": "Rubor liquido tono 1 lily",
+    "name": "Rubor liquido tono 01 lily",
     "brand": "Anik",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -6786,7 +6751,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 lily"
   },
   {
     "id": "LV-1275",
@@ -6813,7 +6779,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 ellie"
   },
   {
     "id": "LV-1276",
@@ -6840,7 +6807,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 zoe"
   },
   {
     "id": "LV-1277",
@@ -6867,7 +6835,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "05 pink crush"
   },
   {
     "id": "LV-1278",
@@ -6894,7 +6863,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "06 martini"
   },
   {
     "id": "LV-1279",
@@ -6921,7 +6891,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor liquido - Bloom floral liquid tono2.webp"
+    "image": "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor liquido - Bloom floral liquid tono2.webp",
+    "tone": "01"
   },
   {
     "id": "LV-1280",
@@ -6945,7 +6916,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1281",
@@ -6970,7 +6942,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 pink lemonade"
   },
   {
     "id": "LV-1282",
@@ -6995,7 +6968,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 tan line"
   },
   {
     "id": "LV-1283",
@@ -7020,7 +6994,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 toasty"
   },
   {
     "id": "LV-1284",
@@ -7045,7 +7020,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04 that girl"
   },
   {
     "id": "LV-1285",
@@ -7070,7 +7046,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "05 berry me"
   },
   {
     "id": "LV-1286",
@@ -7106,7 +7083,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 31000,
-    "stock": 9,
+    "stock": 18,
     "available": true,
     "isOut": false,
     "description": "Got2b de la marca got2b. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -7130,7 +7107,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 18000,
-    "stock": 30,
+    "stock": 29,
     "available": true,
     "isOut": false,
     "description": "Laminador de cejas con aceite de ricino, de Bloomshell, para dar forma y fijar tus cejas.\n\nSu fórmula no deja residuos, así que puedes usarlo antes del maquillaje. Con este laminador, peinar tus cejas es sencillo y logras un acabado limpio y ordenado.\n\nMantiene tus cejas en su lugar durante todo el día. Es perfecto si buscas un look pulido y natural.",
@@ -7256,7 +7233,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 24000,
-    "stock": 4,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Nuestra Flash Lash llena de vida tu mirada gracias al diseño de su cepillo que te dará precisión y te permite maquillar fácilmente todas tus pestañas",
@@ -7306,7 +7283,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 20000,
-    "stock": 4,
+    "stock": 16,
     "available": true,
     "isOut": false,
     "description": "Pestañina profesional de la marca Prosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -7354,7 +7331,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 20000,
-    "stock": 17,
+    "stock": 16,
     "available": true,
     "isOut": false,
     "description": "Pestañina maxi volumen silicon de la marca Prosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -7378,7 +7355,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 20000,
-    "stock": 12,
+    "stock": 24,
     "available": true,
     "isOut": false,
     "description": "Pestañina microfibra de la marca Prosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -7402,7 +7379,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 20000,
-    "stock": 4,
+    "stock": 14,
     "available": true,
     "isOut": false,
     "description": "Pestañina maxi volumen de la marca Prosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -7450,7 +7427,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 20000,
-    "stock": 20,
+    "stock": 18,
     "available": true,
     "isOut": false,
     "description": "Pestañina profesional silicon de la marca Prosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -7488,7 +7465,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 arena"
   },
   {
     "id": "LV-1303",
@@ -7539,7 +7517,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Contornos/bloomshell - contorno en barra - bloom definer tono 02.webp"
+    "image": "/catalogo-img/Bloomshell/Contornos/bloomshell - contorno en barra - bloom definer tono 02.webp",
+    "tone": "02 bronzy"
   },
   {
     "id": "LV-1305",
@@ -7564,7 +7543,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04"
   },
   {
     "id": "LV-1306",
@@ -7590,7 +7570,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04 nude"
   },
   {
     "id": "LV-1307",
@@ -7616,7 +7597,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 bone"
   },
   {
     "id": "LV-1308",
@@ -7626,7 +7608,7 @@
     "brand": "Lula",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 18000,
+    "price": 17000,
     "stock": 2,
     "available": true,
     "isOut": false,
@@ -7642,7 +7624,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03"
   },
   {
     "id": "LV-1309",
@@ -7652,7 +7635,7 @@
     "brand": "Lula",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 18000,
+    "price": 17000,
     "stock": 3,
     "available": true,
     "isOut": false,
@@ -7668,7 +7651,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04"
   },
   {
     "id": "LV-1310",
@@ -7678,10 +7662,10 @@
     "brand": "Lula",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 18000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "price": 17000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
     "description": "Corrector liquido tono 05 de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -7694,18 +7678,19 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "05"
   },
   {
     "id": "LV-1311",
     "sku": "LV-1311",
     "barcode": "7708951146794",
-    "name": "Corrector liquido",
+    "name": "Corrector liquido tono honey",
     "brand": "Dolce bella",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 18000,
-    "stock": 8,
+    "price": 19000,
+    "stock": 7,
     "available": true,
     "isOut": false,
     "description": "Corrector Líquido de Dolce Bella de alta pigmentación: su textura cremosa y suave lo convierte en la mejor opción para ocultar ojeras e imperfecciones, hidratar la zona y aportar un acabado luminoso y natural a tu piel.\n\nBeneficios y características:\n- Alta pigmentación que cubre ojeras, manchas e imperfecciones.\n- Textura cremosa y suave de fácil difuminación que no reseca.\n- Hidrata el contorno y aporta un acabado luminoso y fresco.\n- Tonos de referencia: Honey, Beige, Ivory, Caramel y Tan.\n\nModo de uso:\nAplica pequeños puntos en la zona de las ojeras o imperfecciones con su aplicador y difumina suavemente a toquecitos con esponja húmeda, brocha o la yema de los dedos.",
@@ -7719,7 +7704,8 @@
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "honey"
   },
   {
     "id": "LV-1312",
@@ -7746,7 +7732,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores mini/bloomshell-correctormini-tono1.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores mini/bloomshell-correctormini-tono1.webp",
+    "tone": "01"
   },
   {
     "id": "LV-1313",
@@ -7774,7 +7761,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono0.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono0.webp",
+    "tone": "00"
   },
   {
     "id": "LV-1314",
@@ -7801,7 +7789,8 @@
     "isNew": false,
     "isBestseller": true,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono2.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono2.webp",
+    "tone": "02"
   },
   {
     "id": "LV-1315",
@@ -7829,7 +7818,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "00"
   },
   {
     "id": "LV-1316",
@@ -7840,7 +7830,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 35000,
-    "stock": 3,
+    "stock": 5,
     "available": true,
     "isOut": false,
     "description": "Corrector pequeño tono 01 de la marca Majikal. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -7857,7 +7847,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1317",
@@ -7868,7 +7859,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 35000,
-    "stock": 3,
+    "stock": 6,
     "available": true,
     "isOut": false,
     "description": "Corrector pequeño tono 02 de la marca Majikal. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -7885,7 +7876,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1318",
@@ -7896,7 +7888,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 35000,
-    "stock": 4,
+    "stock": 6,
     "available": true,
     "isOut": false,
     "description": "Corrector pequeño tono 03 de la marca Majikal. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -7913,7 +7905,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03"
   },
   {
     "id": "LV-1319",
@@ -7924,7 +7917,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 35000,
-    "stock": 3,
+    "stock": 4,
     "available": true,
     "isOut": false,
     "description": "Corrector pequeño tono 04 de la marca Majikal. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -7941,7 +7934,8 @@
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04"
   },
   {
     "id": "LV-1320",
@@ -7968,7 +7962,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono0.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono0.webp",
+    "tone": "00"
   },
   {
     "id": "LV-1321",
@@ -7995,7 +7990,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono1.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono1.webp",
+    "tone": "01"
   },
   {
     "id": "LV-1322",
@@ -8022,7 +8018,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono2.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono2.webp",
+    "tone": "02"
   },
   {
     "id": "LV-1323",
@@ -8049,7 +8046,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono3.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono3.webp",
+    "tone": "03"
   },
   {
     "id": "LV-1324",
@@ -8076,7 +8074,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono4.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono4.webp",
+    "tone": "04"
   },
   {
     "id": "LV-1325",
@@ -8103,7 +8102,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "Petal"
   },
   {
     "id": "LV-1326",
@@ -8130,7 +8130,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "Gleam"
   },
   {
     "id": "LV-1327",
@@ -8157,7 +8158,8 @@
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "Ivory"
   },
   {
     "id": "LV-1328",
@@ -8184,7 +8186,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "Clay"
   },
   {
     "id": "LV-1329",
@@ -8211,7 +8214,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "shade"
   },
   {
     "id": "LV-1330",
@@ -8264,7 +8268,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/iluminadores/atenea - iluminador compacto - sublime dorado 1.webp"
+    "image": "/catalogo-img/atenea/iluminadores/atenea - iluminador compacto - sublime dorado 1.webp",
+    "tone": "afterglow"
   },
   {
     "id": "LV-1332",
@@ -8289,7 +8294,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1333",
@@ -8314,7 +8320,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "golden"
   },
   {
     "id": "LV-1334",
@@ -8345,7 +8352,7 @@
     "id": "LV-1335",
     "sku": "LV-1335",
     "barcode": "736372667007",
-    "name": "Sombra cremosa individual  tono boreal",
+    "name": "Sombra cremosa individual tono boreal",
     "brand": "Atenea",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -8371,7 +8378,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp"
+    "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
+    "tone": "boreal"
   },
   {
     "id": "LV-1336",
@@ -8395,7 +8403,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1337",
@@ -8419,7 +8428,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04"
   },
   {
     "id": "LV-1338",
@@ -8443,7 +8453,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "05"
   },
   {
     "id": "LV-1339",
@@ -8454,7 +8465,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 21000,
-    "stock": 1,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Iluminador tono 01 sunset royal de la marca Samy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -8467,7 +8478,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 sunset royal"
   },
   {
     "id": "LV-1340",
@@ -8478,7 +8490,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 21000,
-    "stock": 1,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Iluminador tono 02 sunset sparks de la marca Samy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -8491,7 +8503,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 sunset sparks"
   },
   {
     "id": "LV-1341",
@@ -8526,10 +8539,10 @@
     "brand": "Purpure",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 15000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "price": 13000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
     "description": "Rubor en polvo tono 01 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -8540,7 +8553,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1343",
@@ -8589,7 +8603,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "iris"
   },
   {
     "id": "LV-1345",
@@ -8640,7 +8655,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "so pretty"
   },
   {
     "id": "LV-1347",
@@ -8676,7 +8692,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 30000,
-    "stock": 5,
+    "stock": 4,
     "available": true,
     "isOut": false,
     "description": "Mia blush tono 01 de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -8690,7 +8706,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1349",
@@ -8715,7 +8732,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1350",
@@ -8741,7 +8759,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1351",
@@ -8767,7 +8786,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor velvet crush x3 tono 07 lavanda purple.webp"
+    "image": "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor velvet crush x3 tono 07 lavanda purple.webp",
+    "tone": "07"
   },
   {
     "id": "LV-1352",
@@ -8792,7 +8812,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "princess"
   },
   {
     "id": "LV-1353",
@@ -8817,7 +8838,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "coral"
   },
   {
     "id": "LV-1354",
@@ -8828,9 +8850,9 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 45000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
     "description": "Sabemos que el toque final siempre vale x2.\nNuevos rubores dúo: 3 tonos versátiles y atemporales pensados para crear maquillajes clásicos, glamurosos y muy frescos.\nCon textura suave, cremosa y sedosa. Fáciles de difuminar y de larga duración. Aplica hasta obtener la intensidad del color deseada.",
     "benefits": "Fórmula 2 en 1, alta pigmentación y fijación todo el día.",
     "howToUse": "Sonríe y aplica en las manzanas de las mejillas difuminando hacia las sienes.",
@@ -8846,7 +8868,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/rubores/atenea - rubor duo - allure - pink crush.webp"
+    "image": "/catalogo-img/atenea/rubores/atenea - rubor duo - allure - pink crush.webp",
+    "tone": "pink crush"
   },
   {
     "id": "LV-1355",
@@ -8875,7 +8898,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/rubores/atenea - rubor duo - allure - night cherry.webp"
+    "image": "/catalogo-img/atenea/rubores/atenea - rubor duo - allure - night cherry.webp",
+    "tone": "night cherry"
   },
   {
     "id": "LV-1356",
@@ -8904,7 +8928,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/rubores/atenea - rubor duo - allure - orange weekend.webp"
+    "image": "/catalogo-img/atenea/rubores/atenea - rubor duo - allure - orange weekend.webp",
+    "tone": "orange weekend"
   },
   {
     "id": "LV-1357",
@@ -8930,7 +8955,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor velvet crush x3 tono 03 warm terracota.webp"
+    "image": "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor velvet crush x3 tono 03 warm terracota.webp",
+    "tone": "03"
   },
   {
     "id": "LV-1358",
@@ -8956,7 +8982,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 taylor"
   },
   {
     "id": "LV-1359",
@@ -8982,7 +9009,8 @@
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 selena"
   },
   {
     "id": "LV-1360",
@@ -9008,7 +9036,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04 katy"
   },
   {
     "id": "LV-1361",
@@ -9034,7 +9063,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "05 kitty"
   },
   {
     "id": "LV-1362",
@@ -9058,7 +9088,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 iconic"
   },
   {
     "id": "LV-1363",
@@ -9068,7 +9099,7 @@
     "brand": "Enchanté",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 35001,
+    "price": 35000,
     "stock": 7,
     "available": true,
     "isOut": false,
@@ -9108,7 +9139,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1365",
@@ -9136,7 +9168,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/rubores/atenea - rubor dorado sublime - portada abierta.webp"
+    "image": "/catalogo-img/atenea/rubores/atenea - rubor dorado sublime - portada abierta.webp",
+    "tone": "radiant rose"
   },
   {
     "id": "LV-1366",
@@ -9164,7 +9197,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/rubores/atenea - rubor compacto - sublime cuadrado 1.webp"
+    "image": "/catalogo-img/atenea/rubores/atenea - rubor compacto - sublime cuadrado 1.webp",
+    "tone": "sundown"
   },
   {
     "id": "LV-1367",
@@ -9192,7 +9226,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/rubores/atenea - rubor compacto - sublime cuadrado 1.webp"
+    "image": "/catalogo-img/atenea/rubores/atenea - rubor compacto - sublime cuadrado 1.webp",
+    "tone": "radiant"
   },
   {
     "id": "LV-1368",
@@ -9219,7 +9254,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores mini/bloomshell-correctormini-tono3.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores mini/bloomshell-correctormini-tono3.webp",
+    "tone": "03"
   },
   {
     "id": "LV-1369",
@@ -9247,7 +9283,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono4.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono4.webp",
+    "tone": "04"
   },
   {
     "id": "LV-1370",
@@ -9275,7 +9312,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono5.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono5.webp",
+    "tone": "05"
   },
   {
     "id": "LV-1371",
@@ -9302,7 +9340,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-myconcealer-linea-10ml.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-myconcealer-linea-10ml.webp",
+    "tone": "4,5"
   },
   {
     "id": "LV-1372",
@@ -9330,7 +9369,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono9.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono9.webp",
+    "tone": "09"
   },
   {
     "id": "LV-1373",
@@ -9357,7 +9397,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono0.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono0.webp",
+    "tone": "00"
   },
   {
     "id": "LV-1374",
@@ -9368,7 +9409,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 37000,
-    "stock": 3,
+    "stock": 2,
     "available": true,
     "isOut": false,
     "description": "Cobertura, hidratación y aplicación fácil en un solo producto.\nEl corrector de ojeras BloomShell My Concealer New está formulado con ácido hialurónico y vitamina E, ofreciendo un acabado uniforme, natural y luminoso que disimula imperfecciones, ojeras y signos de fatiga mientras cuida tu piel.\n\nSu brocha gruesa tipo esponja permite una aplicación rápida, suave y precisa. Ideal para todo tipo de piel.\n\n🌿 Hidrata mientras cubre\n💧 Fórmula ligera con ingredientes activos\n👁 Tonos versátiles para distintos subtonos de piel",
@@ -9384,7 +9425,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono1.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono1.webp",
+    "tone": "01"
   },
   {
     "id": "LV-1375",
@@ -9411,7 +9453,8 @@
     "isNew": false,
     "isBestseller": true,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono3.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono3.webp",
+    "tone": "03"
   },
   {
     "id": "LV-1376",
@@ -9438,7 +9481,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono4.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono4.webp",
+    "tone": "04"
   },
   {
     "id": "LV-1377",
@@ -9465,7 +9509,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono6.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores xl/bloomshell-correctorxl-tono6.webp",
+    "tone": "06"
   },
   {
     "id": "LV-1378",
@@ -9491,7 +9536,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono2,5.webp"
+    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono2,5.webp",
+    "tone": "2,5"
   },
   {
     "id": "LV-1379",
@@ -9517,7 +9563,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono3.webp"
+    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono3.webp",
+    "tone": "03"
   },
   {
     "id": "LV-1380",
@@ -9543,7 +9590,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono4.webp"
+    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono4.webp",
+    "tone": "04"
   },
   {
     "id": "LV-1381",
@@ -9569,7 +9617,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono4,2.webp"
+    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono4,2.webp",
+    "tone": "4,2"
   },
   {
     "id": "LV-1382",
@@ -9595,7 +9644,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono4,5.webp"
+    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono4,5.webp",
+    "tone": "4,5"
   },
   {
     "id": "LV-1383",
@@ -9621,7 +9671,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono4,8.webp"
+    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono4,8.webp",
+    "tone": "4,8"
   },
   {
     "id": "LV-1384",
@@ -9647,7 +9698,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono5.webp"
+    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono5.webp",
+    "tone": "05"
   },
   {
     "id": "LV-1385",
@@ -9673,7 +9725,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono6.webp"
+    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation tono6.webp",
+    "tone": "06"
   },
   {
     "id": "LV-1386",
@@ -9735,7 +9788,7 @@
     "brand": "Lula",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 18000,
+    "price": 17000,
     "stock": 2,
     "available": true,
     "isOut": false,
@@ -9751,7 +9804,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1389",
@@ -9762,7 +9816,7 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 40000,
-    "stock": 4,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Perfume para el cabello de alta duración con aroma a postre irresistible (sandía jugosa, caramelo tostado y vainilla solar). Contiene glitter que deja un acabado luminoso en el cabello y la piel, por lo que también puedes usarlo como body mist para completar tu rutina con un aroma delicioso hasta por 48 h.\n\nBeneficios:\n- Hasta 48 horas de duración.\n- Body mist con extra glow y destellos de glitter.\n- Nuevas fragancias gourmand.\n- Con aloe vera, aceite de argán y vitamina E.\n- Fórmula ligera sin sensación grasosa.\n\nModo de uso:\nAgita bien y aplica sobre el cuerpo como tu perfume habitual para dejar el aroma y los destellos de brillo. En el cabello aplícalo seco o húmedo a una distancia aproximada de 20 cm, entre 3 y 6 splash según el largo y el volumen. Puedes peinar después para distribuir el perfume uniformemente.\n\nIngredientes clave:\n- 🌿 Aloe vera: ayuda a hidratar y aportar suavidad.\n- ✨ Aceite de argán: ayuda a nutrir y aportar brillo.\n- 💛 Vitamina E: ayuda a proteger y cuidar la piel y el cabello.",
@@ -9807,14 +9861,14 @@
     "id": "LV-1391",
     "sku": "LV-1391",
     "barcode": "7709225678409",
-    "name": "acondicionador de cebolla",
+    "name": "Acondicionador de cebolla",
     "brand": "Milagros",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 39900,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
     "description": "acondicionador de cebolla de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -9925,7 +9979,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml 1.webp"
+    "image": "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml 1.webp",
+    "tone": "02 porcelain"
   },
   {
     "id": "LV-1396",
@@ -9953,7 +10008,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml 1.webp"
+    "image": "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml 1.webp",
+    "tone": "03 Cream"
   },
   {
     "id": "LV-1397",
@@ -9981,7 +10037,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml 1.webp"
+    "image": "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml 1.webp",
+    "tone": "04 vainilla"
   },
   {
     "id": "LV-1398",
@@ -10129,7 +10186,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "1"
   },
   {
     "id": "LV-1404",
@@ -10153,7 +10211,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "1"
   },
   {
     "id": "LV-1405",
@@ -10188,9 +10247,9 @@
     "category": "Maquillaje",
     "subcategory": "Labios",
     "price": 18000,
-    "stock": 1,
-    "available": true,
-    "isOut": false,
+    "stock": 0,
+    "available": false,
+    "isOut": true,
     "description": "Un toque de color intenso para unos labios que se roban todas las miradas. La Tinta de Labios Bloom Bonbón Rojo de Bloomshell aporta un tono rojo vibrante que realza los labios y permite construir la intensidad según el acabado que quieras lograr.\n\nCuenta con un práctico aplicador que facilita distribuir el producto y definir los labios. Su presentación inspirada en un bonbón le da un diseño coqueto y diferente, perfecto para llevar en la cosmetiquera.\n\nModo de uso: Aplica directamente sobre los labios y difumina para un efecto más suave, o agrega más capas para conseguir un color más intenso",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -10302,7 +10361,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03"
   },
   {
     "id": "LV-1411",
@@ -10327,7 +10387,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1412",
@@ -10351,7 +10412,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04"
   },
   {
     "id": "LV-1413",
@@ -10378,13 +10440,14 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/labios/atenea - lip oil - abierto.webp"
+    "image": "/catalogo-img/atenea/labios/atenea - lip oil - abierto.webp",
+    "tone": "soft red"
   },
   {
     "id": "LV-1414",
     "sku": "LV-1414",
     "barcode": "7707375608079",
-    "name": "Lip oil tinted Tono spicy",
+    "name": "Lip oil tinted tono spicy",
     "brand": "Atenea",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -10405,7 +10468,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/labios/atenea - lip oil - abierto.webp"
+    "image": "/catalogo-img/atenea/labios/atenea - lip oil - abierto.webp",
+    "tone": "spicy"
   },
   {
     "id": "LV-1415",
@@ -10432,7 +10496,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/labios/atenea - lip oil - abierto.webp"
+    "image": "/catalogo-img/atenea/labios/atenea - lip oil - abierto.webp",
+    "tone": "cherry bliss"
   },
   {
     "id": "LV-1416",
@@ -10459,7 +10524,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/labios/atenea - lip oil - abierto.webp"
+    "image": "/catalogo-img/atenea/labios/atenea - lip oil - abierto.webp",
+    "tone": "candy glaze"
   },
   {
     "id": "LV-1417",
@@ -10494,7 +10560,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 20000,
-    "stock": 4,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Brillo aura tono 01 de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -10508,7 +10574,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1419",
@@ -10533,7 +10600,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03"
   },
   {
     "id": "LV-1420",
@@ -10558,7 +10626,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1421",
@@ -10583,7 +10652,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1422",
@@ -10608,7 +10678,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03"
   },
   {
     "id": "LV-1423",
@@ -10719,7 +10790,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 16000,
-    "stock": 9,
+    "stock": 8,
     "available": true,
     "isOut": false,
     "description": "Purpure kiss mate de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -10910,7 +10981,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "wine"
   },
   {
     "id": "LV-1435",
@@ -10959,7 +11031,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04"
   },
   {
     "id": "LV-1437",
@@ -11086,7 +11159,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/labios/atenea - click lipstick - destapado.webp"
+    "image": "/catalogo-img/atenea/labios/atenea - click lipstick - destapado.webp",
+    "tone": "pizzazz"
   },
   {
     "id": "LV-1442",
@@ -11114,7 +11188,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/labios/atenea - click lipstick - destapado.webp"
+    "image": "/catalogo-img/atenea/labios/atenea - click lipstick - destapado.webp",
+    "tone": "amber"
   },
   {
     "id": "LV-1443",
@@ -11142,13 +11217,14 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/labios/atenea - click lipstick - destapado.webp"
+    "image": "/catalogo-img/atenea/labios/atenea - click lipstick - destapado.webp",
+    "tone": "bittersweet"
   },
   {
     "id": "LV-1444",
     "sku": "LV-1444",
     "barcode": "677144890240",
-    "name": "Lip gloss pop",
+    "name": "Labial matte liquido pop tono 01",
     "brand": "Purpure",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -11167,7 +11243,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1445",
@@ -11193,7 +11270,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 kim"
   },
   {
     "id": "LV-1446",
@@ -11219,7 +11297,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 diva"
   },
   {
     "id": "LV-1447",
@@ -11281,9 +11360,9 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 21000,
-    "stock": 1,
-    "available": true,
-    "isOut": false,
+    "stock": 0,
+    "available": false,
+    "isOut": true,
     "description": "Labial mate tono 01 eternal rome de la marca Samy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -11294,7 +11373,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 eternal rome"
   },
   {
     "id": "LV-1450",
@@ -11318,7 +11398,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04 miami vibes"
   },
   {
     "id": "LV-1451",
@@ -11345,7 +11426,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 glam cake"
   },
   {
     "id": "LV-1452",
@@ -11372,7 +11454,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 candy cloud"
   },
   {
     "id": "LV-1453",
@@ -11399,7 +11482,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04 marshmallow"
   },
   {
     "id": "LV-1454",
@@ -11458,7 +11542,7 @@
     "category": "Accesorios de Maquillaje",
     "subcategory": "Accesorios de Maquillaje",
     "price": 7000,
-    "stock": 42,
+    "stock": 41,
     "available": true,
     "isOut": false,
     "description": "deal para aplicar y difuminar productos en crema, logrando un acabado natural. Lo puedes humedecer para un acabado más fresco y clean.🌟🥚 Su lado biselado te permitirá aplicar los productos con mayor precisión.",
@@ -11582,7 +11666,7 @@
     "brand": "Atenea",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 14000,
+    "price": 15000,
     "stock": 2,
     "available": true,
     "isOut": false,
@@ -11600,7 +11684,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/labios/atenea - delineador de labios - lapiz pale pink.webp"
+    "image": "/catalogo-img/atenea/labios/atenea - delineador de labios - lapiz pale pink.webp",
+    "tone": "pale pink"
   },
   {
     "id": "LV-1462",
@@ -11610,10 +11695,10 @@
     "brand": "Atenea",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 14000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "price": 15000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
     "description": "El Color Pencil es un lápiz de labios y ojos que sirve para marcar y mapear líneas en esta zona del rostro, te permite realizar trazos finos, precisos y un cubrimiento perfecto, tiene una textura suave, cremosa y alta pigmentación, con el fin de darle un acabado más completo en tus looks de maquillaje.",
     "benefits": "Pigmentación intensa, resistente a la fricción.",
     "howToUse": "Delinea y rellena suavemente los labios.",
@@ -11628,7 +11713,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/labios/atenea - delineador de labios - lapiz pale pink.webp"
+    "image": "/catalogo-img/atenea/labios/atenea - delineador de labios - lapiz pale pink.webp",
+    "tone": "clear wine"
   },
   {
     "id": "LV-1463",
@@ -11654,7 +11740,8 @@
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04 girl latte"
   },
   {
     "id": "LV-1464",
@@ -11680,7 +11767,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 toasted love"
   },
   {
     "id": "LV-1465",
@@ -11708,7 +11796,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/labios/atenea - gel lip liner - fondo uniforme.webp"
+    "image": "/catalogo-img/atenea/labios/atenea - gel lip liner - fondo uniforme.webp",
+    "tone": "velvet coffee"
   },
   {
     "id": "LV-1466",
@@ -11736,7 +11825,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/labios/atenea - gel lip liner - fondo uniforme.webp"
+    "image": "/catalogo-img/atenea/labios/atenea - gel lip liner - fondo uniforme.webp",
+    "tone": "dusky muse"
   },
   {
     "id": "LV-1467",
@@ -11764,7 +11854,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/labios/atenea - gel lip liner - fondo uniforme.webp"
+    "image": "/catalogo-img/atenea/labios/atenea - gel lip liner - fondo uniforme.webp",
+    "tone": "nude whisper"
   },
   {
     "id": "LV-1468",
@@ -11792,7 +11883,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/labios/atenea - gel lip liner - fondo uniforme.webp"
+    "image": "/catalogo-img/atenea/labios/atenea - gel lip liner - fondo uniforme.webp",
+    "tone": "spice moccha"
   },
   {
     "id": "LV-1469",
@@ -12016,7 +12108,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 dark"
   },
   {
     "id": "LV-1478",
@@ -12065,7 +12158,8 @@
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "06"
   },
   {
     "id": "LV-1480",
@@ -12189,7 +12283,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "2"
   },
   {
     "id": "LV-1485",
@@ -12373,7 +12468,7 @@
     "category": "Accesorios de Maquillaje",
     "subcategory": "Accesorios de Maquillaje",
     "price": 21000,
-    "stock": 3,
+    "stock": 2,
     "available": true,
     "isOut": false,
     "description": "Brocha para base p103 de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -12731,7 +12826,7 @@
     "category": "Skincare",
     "subcategory": "Skincare",
     "price": 8000,
-    "stock": 2,
+    "stock": 1,
     "available": true,
     "isOut": false,
     "description": "Parche de acne en forma de estrella multicolor, contiene hydrocoloides y acido hialuronico que te permiten sanar el granito y extraerlo de un manera mas sencilla",
@@ -13065,7 +13160,8 @@
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 irresistible"
   },
   {
     "id": "LV-1520",
@@ -13093,7 +13189,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/rubores/atenea - rubor dorado sublime - portada abierta.webp"
+    "image": "/catalogo-img/atenea/rubores/atenea - rubor dorado sublime - portada abierta.webp",
+    "tone": "smooth pink"
   },
   {
     "id": "LV-1521",
@@ -13129,9 +13226,9 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 16000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
     "description": "Iluminador tono 01 de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -13142,7 +13239,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1523",
@@ -13167,7 +13265,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1524",
@@ -13192,7 +13291,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": true,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 white"
   },
   {
     "id": "LV-1525",
@@ -13217,7 +13317,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": true,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 natural"
   },
   {
     "id": "LV-1526",
@@ -13243,7 +13344,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 neutralizer"
   },
   {
     "id": "LV-1527",
@@ -13269,7 +13371,8 @@
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 Vanilla"
   },
   {
     "id": "LV-1528",
@@ -13295,7 +13398,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "05 beige"
   },
   {
     "id": "LV-1529",
@@ -13321,18 +13425,19 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "06 cinnamon"
   },
   {
     "id": "LV-1530",
     "sku": "LV-1530",
     "barcode": "781159407963",
-    "name": "Polvo suelto 1st scene x30g",
+    "name": "Polvo suelto 1st scene x35g",
     "brand": "Atenea",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 72000,
-    "stock": 2,
+    "stock": 6,
     "available": true,
     "isOut": false,
     "description": "Nuestro polvo suelto ofrece una cobertura alta, un acabado natural, unificado y mate, lo que lo convierte en el aliado ideal de cualquier look. Tiene como objetivo controlar el brillo y cubrir las necesidades de las pieles grasas y mixtas. Su función es matificar diferentes áreas del rostro, como lo es la zona T (nariz, frente y mentón).",
@@ -13373,39 +13478,14 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "00-1"
   },
   {
     "id": "LV-1532",
     "sku": "LV-1532",
     "barcode": "7707559888891",
     "name": "Corrector bonita tono 00-2",
-    "brand": "Anik",
-    "category": "Maquillaje",
-    "subcategory": "Maquillaje",
-    "price": 23500,
-    "stock": 4,
-    "available": true,
-    "isOut": false,
-    "description": "Cubre imperfecciones, Ilumina, Contornea textura cremosa e hidratante, su cobertura es media-alta y construible",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/anik/corrector/corrector liquido.webp",
-    "images": [
-      "/catalogo-img/anik/corrector/corrector liquido.webp",
-      "/catalogo-img/anik/corrector/corrector liquido tonos.webp",
-      "/catalogo-img/anik/corrector/Corrector bonita.webp"
-    ],
-    "lunaRecommends": false,
-    "isNew": false,
-    "isBestseller": false,
-    "hidden": false
-  },
-  {
-    "id": "LV-1533",
-    "sku": "LV-1533",
-    "barcode": "7707559883247",
-    "name": "Corrector bonita tono 02 radiant",
     "brand": "Anik",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -13425,13 +13505,14 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "00-2"
   },
   {
-    "id": "LV-1534",
-    "sku": "LV-1534",
-    "barcode": "7707559885869",
-    "name": "Corrector bonita tono 02-1",
+    "id": "LV-1533",
+    "sku": "LV-1533",
+    "barcode": "7707559883247",
+    "name": "Corrector bonita tono 02 radiant",
     "brand": "Anik",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -13451,7 +13532,35 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 radiant"
+  },
+  {
+    "id": "LV-1534",
+    "sku": "LV-1534",
+    "barcode": "7707559885869",
+    "name": "Corrector bonita tono 02-1",
+    "brand": "Anik",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 23500,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Cubre imperfecciones, Ilumina, Contornea textura cremosa e hidratante, su cobertura es media-alta y construible",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/catalogo-img/anik/corrector/corrector liquido.webp",
+    "images": [
+      "/catalogo-img/anik/corrector/corrector liquido.webp",
+      "/catalogo-img/anik/corrector/corrector liquido tonos.webp",
+      "/catalogo-img/anik/corrector/Corrector bonita.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": false,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "02-1"
   },
   {
     "id": "LV-1535",
@@ -13477,7 +13586,8 @@
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 honey"
   },
   {
     "id": "LV-1536",
@@ -13503,7 +13613,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04 ginger"
   },
   {
     "id": "LV-1537",
@@ -13556,7 +13667,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/rubores/atenea - rubor dorado sublime - portada abierta.webp"
+    "image": "/catalogo-img/atenea/rubores/atenea - rubor dorado sublime - portada abierta.webp",
+    "tone": "rosy coral"
   },
   {
     "id": "LV-1539",
@@ -13584,7 +13696,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/rubores/atenea - rubor compacto - sublime cuadrado 1.webp"
+    "image": "/catalogo-img/atenea/rubores/atenea - rubor compacto - sublime cuadrado 1.webp",
+    "tone": "sunset"
   },
   {
     "id": "LV-1540",
@@ -13595,7 +13708,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 39000,
-    "stock": 2,
+    "stock": 1,
     "available": true,
     "isOut": false,
     "description": "El iluminador compacto de la Línea Sublime, tiene un acabado luminoso que te da un glow natural gracias a su toque cremoso y efecto húmedo que se funde en tu piel.",
@@ -13612,7 +13725,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/iluminadores/atenea - iluminador compacto - sublime dorado 1.webp"
+    "image": "/catalogo-img/atenea/iluminadores/atenea - iluminador compacto - sublime dorado 1.webp",
+    "tone": "magnifisen"
   },
   {
     "id": "LV-1541",
@@ -13638,7 +13752,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 dua"
   },
   {
     "id": "LV-1542",
@@ -13649,7 +13764,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 22000,
-    "stock": 4,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Kit de cejas super completo, contiene pomada, sombra y una brocha con spollie. Tiene todo lo que necesitas para darle la horma perfecta a tus cejas de forma fácil. Es resistente al agua y de larga duración",
@@ -13663,7 +13778,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 medium"
   },
   {
     "id": "LV-1543",
@@ -13887,7 +14003,7 @@
     "id": "LV-1552",
     "sku": "LV-1552",
     "barcode": "677144889930",
-    "name": "Labial en barra pop star",
+    "name": "Labial en barra pop star tono 02 Diva",
     "brand": "Purpure",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -13905,7 +14021,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 Diva"
   },
   {
     "id": "LV-1553",
@@ -13936,14 +14053,14 @@
     "id": "LV-1554",
     "sku": "LV-1554",
     "barcode": "677144701997",
-    "name": "Rubor x3 pretty blush",
+    "name": "Rubor x3 pretty blush tono 01 Rebel",
     "brand": "Purpure",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 30000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
     "description": "Rubor x3 pretty blush de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -13955,7 +14072,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 Rebel"
   },
   {
     "id": "LV-1555",
@@ -14366,7 +14484,7 @@
     "category": "Accesorios de Maquillaje",
     "subcategory": "Accesorios de Maquillaje",
     "price": 8000,
-    "stock": 5,
+    "stock": 4,
     "available": true,
     "isOut": false,
     "description": "Beauty blender doble pastel de la marca Ruby face. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -14414,9 +14532,9 @@
     "category": "Accesorios de Maquillaje",
     "subcategory": "Accesorios de Maquillaje",
     "price": 20000,
-    "stock": 1,
-    "available": true,
-    "isOut": false,
+    "stock": 0,
+    "available": false,
+    "isOut": true,
     "description": "Brocha doble de polvo y rubor de la marca Ruby face. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -14760,7 +14878,7 @@
     "category": "Corporal",
     "subcategory": "Corporal",
     "price": 29000,
-    "stock": 2,
+    "stock": 1,
     "available": true,
     "isOut": false,
     "description": "Splash corporal costeñita tropical de la marca Coco pink. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -14900,7 +15018,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "salmon"
   },
   {
     "id": "LV-1593",
@@ -14929,7 +15048,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "palo de rosa"
   },
   {
     "id": "LV-1594",
@@ -14957,7 +15077,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "late"
   },
   {
     "id": "LV-1595",
@@ -14985,7 +15106,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "tabaco"
   },
   {
     "id": "LV-1596",
@@ -15013,7 +15135,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "cafe"
   },
   {
     "id": "LV-1597",
@@ -15041,7 +15164,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "blanco"
   },
   {
     "id": "LV-1598",
@@ -15052,7 +15176,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 5000,
-    "stock": 8,
+    "stock": 7,
     "available": true,
     "isOut": false,
     "description": "Delineador en lapiz tono negro de la marca Samy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -15070,7 +15194,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "negro"
   },
   {
     "id": "LV-1599",
@@ -15099,7 +15224,8 @@
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "535 classic beige"
   },
   {
     "id": "LV-1600",
@@ -15128,7 +15254,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "525 sun beige"
   },
   {
     "id": "LV-1601",
@@ -15157,7 +15284,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "425 warm nude"
   },
   {
     "id": "LV-1602",
@@ -15185,7 +15313,8 @@
     "isNew": false,
     "isBestseller": true,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono3.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono3.webp",
+    "tone": "03"
   },
   {
     "id": "LV-1603",
@@ -15213,7 +15342,8 @@
     "isNew": false,
     "isBestseller": true,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono2.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono2.webp",
+    "tone": "02"
   },
   {
     "id": "LV-1605",
@@ -15224,9 +15354,9 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 22000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
     "description": "Sombras individuales de textura cremosa, alta pigmentación y con acabado satinado.",
     "benefits": "Brillo sofisticado para el día a día o eventos especiales.",
     "howToUse": "Difumina suavemente en el párpado para un brillo instantáneo.",
@@ -15245,7 +15375,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp"
+    "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
+    "tone": "nakedmind"
   },
   {
     "id": "LV-1606",
@@ -15295,7 +15426,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation swatches tonos medios oscuros.webp"
+    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation swatches tonos medios oscuros.webp",
+    "tone": "07"
   },
   {
     "id": "LV-1608",
@@ -15320,7 +15452,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation swatches tonos medios oscuros.webp"
+    "image": "/catalogo-img/Bloomshell/Bases/bloomshell-baseliquida-my foundation swatches tonos medios oscuros.webp",
+    "tone": "6,5"
   },
   {
     "id": "LV-1609",
@@ -15355,7 +15488,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 23500,
-    "stock": 9,
+    "stock": 8,
     "available": true,
     "isOut": false,
     "description": "My Concealer es un producto pensado en las necesidades que debe cumplir un corrector pero también con el extra de cuidar la piel, haciéndola lucir sana y sin imperfecciones a la vista. Maneja una cobertura media/alta, dando la posibilidad de poder aplicar las capas que se considere necesario.\n\nDermatológicamente probado, contiene Vitamina E y Ácido hialurónico, esto hace que no sea un producto denso, seco o pesado para utilizar durante el día, por el contrario, te dará un efecto hidratante y de excelente cubrimiento.",
@@ -15372,7 +15505,8 @@
     "isNew": false,
     "isBestseller": true,
     "hidden": false,
-    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono1.webp"
+    "image": "/catalogo-img/Bloomshell/Correctores x10ml/bloomshell-correctorx10ml-tono1.webp",
+    "tone": "01"
   },
   {
     "id": "LV-1611",
@@ -15397,7 +15531,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 nude"
   },
   {
     "id": "LV-1612",
@@ -15422,7 +15557,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 cherry"
   },
   {
     "id": "LV-1613",
@@ -15447,7 +15583,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 petal"
   },
   {
     "id": "LV-1614",
@@ -15524,7 +15661,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "fresh red"
   },
   {
     "id": "LV-1617",
@@ -15548,7 +15686,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "cran berry"
   },
   {
     "id": "LV-1628",
@@ -15558,7 +15697,7 @@
     "brand": "Atenea",
     "cost": 12540,
     "price": 22000,
-    "stock": 2,
+    "stock": 3,
     "minStock": 1,
     "location": "Boutique",
     "notes": "",
@@ -15578,7 +15717,8 @@
     ],
     "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
     "available": true,
-    "isOut": false
+    "isOut": false,
+    "tone": "Lanai"
   },
   {
     "id": "LV-1630",
@@ -15588,7 +15728,7 @@
     "brand": "Atenea",
     "cost": 12540,
     "price": 22000,
-    "stock": 2,
+    "stock": 1,
     "minStock": 1,
     "location": "Boutique",
     "notes": "",
@@ -15608,7 +15748,8 @@
     ],
     "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
     "available": true,
-    "isOut": false
+    "isOut": false,
+    "tone": "tropical beach"
   },
   {
     "id": "LV-1629",
@@ -15638,7 +15779,8 @@
     ],
     "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
     "available": false,
-    "isOut": true
+    "isOut": true,
+    "tone": "Lilo"
   },
   {
     "id": "LV-1646",
@@ -15663,7 +15805,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04 rosado mate y luminoso"
   },
   {
     "id": "LV-1643",
@@ -15690,7 +15833,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "07 rose"
   },
   {
     "id": "LV-1644",
@@ -15717,7 +15861,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "13 White"
   },
   {
     "id": "LV-1678",
@@ -15743,7 +15888,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1677",
@@ -15751,12 +15897,12 @@
     "barcode": "6941053660404",
     "name": "Kit de brochas rosadas x10",
     "brand": "Otros",
-    "category": "Maquillaje",
-    "subcategory": "Maquillaje",
+    "category": "Accesorios de Maquillaje",
+    "subcategory": "Accesorios de Maquillaje",
     "price": 42900,
-    "stock": 1,
-    "available": true,
-    "isOut": false,
+    "stock": 0,
+    "available": false,
+    "isOut": true,
     "description": "Kit de brochas rosadas x10 de la marca Otros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -15802,7 +15948,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 37000,
-    "stock": 2,
+    "stock": 1,
     "available": true,
     "isOut": false,
     "description": "¡Tu secreto para un makeup impecable y duradero!\n- Matifica \n- Larga duración \n- Sella el Maquillaje \n- Resistente al agua -Libre de Parabenos",
@@ -15817,7 +15963,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 scarlett"
   },
   {
     "id": "LV-1674",
@@ -15841,7 +15988,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "Expreso"
   },
   {
     "id": "LV-1673",
@@ -15849,8 +15997,8 @@
     "barcode": "677144266373",
     "name": "Mantequilla x250ml Candy bum",
     "brand": "Purpure",
-    "category": "Maquillaje",
-    "subcategory": "Maquillaje",
+    "category": "Corporal",
+    "subcategory": "Corporal",
     "price": 29000,
     "stock": 4,
     "available": true,
@@ -15924,8 +16072,8 @@
     "barcode": "7708946977174",
     "name": "Mascarilla de Jalea Real",
     "brand": "Origen Botánico",
-    "category": "Maquillaje",
-    "subcategory": "Maquillaje",
+    "category": "Capilar",
+    "subcategory": "Capilar",
     "price": 42500,
     "stock": 3,
     "available": true,
@@ -15966,7 +16114,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01 gobi"
   },
   {
     "id": "LV-1668",
@@ -15990,7 +16139,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04 Vainilla"
   },
   {
     "id": "LV-1667",
@@ -16014,7 +16164,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "05 almond"
   },
   {
     "id": "LV-1666",
@@ -16040,7 +16191,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "toasted coconut"
   },
   {
     "id": "LV-1665",
@@ -16089,7 +16241,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "3,5 Honey"
   },
   {
     "id": "LV-1663",
@@ -16113,7 +16266,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04 zola"
   },
   {
     "id": "LV-1662",
@@ -16189,7 +16343,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 fierce"
   },
   {
     "id": "LV-1659",
@@ -16213,7 +16368,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 champagne"
   },
   {
     "id": "LV-1656",
@@ -16267,7 +16423,7 @@
     "id": "LV-1637",
     "sku": "LV-1637",
     "barcode": "7707375609427",
-    "name": "Fijador de maquillaje",
+    "name": "Fijador de maquillaje tono Neutro",
     "brand": "Lula",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -16285,7 +16441,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "Neutro"
   },
   {
     "id": "LV-1658",
@@ -16359,7 +16516,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03"
   },
   {
     "id": "LV-1653",
@@ -16409,7 +16567,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03"
   },
   {
     "id": "LV-1641",
@@ -16434,7 +16593,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "2,5"
   },
   {
     "id": "LV-1649",
@@ -16460,7 +16620,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1624",
@@ -16486,7 +16647,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 sand storm"
   },
   {
     "id": "LV-1623",
@@ -16512,7 +16674,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 thar"
   },
   {
     "id": "LV-1622",
@@ -16537,7 +16700,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "3"
   },
   {
     "id": "LV-1625",
@@ -16564,13 +16728,14 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "dusty rose"
   },
   {
     "id": "LV-1650",
     "sku": "LV-1650",
     "barcode": "06973327788941",
-    "name": "Primer multi gel bloomshell",
+    "name": "Primer multi gel",
     "brand": "Bloomshell",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -16625,7 +16790,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 29000,
-    "stock": 1,
+    "stock": 7,
     "available": true,
     "isOut": false,
     "description": "Splash nuevo x200ml Candy bum de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -16666,7 +16831,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "tosted coconut"
   },
   {
     "id": "LV-1633",
@@ -16676,7 +16842,7 @@
     "brand": "Lula",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 17000,
+    "price": 16000,
     "stock": 2,
     "available": true,
     "isOut": false,
@@ -16690,20 +16856,21 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1638",
     "sku": "LV-1638",
     "barcode": "7707375603975",
-    "name": "Fijador de maquillaje",
+    "name": "Fijador de maquillaje tono Rosas",
     "brand": "Lula",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 18000,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
     "description": "Fijador de maquillaje de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -16714,7 +16881,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "Rosas"
   },
   {
     "id": "LV-1621",
@@ -16739,7 +16907,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1635",
@@ -16774,7 +16943,7 @@
     "brand": "Lula",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
-    "price": 17000,
+    "price": 16000,
     "stock": 0,
     "available": false,
     "isOut": true,
@@ -16788,7 +16957,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04"
   },
   {
     "id": "LV-1636",
@@ -16840,7 +17010,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "terranova"
   },
   {
     "id": "LV-1627",
@@ -16851,7 +17022,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 46000,
-    "stock": 3,
+    "stock": 2,
     "available": true,
     "isOut": false,
     "description": "Nuevo Gummy Primer de Atenea (30 ml) con una fórmula a base de gel y 4% de niacinamida (vitamina B3) que favorece la regeneración celular, ayuda a controlar la producción de sebo y reduce visiblemente la apariencia de los poros.\n\nSu innovadora textura gomosa (grip) adhiere el maquillaje por más de 12 horas sin dejar sensación grasosa. Es apto para todo tipo de piel: seca, mixta o grasa.\n\nBeneficios y características:\n- Pre-base en gel enriquecida con 4% de niacinamida.\n- Adhiere y prolonga el maquillaje por más de 12 horas.\n- Controla el exceso de sebo y minimiza la apariencia de poros.\n- Apto para todo tipo de piel (seca, mixta o grasa) sin sensación grasosa.\n- Fórmula vegana, libre de parabenos y libre de crueldad animal.\n- Contenido: 30 ml (1.0 fl oz).\n\nModo de uso:\nAplica una pequeña cantidad sobre todo el rostro limpio e hidratado, haciendo énfasis en la zona T. Espera unos segundos a que se active su textura adherente y continúa con tu base o maquillaje habitual.",
@@ -16877,7 +17048,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 32000,
-    "stock": 2,
+    "stock": 1,
     "available": true,
     "isOut": false,
     "description": "Splash luxury x250ml divina de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -16896,12 +17067,12 @@
     "id": "LV-1639",
     "sku": "LV-1639",
     "barcode": "7709462764699",
-    "name": "Fijador de maquillaje",
+    "name": "Fijador de maquillaje tono Coco",
     "brand": "Lula",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 18000,
-    "stock": 1,
+    "stock": 2,
     "available": true,
     "isOut": false,
     "description": "Fijador de maquillaje de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -16914,7 +17085,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "Coco"
   },
   {
     "id": "LV-1626",
@@ -16941,7 +17113,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "salmon"
   },
   {
     "id": "LV-1642",
@@ -16965,7 +17138,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "dark"
   },
   {
     "id": "LV-1647",
@@ -16976,9 +17150,9 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 14900,
-    "stock": 1,
-    "available": true,
-    "isOut": false,
+    "stock": 0,
+    "available": false,
+    "isOut": true,
     "description": "Define, rellena y perfecciona tus cejas con su fórmula ultracremosa y waterproof, de fácil aplicación y excelente duración. Incluye un práctico cepillo para difuminar y peinar, logrando unas cejas definidas y naturales.",
     "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -16991,7 +17165,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1620",
@@ -17092,7 +17267,7 @@
   {
     "id": "LV-1681",
     "sku": "LV-1681",
-    "barcode": "7709146984497",
+    "barcode": "7709146984498",
     "name": "Base matte tono 02",
     "brand": "Dolce bella",
     "category": "Maquillaje",
@@ -17112,12 +17287,13 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1682",
     "sku": "LV-1682",
-    "barcode": "7709146984496",
+    "barcode": "7709146984498",
     "name": "Base matte tono 04",
     "brand": "Dolce bella",
     "category": "Maquillaje",
@@ -17137,7 +17313,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "04"
   },
   {
     "id": "LV-1683",
@@ -17329,7 +17506,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "01"
   },
   {
     "id": "LV-1691",
@@ -17353,7 +17531,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02"
   },
   {
     "id": "LV-1692",
@@ -17402,7 +17581,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "05"
   },
   {
     "id": "LV-1694",
@@ -17486,7 +17666,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 22000,
-    "stock": 2,
+    "stock": 1,
     "available": true,
     "isOut": false,
     "description": "Es un sérum labial diseñado para aportar brillo y complementar el cuidado de los labios. Su textura permite conseguir un acabado luminoso y jugoso, ideal para darle un toque especial a cualquier maquillaje.\n\nDisponible en diferentes tonalidades, desde un acabado transparente hasta colores cálidos y tonos profundos, perfectos para usar solos o sobre tu labial favorito.\n\nCaracterísticas y beneficios:\n\n- Efecto glossy: aporta un acabado brillante y jugoso.\n- Cuidado labial: formato sérum para complementar tu rutina de labios.\n- Versátil: ideal para usar solo o como toque final sobre otros productos labiales.",
@@ -17501,7 +17681,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "02 Rosario"
   },
   {
     "id": "LV-1698",
@@ -17527,7 +17708,8 @@
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "tone": "03 Rosewood"
   },
   {
     "id": "LV-1699",
@@ -17548,6 +17730,1046 @@
     "images": [
       "/catalogo-img/anik/accesorios/anik - set de brochas para ojos - kit x5.webp",
       "/catalogo-img/anik/accesorios/anik - set de brochas para ojos - empaque.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1702",
+    "sku": "LV-1702",
+    "barcode": "7708075180551",
+    "name": "Perfume mini gold",
+    "brand": "Milagros",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 12900,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Perfume mini gold de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1703",
+    "sku": "LV-1703",
+    "barcode": "7707995679084",
+    "name": "Set x5 perfumes mini",
+    "brand": "Milagros",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 64500,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Set x5 perfumes mini de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1704",
+    "sku": "LV-1704",
+    "barcode": "736372979209",
+    "name": "Tinta facial glow filter tono 2.5",
+    "brand": "Montoc",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 61000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Tinta facial glow filter tono 2.5 de la marca Montoc. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/catalogo-img/montoc/base/montoc - basetinta - glow filter.webp",
+    "images": [
+      "/catalogo-img/montoc/base/montoc - basetinta - glow filter.webp",
+      "/catalogo-img/montoc/base/montoc - basetinta - glow filter1.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "2.5"
+  },
+  {
+    "id": "LV-1705",
+    "sku": "LV-1705",
+    "barcode": "736372979216",
+    "name": "Tinta facial glow filter tono 3.0",
+    "brand": "Montoc",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 61000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Tinta facial glow filter tono 3.0 de la marca Montoc. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/catalogo-img/montoc/base/montoc - basetinta - glow filter.webp",
+    "images": [
+      "/catalogo-img/montoc/base/montoc - basetinta - glow filter.webp",
+      "/catalogo-img/montoc/base/montoc - basetinta - glow filter1.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "3.0"
+  },
+  {
+    "id": "LV-1706",
+    "sku": "LV-1706",
+    "barcode": "736372979223",
+    "name": "Tinta facial glow filter tono 3.5",
+    "brand": "Montoc",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 61000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Tinta facial glow filter tono 3.5 de la marca Montoc. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/catalogo-img/montoc/base/montoc - basetinta - glow filter.webp",
+    "images": [
+      "/catalogo-img/montoc/base/montoc - basetinta - glow filter.webp",
+      "/catalogo-img/montoc/base/montoc - basetinta - glow filter1.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "3.5"
+  },
+  {
+    "id": "LV-1707",
+    "sku": "LV-1707",
+    "barcode": "761373206047",
+    "name": "Fijador all day hold en aerosol",
+    "brand": "Naba",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 32900,
+    "stock": 8,
+    "available": true,
+    "isOut": false,
+    "description": "Fijador all day hold en aerosol de la marca Naba. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1708",
+    "sku": "LV-1708",
+    "barcode": "770879780712",
+    "name": "Polvo mini 4 tonos matte",
+    "brand": "Majikal",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 32000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "Polvo mini 4 tonos matte de la marca Majikal. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1709",
+    "sku": "LV-1709",
+    "barcode": "736372667151",
+    "name": "Delineador de labios tono Sunrise",
+    "brand": "Atenea",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 15000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "El Color Pencil es un lápiz de labios y ojos que sirve para marcar y mapear líneas en esta zona del rostro, te permite realizar trazos finos, precisos y un cubrimiento perfecto, tiene una textura suave, cremosa y alta pigmentación, con el fin de darle un acabado más completo en tus looks de maquillaje.",
+    "benefits": "Evita que el labial se desborde, trazo suave sin tirones.",
+    "howToUse": "Bordea la línea de los labios antes de aplicar el color.",
+    "mainImage": "/catalogo-img/atenea/labios/atenea - delineador de labios - lapiz pale pink.webp",
+    "images": [
+      "/catalogo-img/atenea/labios/atenea - delineador de labios - lapiz pale pink.webp",
+      "/catalogo-img/atenea/labios/atenea - delineador de labios - puntas tonos.webp",
+      "/catalogo-img/atenea/labios/atenea - delineador de labios - swatches brazo.webp",
+      "/catalogo-img/atenea/labios/atenea - delineador de labios - trio puntas.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "Sunrise"
+  },
+  {
+    "id": "LV-1710",
+    "sku": "LV-1710",
+    "barcode": "736372667113",
+    "name": "Delineador de labios tono Cool wood",
+    "brand": "Atenea",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 15000,
+    "stock": 5,
+    "available": true,
+    "isOut": false,
+    "description": "El Color Pencil es un lápiz de labios y ojos que sirve para marcar y mapear líneas en esta zona del rostro, te permite realizar trazos finos, precisos y un cubrimiento perfecto, tiene una textura suave, cremosa y alta pigmentación, con el fin de darle un acabado más completo en tus looks de maquillaje.",
+    "benefits": "Evita que el labial se desborde, trazo suave sin tirones.",
+    "howToUse": "Bordea la línea de los labios antes de aplicar el color.",
+    "mainImage": "/catalogo-img/atenea/labios/atenea - delineador de labios - lapiz pale pink.webp",
+    "images": [
+      "/catalogo-img/atenea/labios/atenea - delineador de labios - lapiz pale pink.webp",
+      "/catalogo-img/atenea/labios/atenea - delineador de labios - puntas tonos.webp",
+      "/catalogo-img/atenea/labios/atenea - delineador de labios - swatches brazo.webp",
+      "/catalogo-img/atenea/labios/atenea - delineador de labios - trio puntas.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "Cool wood"
+  },
+  {
+    "id": "LV-1711",
+    "sku": "LV-1711",
+    "barcode": "736372667021",
+    "name": "Sombra cremosa individual tono Oki",
+    "brand": "Atenea",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 22000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "Sombras individuales de textura cremosa, alta pigmentación y con acabado satinado.",
+    "benefits": "Secado rápido que no se cuartea en el párpado.",
+    "howToUse": "Aplica a toques con el dedo o brocha plana sobre el párpado móvil.",
+    "mainImage": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
+    "images": [
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - swatches brazo.webp",
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - pote cerrado.webp",
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono boreal.webp",
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono tropical beach.webp",
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono nakedmind.webp",
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lilo.webp",
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "Oki"
+  },
+  {
+    "id": "LV-1712",
+    "sku": "LV-1712",
+    "barcode": "763331488793",
+    "name": "Tonico de rosas x250ml",
+    "brand": "Nube rosa",
+    "category": "Skincare",
+    "subcategory": "Skincare",
+    "price": 23900,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "Tonico de rosas x250ml de la marca Nube rosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1713",
+    "sku": "LV-1713",
+    "barcode": "763331488809",
+    "name": "Desmaquillante bifasico",
+    "brand": "Nube rosa",
+    "category": "Skincare",
+    "subcategory": "Skincare",
+    "price": 30900,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Desmaquillante bifasico de la marca Nube rosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/catalogo-img/Trendy/desmaquillantes/trendy - Desmaquillante bifasico - bob esponja.webp",
+    "images": [
+      "/catalogo-img/Trendy/desmaquillantes/trendy - Desmaquillante bifasico - bob esponja.webp",
+      "/catalogo-img/Trendy/desmaquillantes/trendy - Desmaquillante bifasico - bob esponja1.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1714",
+    "sku": "LV-1714",
+    "barcode": "736372666918",
+    "name": "Base x30ml tono 07 Temple",
+    "brand": "Atenea",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 53000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "¡Descubre el secreto para una piel luminosa! La base de maquillaje líquida 1ST. Scene, es de acabado luminoso y aspecto natural; su textura es fluida lo que permite construirla y tener un control de su cobertura. Esta base es ideal para un día largo de trabajo o una noche especial.",
+    "benefits": "Textura fluida sedosa, disimula poros e imperfecciones, resistente al sudor y la humedad.",
+    "howToUse": "Aplica una pequeña cantidad en el centro del rostro y difumina hacia afuera con brocha o esponja húmeda.",
+    "mainImage": "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml 1.webp",
+    "images": [
+      "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml 1.webp",
+      "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml.webp",
+      "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml swatches.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "07 Temple"
+  },
+  {
+    "id": "LV-1715",
+    "sku": "LV-1715",
+    "barcode": "736372666925",
+    "name": "Base x30ml tono 08 Sand",
+    "brand": "Atenea",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 53000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "¡Descubre el secreto para una piel luminosa! La base de maquillaje líquida 1ST. Scene, es de acabado luminoso y aspecto natural; su textura es fluida lo que permite construirla y tener un control de su cobertura. Esta base es ideal para un día largo de trabajo o una noche especial.",
+    "benefits": "Textura fluida sedosa, disimula poros e imperfecciones, resistente al sudor y la humedad.",
+    "howToUse": "Aplica una pequeña cantidad en el centro del rostro y difumina hacia afuera con brocha o esponja húmeda.",
+    "mainImage": "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml 1.webp",
+    "images": [
+      "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml 1.webp",
+      "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml.webp",
+      "/catalogo-img/atenea/base/atenea - base liquida -1st scene  x30ml swatches.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "08 Sand"
+  },
+  {
+    "id": "LV-1716",
+    "sku": "LV-1716",
+    "barcode": "7708951146794",
+    "name": "Corrector liquido tono Beige",
+    "brand": "Dolce bella",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 19000,
+    "stock": 10,
+    "available": true,
+    "isOut": false,
+    "description": "Corrector Líquido de Dolce Bella de alta pigmentación: su textura cremosa y suave lo convierte en la mejor opción para ocultar ojeras e imperfecciones, hidratar la zona y aportar un acabado luminoso y natural a tu piel.\n\nBeneficios y características:\n- Alta pigmentación que cubre ojeras, manchas e imperfecciones.\n- Textura cremosa y suave de fácil difuminación que no reseca.\n- Hidrata el contorno y aporta un acabado luminoso y fresco.\n- Tonos de referencia: Honey, Beige, Ivory, Caramel y Tan.\n\nModo de uso:\nAplica pequeños puntos en la zona de las ojeras o imperfecciones con su aplicador y difumina suavemente a toquecitos con esponja húmeda, brocha o la yema de los dedos.",
+    "benefits": "Alta pigmentación con textura cremosa y suave que oculta ojeras, hidrata y deja un acabado luminoso natural.",
+    "howToUse": "Aplica con el aplicador en ojeras o imperfecciones y difumina a toquecitos con esponja o brocha.",
+    "mainImage": "/catalogo-img/Dolce Bella/maquillaje/dolce bella - corrector liquido - botella.webp",
+    "images": [
+      "/catalogo-img/Dolce Bella/maquillaje/dolce bella - corrector liquido - botella.webp",
+      "/catalogo-img/Dolce Bella/maquillaje/dolce bella - corrector liquido - swatches tonos.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "Beige"
+  },
+  {
+    "id": "LV-1717",
+    "sku": "LV-1717",
+    "barcode": "7709117098148",
+    "name": "Corrector liquido tono Ivory",
+    "brand": "Dolce bella",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 19000,
+    "stock": 10,
+    "available": true,
+    "isOut": false,
+    "description": "Corrector Líquido de Dolce Bella de alta pigmentación: su textura cremosa y suave lo convierte en la mejor opción para ocultar ojeras e imperfecciones, hidratar la zona y aportar un acabado luminoso y natural a tu piel.\n\nBeneficios y características:\n- Alta pigmentación que cubre ojeras, manchas e imperfecciones.\n- Textura cremosa y suave de fácil difuminación que no reseca.\n- Hidrata el contorno y aporta un acabado luminoso y fresco.\n- Tonos de referencia: Honey, Beige, Ivory, Caramel y Tan.\n\nModo de uso:\nAplica pequeños puntos en la zona de las ojeras o imperfecciones con su aplicador y difumina suavemente a toquecitos con esponja húmeda, brocha o la yema de los dedos.",
+    "benefits": "Alta pigmentación con textura cremosa y suave que oculta ojeras, hidrata y deja un acabado luminoso natural.",
+    "howToUse": "Aplica con el aplicador en ojeras o imperfecciones y difumina a toquecitos con esponja o brocha.",
+    "mainImage": "/catalogo-img/Dolce Bella/maquillaje/dolce bella - corrector liquido - botella.webp",
+    "images": [
+      "/catalogo-img/Dolce Bella/maquillaje/dolce bella - corrector liquido - botella.webp",
+      "/catalogo-img/Dolce Bella/maquillaje/dolce bella - corrector liquido - swatches tonos.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "Ivory"
+  },
+  {
+    "id": "LV-1718",
+    "sku": "LV-1718",
+    "barcode": "7709117098179",
+    "name": "Corrector liquido tono Carmel",
+    "brand": "Dolce bella",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 19000,
+    "stock": 5,
+    "available": true,
+    "isOut": false,
+    "description": "Corrector Líquido de Dolce Bella de alta pigmentación: su textura cremosa y suave lo convierte en la mejor opción para ocultar ojeras e imperfecciones, hidratar la zona y aportar un acabado luminoso y natural a tu piel.\n\nBeneficios y características:\n- Alta pigmentación que cubre ojeras, manchas e imperfecciones.\n- Textura cremosa y suave de fácil difuminación que no reseca.\n- Hidrata el contorno y aporta un acabado luminoso y fresco.\n- Tonos de referencia: Honey, Beige, Ivory, Caramel y Tan.\n\nModo de uso:\nAplica pequeños puntos en la zona de las ojeras o imperfecciones con su aplicador y difumina suavemente a toquecitos con esponja húmeda, brocha o la yema de los dedos.",
+    "benefits": "Alta pigmentación con textura cremosa y suave que oculta ojeras, hidrata y deja un acabado luminoso natural.",
+    "howToUse": "Aplica con el aplicador en ojeras o imperfecciones y difumina a toquecitos con esponja o brocha.",
+    "mainImage": "/catalogo-img/Dolce Bella/maquillaje/dolce bella - corrector liquido - botella.webp",
+    "images": [
+      "/catalogo-img/Dolce Bella/maquillaje/dolce bella - corrector liquido - botella.webp",
+      "/catalogo-img/Dolce Bella/maquillaje/dolce bella - corrector liquido - swatches tonos.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "Carmel"
+  },
+  {
+    "id": "LV-1719",
+    "sku": "LV-1719",
+    "barcode": "736372668622",
+    "name": "Corrector liquido tono 01",
+    "brand": "Lula",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 17000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Corrector liquido tono 01 de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/catalogo-img/atenea/atenea - Corrector liquido 1st scene.webp",
+    "images": [
+      "/catalogo-img/atenea/atenea - Corrector liquido 1st scene.webp",
+      "/catalogo-img/atenea/atenea - Corrector liquido 1st scene1.webp",
+      "/catalogo-img/atenea/atenea - Corrector liquido 1st scene2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "01"
+  },
+  {
+    "id": "LV-1720",
+    "sku": "LV-1720",
+    "barcode": "7707375607218",
+    "name": "Rubor en polvo tono 02",
+    "brand": "Lula",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 16000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Rubor en polvo tono 02 de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "02"
+  },
+  {
+    "id": "LV-1721",
+    "sku": "LV-1721",
+    "barcode": "7707375600028",
+    "name": "Rubor en polvo tono 03",
+    "brand": "Lula",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 16000,
+    "stock": 0,
+    "available": false,
+    "isOut": true,
+    "description": "Rubor en polvo tono 03 de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "03"
+  },
+  {
+    "id": "LV-1722",
+    "sku": "LV-1722",
+    "barcode": "708162555606",
+    "name": "Crema de peinar tongole",
+    "brand": "La Poción",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 39900,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Crema de peinar tongole de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1723",
+    "sku": "LV-1723",
+    "barcode": "7708162555422",
+    "name": "Crema para peinar dual",
+    "brand": "La Poción",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 39900,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Crema para peinar dual de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1724",
+    "sku": "LV-1724",
+    "barcode": "6941053630414",
+    "name": "Encrespador AliBalloons",
+    "brand": "Alissha",
+    "category": "Accesorios de Maquillaje",
+    "subcategory": "Accesorios de Maquillaje",
+    "price": 11000,
+    "stock": 6,
+    "available": true,
+    "isOut": false,
+    "description": "Encrespador AliBalloons de la marca Alissha. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1725",
+    "sku": "LV-1725",
+    "barcode": "6924372685778",
+    "name": "Rubor compacto tono 01",
+    "brand": "Alissha",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 14000,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "Rubor compacto tono 01 de la marca Alissha. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "01"
+  },
+  {
+    "id": "LV-1726",
+    "sku": "LV-1726",
+    "barcode": "6924372685785",
+    "name": "Rubor compacto tono 1.5",
+    "brand": "Alissha",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 14000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Rubor compacto tono 1.5 de la marca Alissha. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "1.5"
+  },
+  {
+    "id": "LV-1727",
+    "sku": "LV-1727",
+    "barcode": "6924372685792",
+    "name": "Rubor compacto tono 02",
+    "brand": "Alissha",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 14000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "Rubor compacto tono 02 de la marca Alissha. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "02"
+  },
+  {
+    "id": "LV-1728",
+    "sku": "LV-1728",
+    "barcode": "6924372685822",
+    "name": "Rubor compacto tono 04",
+    "brand": "Alissha",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 14000,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "Rubor compacto tono 04 de la marca Alissha. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "04"
+  },
+  {
+    "id": "LV-1729",
+    "sku": "LV-1729",
+    "barcode": "770947407909",
+    "name": "Kit mini mantequilla + splash mini dorado",
+    "brand": "Glow Shine",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 52000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Kit mini mantequilla + splash mini dorado de la marca Glow Shine. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1730",
+    "sku": "LV-1730",
+    "barcode": "770686495700",
+    "name": "Kit mini mantequilla + splash mini rosado",
+    "brand": "Glow Shine",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 52000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Kit mini mantequilla + splash mini rosado de la marca Glow Shine. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1731",
+    "sku": "LV-1731",
+    "barcode": "677144701928",
+    "name": "Rubor duo tono 02",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 14900,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "Rubor duo tono 02 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "02"
+  },
+  {
+    "id": "LV-1732",
+    "sku": "LV-1732",
+    "barcode": "677144701928",
+    "name": "Rubor duo tono 03",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 14900,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "Rubor duo tono 03 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "03"
+  },
+  {
+    "id": "LV-1733",
+    "sku": "LV-1733",
+    "barcode": "677144889930",
+    "name": "Labial en barra pop star tono 03 Pop queen",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 13000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "Labial en barra pop star tono 03 Pop queen de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "03 Pop queen"
+  },
+  {
+    "id": "LV-1734",
+    "sku": "LV-1734",
+    "barcode": "677144889930",
+    "name": "Labial en barra pop star tono 04 Star kiss",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 13000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Labial en barra pop star tono 04 Star kiss de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "04 Star kiss"
+  },
+  {
+    "id": "LV-1735",
+    "sku": "LV-1735",
+    "barcode": "764451296220",
+    "name": "Rubor en polvo tono 03",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 13000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "Rubor en polvo tono 03 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo - candy love tono 03.webp",
+    "images": [
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo - candy love tono 03.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "03"
+  },
+  {
+    "id": "LV-1736",
+    "sku": "LV-1736",
+    "barcode": "793969056903",
+    "name": "Betun para cejas tono 02",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 12500,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "Betun para cejas tono 02 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "02"
+  },
+  {
+    "id": "LV-1737",
+    "sku": "LV-1737",
+    "barcode": "793969056903",
+    "name": "Betun para cejas tono 03",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 12500,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "Betun para cejas tono 03 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "03"
+  },
+  {
+    "id": "LV-1738",
+    "sku": "LV-1738",
+    "barcode": "677144890240",
+    "name": "Labial matte liquido pop tono 02",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 18000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Labial matte liquido pop tono 02 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "02"
+  },
+  {
+    "id": "LV-1739",
+    "sku": "LV-1739",
+    "barcode": "677144890240",
+    "name": "Labial matte liquido pop tono 03",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 18000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "Labial matte liquido pop tono 03 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "03"
+  },
+  {
+    "id": "LV-1740",
+    "sku": "LV-1740",
+    "barcode": "677144890240",
+    "name": "Labial matte liquido pop tono 04",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 18000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Labial matte liquido pop tono 04 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "04"
+  },
+  {
+    "id": "LV-1741",
+    "sku": "LV-1741",
+    "barcode": "677144701997",
+    "name": "Rubor x3 pretty blush tono 02 Diva",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 29000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "Rubor x3 pretty blush tono 02 Diva de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/catalogo-img/montoc/montoc - rubor compacto - pocket blush tono matic.webp",
+    "images": [
+      "/catalogo-img/montoc/montoc - rubor compacto - pocket blush tono matic.webp",
+      "/catalogo-img/montoc/montoc - rubor compacto - pocket blush.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "02 Diva"
+  },
+  {
+    "id": "LV-1742",
+    "sku": "LV-1742",
+    "barcode": "677144702215",
+    "name": "Splash nuevo x100ml Candy bum",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 19000,
+    "stock": 7,
+    "available": true,
+    "isOut": false,
+    "description": "Splash nuevo x100ml Candy bum de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
+    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
+    "mainImage": "/img/Logo luna sin fondo.png",
+    "images": [
+      "/img/Logo luna sin fondo.png"
     ],
     "lunaRecommends": false,
     "isNew": true,
