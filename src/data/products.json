@@ -12127,12 +12127,14 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Lip oil de la marca Engol. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Consigue unos labios brillantes con nuestra fórmula oil glazed que añade un toque de color para una aplicación fácil y un look 100% natural.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "mainImage": "/catalogo-img/Engol/maquillaje/engol - lip oil - abierto aplicador.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Engol/maquillaje/engol - lip oil - abierto aplicador.webp",
+      "/catalogo-img/Engol/maquillaje/engol - lip oil - coleccion 6 tonos.webp",
+      "/catalogo-img/Engol/maquillaje/engol - lip oil - swatches tonos.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
