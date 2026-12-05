@@ -10796,12 +10796,13 @@
     "stock": 5,
     "available": true,
     "isOut": false,
-    "description": "Lip gloss vibrant de la marca Enchanté. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Es el toque final para tu rutina de maquillaje. Bálsamo labial hidratante con aplicador en silicona. Puedes aplicarlo cuando sea necesario durante el día para ayudar a hidratar y suavizar los labios.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "mainImage": "/catalogo-img/Enchante/maquillaje/enchante - lip gloss vibrant - botella.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Enchante/maquillaje/enchante - lip gloss vibrant - botella.webp",
+      "/catalogo-img/Enchante/maquillaje/enchante - lip gloss vibrant - tonos.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
