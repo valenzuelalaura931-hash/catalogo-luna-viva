@@ -16053,12 +16053,13 @@
     "stock": 0,
     "available": false,
     "isOut": true,
-    "description": "Paleta macchiato sombras, rubor e iluminador de la marca Engol. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Descubre la Paleta Macchiato de Engol, disponible en dos irresistibles referencias que combinan tonos y texturas perfectos para cualquier ocasión. Inspirada en la calidez y sofisticación de un macchiato, esta paleta ofrece una amplia gama de colores que van desde neutros suaves hasta destellos vibrantes, ideales para crear looks tanto naturales como intensos. Su fórmula pigmentada y fácil de difuminar te permite jugar con acabados mates, satinados y brillantes, mientras su práctico empaque con espejo te acompaña a todas partes. Ya sea que busques un maquillaje diario elegante o un estilo más atrevido para la noche, la Paleta Macchiato tiene el sabor perfecto para tu creatividad.",
     "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Engol/maquillaje/engol - paleta macchiato - abierta sombras y rubor.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Engol/maquillaje/engol - paleta macchiato - abierta sombras y rubor.webp",
+      "/catalogo-img/Engol/maquillaje/engol - paleta macchiato - dos pisos abierta.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
