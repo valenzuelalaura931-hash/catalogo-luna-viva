@@ -16153,12 +16153,14 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Polvo suelto pequeño de la marca Girly. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Es un polvo suelto ideal para fijar tu maquillaje; da una textura de terciopelo y un acabado semi mate. Ayuda a eliminar el brillo de tu rostro brindando luminosidad natural y no genera flashback.\n\nDisponible en 3 tonalidades:\n\n- 01: tono banana o amarillo natural, no cambia el color de tus productos, no aporta color.\n- 02: tono traslúcido, es blanco pero no aporta color.\n- 03: tono rosado, ideal para iluminar la zona de la ojera.\n\nContiene 10 gramos.",
     "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Girly/maquillaje/girly - polvo suelto pequeno - mini 10g caja.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Girly/maquillaje/girly - polvo suelto pequeno - mini 10g caja.webp",
+      "/catalogo-img/Girly/maquillaje/girly - polvo suelto grande - tamanos.webp",
+      "/catalogo-img/Girly/maquillaje/girly - polvo suelto pequeno - tonos 01 02 03.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
