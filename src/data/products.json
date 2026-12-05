@@ -16384,12 +16384,14 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Lapiz de cejas bloom definer bloomshell ref 3 de la marca Bloomshell. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Define, rellena y perfecciona tus cejas con su fórmula ultracremosa y waterproof, de fácil aplicación y excelente duración. Incluye un práctico cepillo para difuminar y peinar, logrando unas cejas definidas y naturales.",
     "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Bloomshell/lapices/bloomshell - lapiz de cejas bloom definer - tono 03 caja.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Bloomshell/lapices/bloomshell - lapiz de cejas bloom definer - tono 03 caja.webp",
+      "/catalogo-img/Bloomshell/lapices/bloomshell - lapiz de cejas bloom definer - punta y cepillo.webp",
+      "/catalogo-img/Bloomshell/lapices/bloomshell - lapiz de cejas bloom definer - swatches tonos.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
@@ -16962,12 +16964,14 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Lapiz de cejas bloom definer bloomshell ref 2 de la marca Bloomshell. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Define, rellena y perfecciona tus cejas con su fórmula ultracremosa y waterproof, de fácil aplicación y excelente duración. Incluye un práctico cepillo para difuminar y peinar, logrando unas cejas definidas y naturales.",
     "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Bloomshell/lapices/bloomshell - lapiz de cejas bloom definer - punta y cepillo.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Bloomshell/lapices/bloomshell - lapiz de cejas bloom definer - punta y cepillo.webp",
+      "/catalogo-img/Bloomshell/lapices/bloomshell - lapiz de cejas bloom definer - swatches tonos.webp",
+      "/catalogo-img/Bloomshell/lapices/bloomshell - lapiz de cejas bloom definer - tono 03 caja.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
