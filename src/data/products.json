@@ -15878,12 +15878,15 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Paleta de sombras Cartagena de la marca Engol. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Su presentación es en forma de «libro», se abre de manera magnética y los colores vivos son un abrebocas de la ciudad de Cartagena. Tiene tonalidades frías y cálidas permitiendo que puedas crear diversos looks y múltiples combinaciones. Por último contiene 65 colores de los cuales 9 son glitter y 15 son tonos satinados, tiene una excelente pigmentación de principio a fin.",
     "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Engol/maquillaje/engol - paleta cartagena - portada y abierta 65 tonos.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Engol/maquillaje/engol - paleta cartagena - portada y abierta 65 tonos.webp",
+      "/catalogo-img/Engol/maquillaje/engol - paleta cartagena - cerrada libro.webp",
+      "/catalogo-img/Engol/maquillaje/engol - paleta cartagena - detalle tonos frios.webp",
+      "/catalogo-img/Engol/maquillaje/engol - paleta cartagena - detalle tonos calidos.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
