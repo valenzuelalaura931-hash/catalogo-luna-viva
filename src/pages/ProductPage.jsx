@@ -51,6 +51,14 @@ export function ProductPage() {
   }, [products, id]);
 
   const { baseName: cleanBaseTitle, toneName: currentToneName } = parseProductVariant(product);
+  const hasMultipleVariants = Boolean(productVariantsInfo && productVariantsInfo.variants.length > 1);
+  const [hasPickedTone, setHasPickedTone] = useState(Boolean(location.state?.fromToneClick));
+
+  const displayTitle = currentToneName
+    ? (hasMultipleVariants
+        ? (hasPickedTone ? `${cleanBaseTitle} - ${currentToneName}` : cleanBaseTitle)
+        : `${cleanBaseTitle} - ${currentToneName}`)
+    : cleanBaseTitle;
 
   // Descripción unificada para el producto completo (no cambia al seleccionar otro tono)
   const displayDescription = useMemo(() => {
@@ -90,8 +98,9 @@ export function ProductPage() {
   const [currentImgIndex, setCurrentImgIndex] = useState(0);
   const touchStartX = useRef(null);
 
-  // Mantener el índice de foto sincronizado: al tocar un tono, mostrar su foto específica si tiene toneImage
+  // Mantener el índice de foto y estado de tono sincronizados: al tocar un tono, mostrar su foto específica si tiene toneImage
   useEffect(() => {
+    setHasPickedTone(Boolean(location.state?.fromToneClick));
     const preferredImg = (location.state?.fromToneClick && product?.toneImage)
       ? product.toneImage
       : product?.mainImage;
@@ -144,8 +153,8 @@ export function ProductPage() {
   const toneLabel = isToneType ? 'Tono' : 'Variante';
   const toneSuffix = currentToneName ? ` (${toneLabel}: ${currentToneName})` : '';
   const waMessage = product.stock <= 0
-    ? encodeURIComponent(`¡Hola Luna Viva! Me gustaría consultar cuándo vuelve a estar disponible: ${product.name}${toneSuffix} (SKU: ${product.sku})`)
-    : encodeURIComponent(`¡Hola Luna Viva! Me gustaría comprar el producto: ${product.name}${toneSuffix} (SKU: ${product.sku})`);
+    ? encodeURIComponent(`¡Hola Luna Viva! Me gustaría consultar cuándo vuelve a estar disponible: ${cleanBaseTitle}${toneSuffix} (SKU: ${product.sku})`)
+    : encodeURIComponent(`¡Hola Luna Viva! Me gustaría comprar el producto: ${cleanBaseTitle}${toneSuffix} (SKU: ${product.sku})`);
 
   return (
     <div style={{ backgroundColor: 'var(--bg-primary)', minHeight: '100vh', padding: 'var(--space-10) 0' }}>
@@ -367,7 +376,7 @@ export function ProductPage() {
               {product.brand}
             </span>
             <h1 className="product-title" style={{ fontSize: 'var(--text-4xl)', color: 'var(--text-primary)', marginBottom: 'var(--space-2)', lineHeight: 1.2 }}>
-              {product.name}
+              {displayTitle}
             </h1>
             <p style={{ fontSize: 'var(--text-xs)', color: 'var(--text-secondary)', marginBottom: 'var(--space-4)' }}>
               SKU: {product.sku}
@@ -419,6 +428,7 @@ export function ProductPage() {
                         to={`/product/${v.id}`}
                         state={{ from: location.state?.from, fromToneClick: true }}
                         onClick={() => {
+                          setHasPickedTone(true);
                           if (v.toneImage && allImages.includes(v.toneImage)) {
                             setCurrentImgIndex(allImages.indexOf(v.toneImage));
                           }
