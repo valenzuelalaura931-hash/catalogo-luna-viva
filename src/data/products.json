@@ -18280,12 +18280,15 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Crema de peinar tongole de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Es una crema de peinar formulada para definir, proteger y suavizar rizos. Ideal para controlar el frizz, facilitar el peinado y mantener los rizos hidratados durante todo el día sin apelmazarlos. Su fórmula liviana y rica en activos vegetales mejora la textura natural del cabello, dejando los rizos suaves, elásticos y con movimiento.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/La Pocion/capilar/la pocion - crema de peinar tongole - frente.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/La Pocion/capilar/la pocion - crema de peinar tongole - frente.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - crema de peinar tongole - reverso.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - crema de peinar tongole - beneficios.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - crema de peinar tongole - modo de uso.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
