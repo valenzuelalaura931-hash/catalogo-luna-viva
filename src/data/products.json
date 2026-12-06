@@ -14187,12 +14187,15 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Tinta de labios lollipop de la marca Lluvia de estrellas. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Luce unos labios llenos de color con nuestra Tinta para Labios. 💋 Su fórmula con ácido hialurónico hidrata mientras aporta una pigmentación intensa y un delicioso aroma a Bom Bon Bum.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios - Scarlett tint.webp",
+    "mainImage": "/catalogo-img/Lluvia de Estrellas/labios/lluvia de estrellas - tinta de labios lollipop - frente.webp",
     "images": [
-      "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios - Scarlett tint.webp"
+      "/catalogo-img/Lluvia de Estrellas/labios/lluvia de estrellas - tinta de labios lollipop - frente.webp",
+      "/catalogo-img/Lluvia de Estrellas/labios/lluvia de estrellas - tinta de labios lollipop - aplicador.webp",
+      "/catalogo-img/Lluvia de Estrellas/labios/lluvia de estrellas - tinta de labios lollipop - beneficios.webp",
+      "/catalogo-img/Lluvia de Estrellas/labios/lluvia de estrellas - tinta de labios lollipop - uso como rubor.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
