@@ -10638,12 +10638,14 @@
     "stock": 5,
     "available": true,
     "isOut": false,
-    "description": "shiny lip oil de la marca Majikal. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El equilibrio perfecto entre un brillo efecto espejo irresistible y la nutrición profunda de un bálsamo reparador.\n\nEs un aceite labial ultrabrillante, de textura fluida y cero pegajosa. Aporta un efecto de volumen inmediato en los labios con un sutil velo traslúcido de color y deliciosos aromas gourmet.\n\nBeneficios: Funciona como un tratamiento de rescate clínico e intensivo para los labios. Repara, cicatriza y suaviza la piel agrietada o reseca por factores ambientales, manteniéndolos elásticos y protegidos. Testeado dermatológicamente.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "mainImage": "/catalogo-img/Majikal/labios/majikal - shiny lip oil - producto.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Majikal/labios/majikal - shiny lip oil - producto.webp",
+      "/catalogo-img/Majikal/labios/majikal - shiny lip oil - aplicacion.webp",
+      "/catalogo-img/Majikal/labios/majikal - shiny lip oil - swatches.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
