@@ -8888,19 +8888,22 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Rubor en crema tono princess de la marca Majikal. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Magic Cheeks es un rubor en crema semi mate, con cera de carnauba y vitamina E. La fórmula está diseñada para fundirse en la piel, creando un acabado natural que brinda el rubor real perfecto.\n\nForma de uso: Aplica el rubor en crema Magic Cheeks con una brocha precisa o esponja para obtener una cobertura ligera pero construible, o aplícalo con las yemas de los dedos para obtener un color más intenso. Recuerda sellar con polvo si deseas una mayor durabilidad.\n\nBeneficios: Enriquecido con cera de carnauba y vitamina E.\nSe funde perfectamente en la piel para un acabado natural.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bloomshell/Rubores/bloomshell- rubor en crema - bloom crush amuse tonos.webp",
+    "mainImage": "/catalogo-img/Majikal/rostro/majikal - rubor en crema - rosas blanco.webp",
     "images": [
-      "/catalogo-img/Bloomshell/Rubores/bloomshell- rubor en crema - bloom crush amuse tonos.webp",
-      "/catalogo-img/Bloomshell/Rubores/bloomshell- rubor en crema - bloom crush amuse.webp"
+      "/catalogo-img/Majikal/rostro/majikal - rubor en crema - rosas blanco.webp",
+      "/catalogo-img/Majikal/rostro/majikal - rubor en crema - rosas rosado.webp",
+      "/catalogo-img/Majikal/rostro/majikal - rubor en crema - tono coral.webp",
+      "/catalogo-img/Majikal/rostro/majikal - rubor en crema - tono princess.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "princess"
+    "tone": "princess",
+    "toneImage": "/catalogo-img/Majikal/rostro/majikal - rubor en crema - tono princess.webp"
   },
   {
     "id": "LV-1353",
@@ -8914,19 +8917,22 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Rubor en crema tono coral de la marca Majikal. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Magic Cheeks es un rubor en crema semi mate, con cera de carnauba y vitamina E. La fórmula está diseñada para fundirse en la piel, creando un acabado natural que brinda el rubor real perfecto.\n\nForma de uso: Aplica el rubor en crema Magic Cheeks con una brocha precisa o esponja para obtener una cobertura ligera pero construible, o aplícalo con las yemas de los dedos para obtener un color más intenso. Recuerda sellar con polvo si deseas una mayor durabilidad.\n\nBeneficios: Enriquecido con cera de carnauba y vitamina E.\nSe funde perfectamente en la piel para un acabado natural.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bloomshell/Rubores/bloomshell- rubor en crema - bloom crush amuse tonos.webp",
+    "mainImage": "/catalogo-img/Majikal/rostro/majikal - rubor en crema - rosas blanco.webp",
     "images": [
-      "/catalogo-img/Bloomshell/Rubores/bloomshell- rubor en crema - bloom crush amuse tonos.webp",
-      "/catalogo-img/Bloomshell/Rubores/bloomshell- rubor en crema - bloom crush amuse.webp"
+      "/catalogo-img/Majikal/rostro/majikal - rubor en crema - rosas blanco.webp",
+      "/catalogo-img/Majikal/rostro/majikal - rubor en crema - rosas rosado.webp",
+      "/catalogo-img/Majikal/rostro/majikal - rubor en crema - tono coral.webp",
+      "/catalogo-img/Majikal/rostro/majikal - rubor en crema - tono princess.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "coral"
+    "tone": "coral",
+    "toneImage": "/catalogo-img/Majikal/rostro/majikal - rubor en crema - tono coral.webp"
   },
   {
     "id": "LV-1354",
