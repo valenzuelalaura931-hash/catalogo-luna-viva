@@ -3330,12 +3330,15 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Primer matificante de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Logra una piel increíble con nuestro primer facial suavizante, diseñado para minimizar la apariencia de poros, líneas finas y controlar el brillo. Su fórmula ligera con siliconas avanzadas crea una base sedosa que prolonga la duración del maquillaje, dejando un acabado aterciopelado y uniforme.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "mainImage": "/catalogo-img/Lula/rostro/lula - primer matificante - frente.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Lula/rostro/lula - primer matificante - frente.webp",
+      "/catalogo-img/Lula/rostro/lula - primer matificante - beneficios.webp",
+      "/catalogo-img/Lula/rostro/lula - primer matificante - boquilla.webp",
+      "/catalogo-img/Lula/rostro/lula - primer matificante - textura.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
