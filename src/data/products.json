@@ -90,12 +90,15 @@
     "stock": 4,
     "available": true,
     "isOut": false,
-    "description": "Acondicionador de miel de la marca Lluvia de Estrellas. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Nuestro Acondicionador Miel Rosada transforma cada lavado en un ritual de hidratación, suavidad y brillo. Su fórmula ayuda a desenredar al instante, dejando el cabello más sedoso, manejable y con una apariencia saludable.\n\nEnriquecido con miel, aloe vera, romero, aceite de argán y vitamina E, ayuda a nutrir la fibra capilar, retener la hidratación y aportar un brillo natural. Su dulce aroma, con notas cítricas y frutales, permanece en el cabello durante todo el día.\n\nPara mejores resultados, úsalo junto con toda la línea Miel Rosada de Lluvia de Estrellas.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - acondicionador de miel - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - acondicionador de miel - frente.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - acondicionador de miel - ingredientes.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - acondicionador de miel - beneficios.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - acondicionador de miel - modo de uso.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
