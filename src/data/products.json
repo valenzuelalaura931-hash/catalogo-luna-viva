@@ -5992,13 +5992,16 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Polvo suelto traslucido de la marca Lula. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Es el aliado perfecto para sellar tu maquillaje, controlar el brillo y unificar el tono de la piel. Gracias a su fórmula, proporciona un acabado sedoso, difumina imperfecciones y mantiene la piel matte durante todo el día. ✨",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/atenea/polvos/atenea - Polvo suelto - 1st scene traslucido.webp",
+    "mainImage": "/catalogo-img/Lula/rostro/lula - polvo suelto traslucido - frente.webp",
     "images": [
-      "/catalogo-img/atenea/polvos/atenea - Polvo suelto - 1st scene traslucido.webp",
-      "/catalogo-img/atenea/polvos/atenea - Polvo suelto - 1st scene traslucido1.webp"
+      "/catalogo-img/Lula/rostro/lula - polvo suelto traslucido - frente.webp",
+      "/catalogo-img/Lula/rostro/lula - polvo suelto traslucido - beneficios.webp",
+      "/catalogo-img/Lula/rostro/lula - polvo suelto traslucido - textura.webp",
+      "/catalogo-img/Lula/rostro/lula - polvo suelto traslucido - dosificador.webp",
+      "/catalogo-img/Lula/rostro/lula - polvo suelto traslucido - uso.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
