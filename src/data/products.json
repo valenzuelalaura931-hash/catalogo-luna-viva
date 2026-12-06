@@ -1144,12 +1144,14 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Shampoo limpieza profunda de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Es un shampoo nutritivo de uso diario diseñado para limpiar a profundidad el cuero cabelludo sin resecarlo, mientras fortalece e hidrata el cabello desde la raíz. Su fórmula equilibrada con ingredientes naturales como argán, jojoba y aloe vera lo hacen ideal para todo tipo de cabello, especialmente aquellos secos o con tendencia al quiebre.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/La Pocion/capilar/la pocion - shampoo limpieza profunda - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/La Pocion/capilar/la pocion - shampoo limpieza profunda - frente.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - shampoo limpieza profunda - lateral.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - shampoo limpieza profunda - beneficios.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
