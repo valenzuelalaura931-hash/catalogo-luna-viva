@@ -1271,12 +1271,13 @@
     "stock": 0,
     "available": false,
     "isOut": true,
-    "description": "Acondicionador kids antinudos de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El Acondicionador Poción Kids es el complemento ideal del shampoo infantil. Diseñado para brindar hidratación, brillo y suavidad sin dejar sensación pesada, facilita el peinado sin tirones y protege la fibra capilar de los más pequeños. Su fórmula anti-nudos, libre de tóxicos, parabenos y siliconas, cuida el cabello infantil con la delicadeza que merece.\n\nLibre de parabenos, siliconas y tóxicos. Apto para todo tipo de cabello infantil.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/La Pocion/capilar/la pocion - acondicionador kids antinudos - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/La Pocion/capilar/la pocion - acondicionador kids antinudos - frente.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - acondicionador kids antinudos - reverso.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
