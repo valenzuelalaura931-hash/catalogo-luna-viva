@@ -1192,12 +1192,13 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Shampoo control grasa de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Es un shampoo especializado para cueros cabelludos con tendencia a la grasa. Su fórmula combina Bicarbonato de Sodio y Bioactivos Marinos para regular el exceso de sebo, calmar irritaciones y brindar una limpieza profunda sin comprometer la salud del cabello. El resultado: un cuero cabelludo purificado, equilibrado y un cabello visiblemente más ligero y brillante.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/La Pocion/capilar/la pocion - shampoo control grasa - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/La Pocion/capilar/la pocion - shampoo control grasa - frente.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - shampoo control grasa - reverso.webp"
     ],
     "lunaRecommends": true,
     "isNew": false,
