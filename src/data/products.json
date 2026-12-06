@@ -195,12 +195,15 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Mascarilla miel rosada de la marca Lluvia de Estrellas. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Inspirado en la magia de la colmena, nuestro Tratamiento Miel Rosada ayuda a reparar, nutrir e hidratar profundamente el cabello, devolviéndole suavidad, brillo y vitalidad.\n\nEnriquecido con miel pura, aloe vera, aceite de argán y manzanilla, fortalece la fibra capilar, facilita el desenredado y deja el cabello más sedoso, ligero y saludable. Su aroma dulce y floral permanece durante el día, convirtiendo cada aplicación en un verdadero ritual de cuidado.\n\nPara resultados óptimos, utiliza tres veces a la semana o según sea necesario.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - mascarilla miel rosada - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - mascarilla miel rosada - frente.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - mascarilla miel rosada - ingredientes.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - mascarilla miel rosada - beneficios.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - mascarilla miel rosada - modo de uso.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
