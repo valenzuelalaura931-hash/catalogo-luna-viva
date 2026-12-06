@@ -222,12 +222,12 @@
     "stock": 0,
     "available": false,
     "isOut": true,
-    "description": "Perfume capilar candy de la marca Lluvia de Estrellas. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El Perfume para el Cabello Candy Lluvia de Estrellas combina una fragancia dulce e irresistible con una fórmula enriquecida que ayuda a nutrir, fortalecer y proteger la fibra capilar. Gracias a sus ingredientes de origen natural, aporta brillo, suavidad y una sensación de frescura mientras crea una barrera protectora frente a las altas temperaturas de secadores, planchas y rizadores.\n\nSu exclusiva combinación de aceite de argán, vitamina E, keratina, extracto de romero y termoprotector ayuda a mantener el cabello con una apariencia saludable, manejable y deliciosamente perfumada durante todo el día.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - perfume capilar candy.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - perfume capilar candy.webp"
     ],
     "lunaRecommends": true,
     "isNew": true,
