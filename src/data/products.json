@@ -1216,12 +1216,13 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Shampoo control caida de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Es un shampoo estimulante con tecnología bioactiva que actúa directamente sobre el cuero cabelludo para reactivar los folículos capilares, detener la caída en un 81% y promover un crecimiento continuo, fuerte y saludable.\n\nSu fórmula está enriquecida con activos naturales como Ají, Jengibre y Trébol Rojo y cuenta con un alto índice de biodegradabilidad, siendo eficaz y respetuoso con el medio ambiente.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/La Pocion/capilar/la pocion - shampoo control caida - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/La Pocion/capilar/la pocion - shampoo control caida - frente.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - shampoo control caida - reverso.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
