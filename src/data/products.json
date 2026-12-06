@@ -1610,12 +1610,15 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Mascarilla capilar ancestral de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Es una mascarilla capilar formulada con ingredientes naturales de alto poder restaurador. Su función es reparar intensamente la fibra capilar, mejorar la elasticidad y devolver la vitalidad a cabellos dañados por procesos químicos, calor o exposición ambiental.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/La Pocion/capilar/la pocion - mascarilla capilar ancestral - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/La Pocion/capilar/la pocion - mascarilla capilar ancestral - frente.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - mascarilla capilar ancestral - reverso.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - mascarilla capilar ancestral - beneficios.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - mascarilla capilar ancestral - modo de uso.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
