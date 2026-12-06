@@ -152,7 +152,6 @@ export function ProductCard({ product }) {
           </span>
         </div>
       )}
-
       {/* Imagen del Producto con Slider Multi-Foto */}
       <div className="product-card-img-wrapper" style={{
         position: 'relative',

@@ -3548,7 +3548,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Pepino"
+    "tone": "Pepino",
+    "toneImage": "/catalogo-img/Lula/rostro/lula - fijador de maquillaje - pepino.webp"
   },
   {
     "id": "LV-1146",
@@ -5778,7 +5779,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "arequipe"
+    "tone": "arequipe",
+    "toneImage": "/catalogo-img/Lula/ojos/lula - lapiz de cejas - tono arequipe.webp"
   },
   {
     "id": "LV-1236",
@@ -16037,7 +16039,8 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Expreso"
+    "tone": "Expreso",
+    "toneImage": "/catalogo-img/Lula/ojos/lula - lapiz de cejas - tono expreso.webp"
   },
   {
     "id": "LV-1673",
@@ -16496,7 +16499,8 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Neutro"
+    "tone": "Neutro",
+    "toneImage": "/catalogo-img/Lula/rostro/lula - fijador de maquillaje - neutro.webp"
   },
   {
     "id": "LV-1658",
@@ -16941,7 +16945,8 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Rosas"
+    "tone": "Rosas",
+    "toneImage": "/catalogo-img/Lula/rostro/lula - fijador de maquillaje - rosas.webp"
   },
   {
     "id": "LV-1621",
@@ -17150,7 +17155,8 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Coco"
+    "tone": "Coco",
+    "toneImage": "/catalogo-img/Lula/rostro/lula - fijador de maquillaje - coco.webp"
   },
   {
     "id": "LV-1626",

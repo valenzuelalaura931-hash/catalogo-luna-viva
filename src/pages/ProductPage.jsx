@@ -90,14 +90,17 @@ export function ProductPage() {
   const [currentImgIndex, setCurrentImgIndex] = useState(0);
   const touchStartX = useRef(null);
 
-  // Mantener el índice de foto sincronizado y seguro dentro de los límites de la galería
+  // Mantener el índice de foto sincronizado: al tocar un tono, mostrar su foto específica si tiene toneImage
   useEffect(() => {
-    if (product?.mainImage && allImages.includes(product.mainImage)) {
-      setCurrentImgIndex(allImages.indexOf(product.mainImage));
+    const preferredImg = (location.state?.fromToneClick && product?.toneImage)
+      ? product.toneImage
+      : product?.mainImage;
+    if (preferredImg && allImages.includes(preferredImg)) {
+      setCurrentImgIndex(allImages.indexOf(preferredImg));
     } else if (currentImgIndex >= allImages.length) {
       setCurrentImgIndex(0);
     }
-  }, [id, product?.mainImage, allImages]);
+  }, [id, product?.mainImage, product?.toneImage, allImages, location.state?.fromToneClick]);
 
   const activeImage = allImages[currentImgIndex] || allImages[0] || product.mainImage;
   const hasMultipleImages = allImages.length > 1;
@@ -414,6 +417,12 @@ export function ProductPage() {
                       <Link
                         key={v.id}
                         to={`/product/${v.id}`}
+                        state={{ from: location.state?.from, fromToneClick: true }}
+                        onClick={() => {
+                          if (v.toneImage && allImages.includes(v.toneImage)) {
+                            setCurrentImgIndex(allImages.indexOf(v.toneImage));
+                          }
+                        }}
                         style={{
                           padding: '6px 14px',
                           borderRadius: '16px',

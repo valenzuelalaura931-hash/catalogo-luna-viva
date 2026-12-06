@@ -283,6 +283,11 @@ export function findProductVariants(productsList, targetProductId) {
   bestGallery.forEach(img => {
     if (img && !cleanUnifiedImages.includes(img)) cleanUnifiedImages.push(img);
   });
+  siblings.forEach(s => {
+    if (s.toneImage && !cleanUnifiedImages.includes(s.toneImage)) {
+      cleanUnifiedImages.push(s.toneImage);
+    }
+  });
 
   const variants = siblings.map(p => {
     const { toneName, isTone: pIsTone } = parseProductVariant(p);
@@ -293,6 +298,7 @@ export function findProductVariants(productsList, targetProductId) {
       howToUse: unifiedHowToUse,
       images: cleanUnifiedImages,
       mainImage: cleanUnifiedImages[0] || p.mainImage,
+      toneImage: p.toneImage || null,
       toneName: toneName || (pIsTone ? 'Tono' : 'Variante'),
       isTone: pIsTone !== false
     };
