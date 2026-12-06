@@ -18307,12 +18307,15 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Crema para peinar dual de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Una crema para peinar multifuncional diseñada para aportar hidratación, suavidad y control al cabello desde el primer uso. Su fórmula ligera y adaptativa permite usarla tanto en cueros cabelludos secos como grasos, ayudando a mejorar la definición, la manejabilidad y la salud capilar en la rutina diaria.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/La Pocion/capilar/la pocion - crema para peinar dual - frente.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/La Pocion/capilar/la pocion - crema para peinar dual - frente.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - crema para peinar dual - reverso.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - crema para peinar dual - beneficios.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - crema para peinar dual - modo de uso.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
