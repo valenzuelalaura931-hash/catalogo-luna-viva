@@ -143,12 +143,14 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Shampoo chocolate rosado de la marca Lluvia de Estrellas. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Directo del mundo más dulce llega el Shampoo Chocolate Rosado. 🍫✨\n\nLimpia suavemente mientras ayuda a nutrir e hidratar el cabello desde la raíz. Su fórmula con extracto de cacao, romero, papaya y ácido hialurónico aporta vitalidad, brillo y una apariencia mucho más saludable, dejando el cabello limpio, suave y con un aroma irresistible que te acompañará durante todo el día. 💖\n\nComplementa tu rutina utilizando toda la línea Chocolate Rosado de Lluvia de Estrellas para potenciar sus beneficios.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - shampoo chocolate rosado - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - shampoo chocolate rosado - frente.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - shampoo chocolate rosado - ingredientes.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - shampoo chocolate rosado - modo de uso.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
