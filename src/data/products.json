@@ -1245,12 +1245,14 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Shampoo control caspa de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Shampoo cosmético especializado diseñado para ayudar a controlar la caspa visible, equilibrar el cuero cabelludo y reducir la picazón, actuando sobre las causas más comunes de la descamación sin ser un producto medicado.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/La Pocion/capilar/la pocion - shampoo control caspa - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/La Pocion/capilar/la pocion - shampoo control caspa - frente.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - shampoo control caspa - reverso.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - shampoo control caspa - beneficios.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
