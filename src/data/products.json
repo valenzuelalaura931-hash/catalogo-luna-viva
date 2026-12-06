@@ -117,12 +117,14 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Acondicionador de chocolate de la marca Lluvia de Estrellas. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El Acondicionador Chocolate Rosado llega para darle a tu cabello ese toque extra de nutrición que tanto necesita. 🤎✨\n\nSu textura ultra cremosa ayuda a desenredar al instante, mientras aporta hidratación, suavidad y un brillo increíble para dejar el cabello más sedoso, manejable y lleno de vida. Y, obvio, con un aroma dulce y delicioso que te acompañará durante todo el día. 🍪🎀\n\nPara mejores resultados, úsalo junto con toda la línea Chocolate Rosado de Lluvia de Estrellas.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - acondicionador de chocolate - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - acondicionador de chocolate - frente.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - acondicionador de chocolate - ingredientes.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - acondicionador de chocolate - modo de uso.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
