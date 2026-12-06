@@ -169,12 +169,14 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Mascarilla chocolate rosado de la marca Lluvia de Estrellas. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Creada para ayudar a restaurar, nutrir e hidratar profundamente el cabello, devolviéndole suavidad, brillo y una apariencia mucho más saludable.\n\nSu fórmula con cacao, leche de karité y bambú ayuda a fortalecer la fibra capilar, mientras su textura cremosa deja el cabello sedoso, ligero y con un aroma dulce que vas a amar. 🤎✨\n\nÚsala junto con toda la línea Chocolate Rosado de Lluvia de Estrellas.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - mascarilla chocolate rosado - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - mascarilla chocolate rosado - frente.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - mascarilla chocolate rosado - ingredientes.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - mascarilla chocolate rosado - modo de uso.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
