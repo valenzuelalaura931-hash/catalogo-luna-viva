@@ -1168,12 +1168,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Shampoo kids anti-nudos de la marca La Poción. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El Shampoo Poción Kids es una fórmula suave, sin sulfatos, parabenos ni sal (NaCl), desarrollada especialmente para el cuero cabelludo delicado de los niños. Limpia sin irritar, hidrata profundamente y fortalece la fibra capilar desde la raíz. Su textura cremosa y espumosa transforma el baño en un momento divertido y seguro.\n\nFórmula libre de sulfatos, parabenos y sal, con ingredientes de origen vegetal para un cuidado seguro.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/La Pocion/capilar/la pocion - shampoo kids anti nudos - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/La Pocion/capilar/la pocion - shampoo kids anti nudos - frente.webp",
+      "/catalogo-img/La Pocion/capilar/la pocion - shampoo kids anti nudos - reverso.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
