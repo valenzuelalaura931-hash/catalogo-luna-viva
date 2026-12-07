@@ -1465,17 +1465,20 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Perfume grande majestuosa de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Los perfumes Milagros son fragancias diseñadas para resaltar tu esencia única en cada momento. Con combinaciones equilibradas de notas dulces, frescas y elegantes, se adaptan tanto al día a día como a ocasiones especiales, brindándote un aroma envolvente que refleja seguridad, encanto y feminidad. Su presentación práctica y sofisticada los convierte en el accesorio ideal para llevar siempre contigo.\n\nCinco fragancias exclusivas:\n\nIrresistible: notas florales y frescas.\nMajestuosa: notas cítricas y frescas.\nSublime: notas frutales y dulces.\nBali: notas dulces y relajantes.\nGold: notas herbales y frescas.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - perfume grande - coleccion.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Milagros/capilar/milagros - perfume grande - coleccion.webp",
+      "/catalogo-img/Milagros/capilar/milagros - perfume grande - bali.webp",
+      "/catalogo-img/Milagros/capilar/milagros - perfume grande - majestuosa.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "toneImage": "/catalogo-img/Milagros/capilar/milagros - perfume grande - majestuosa.webp"
   },
   {
     "id": "LV-1057",
@@ -1489,17 +1492,20 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Perfume grande bali de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Los perfumes Milagros son fragancias diseñadas para resaltar tu esencia única en cada momento. Con combinaciones equilibradas de notas dulces, frescas y elegantes, se adaptan tanto al día a día como a ocasiones especiales, brindándote un aroma envolvente que refleja seguridad, encanto y feminidad. Su presentación práctica y sofisticada los convierte en el accesorio ideal para llevar siempre contigo.\n\nCinco fragancias exclusivas:\n\nIrresistible: notas florales y frescas.\nMajestuosa: notas cítricas y frescas.\nSublime: notas frutales y dulces.\nBali: notas dulces y relajantes.\nGold: notas herbales y frescas.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - perfume grande - coleccion.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Milagros/capilar/milagros - perfume grande - coleccion.webp",
+      "/catalogo-img/Milagros/capilar/milagros - perfume grande - bali.webp",
+      "/catalogo-img/Milagros/capilar/milagros - perfume grande - majestuosa.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "toneImage": "/catalogo-img/Milagros/capilar/milagros - perfume grande - bali.webp"
   },
   {
     "id": "LV-1058",
