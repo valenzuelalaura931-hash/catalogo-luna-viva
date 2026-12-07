@@ -8429,19 +8429,22 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Iluminador tono golden de la marca Montoc. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Luminosidad instantánea: Los pigmentos perlados ultrarreflejantes capturan la luz de manera espectacular, iluminando tu rostro y dándote un efecto radiante al instante.\n\nAcabado natural: Con una mezcla perfecta de perlas ultrafinas, este iluminador realza tus rasgos sin sobrecargar tu piel, garantizando un look fresco y natural.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/montoc/montoc - rubor compacto - pocket blush tono matic.webp",
+    "mainImage": "/catalogo-img/montoc/iluminador/montoc - iluminador light set - golden.webp",
     "images": [
-      "/catalogo-img/montoc/montoc - rubor compacto - pocket blush tono matic.webp",
-      "/catalogo-img/montoc/montoc - rubor compacto - pocket blush.webp"
+      "/catalogo-img/montoc/iluminador/montoc - iluminador light set - champagne.webp",
+      "/catalogo-img/montoc/iluminador/montoc - iluminador light set - golden.webp",
+      "/catalogo-img/montoc/iluminador/montoc - iluminador light set - rose.webp",
+      "/catalogo-img/montoc/iluminador/montoc - iluminador light set - swatches.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "golden"
+    "tone": "golden",
+    "toneImage": "/catalogo-img/montoc/iluminador/montoc - iluminador light set - golden.webp"
   },
   {
     "id": "LV-1334",
@@ -16532,18 +16535,22 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Iluminador light set tono 02 champagne de la marca Montoc. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Luminosidad instantánea: Los pigmentos perlados ultrarreflejantes capturan la luz de manera espectacular, iluminando tu rostro y dándote un efecto radiante al instante.\n\nAcabado natural: Con una mezcla perfecta de perlas ultrafinas, este iluminador realza tus rasgos sin sobrecargar tu piel, garantizando un look fresco y natural.",
     "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/montoc/iluminador/montoc - iluminador light set - champagne.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/montoc/iluminador/montoc - iluminador light set - champagne.webp",
+      "/catalogo-img/montoc/iluminador/montoc - iluminador light set - golden.webp",
+      "/catalogo-img/montoc/iluminador/montoc - iluminador light set - rose.webp",
+      "/catalogo-img/montoc/iluminador/montoc - iluminador light set - swatches.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "02 champagne"
+    "tone": "02 champagne",
+    "toneImage": "/catalogo-img/montoc/iluminador/montoc - iluminador light set - champagne.webp"
   },
   {
     "id": "LV-1656",

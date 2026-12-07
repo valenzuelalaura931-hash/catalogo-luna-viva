@@ -85,6 +85,18 @@ export function parseProductVariant(product) {
     }
   }
 
+  // 1d. Normalización para Iluminador Light Set Montoc (agrupa "Iluminador light set tono 02 champagne" e "Iluminador tono golden")
+  if (brand === 'montoc' && /^iluminador(?:\s+light\s+set)?\s*[-–—/]?\s*\btono\b\s*[:#]?\s*(.+)$/i.test(name)) {
+    const mMatch = name.match(/^iluminador(?:\s+light\s+set)?\s*[-–—/]?\s*\btono\b\s*[:#]?\s*(.+)$/i);
+    const rawTone = mMatch[1].trim();
+    const formattedTone = rawTone.split(/\s+/).map(w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join(' ');
+    return {
+      baseName: 'Iluminador Light Set',
+      toneName: formattedTone,
+      isTone: true
+    };
+  }
+
   // 2. Tonos de maquillaje estándar:
   // "Base my foundation tono 02" -> base: "Base my foundation", tone: "02"
   // "Polvo suelto mineral tono banana" -> base: "Polvo suelto mineral", tone: "banana"
