@@ -4097,12 +4097,13 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Shampoo anti-caspa de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Combate eficazmente la caspa y ayuda a prevenir su reaparición.\nFortalece el cabello desde la raíz y estimula su crecimiento natural.\nMantiene el cuero cabelludo limpio, fresco y equilibrado.\nRevitaliza el cabello gracias a su combinación de extractos botánicos.\nAporta suavidad, brillo y manejabilidad.\nFórmula dermatológicamente comprobada, hipoalergénica y no irritante.\nNo testeado en animales.\nDermatológicamente probado.\nLibre de sal.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - shampoo anti-caspa - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Milagros/capilar/milagros - shampoo anti-caspa - frente.webp",
+      "/catalogo-img/Milagros/capilar/milagros - shampoo anti-caspa - en mano.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
