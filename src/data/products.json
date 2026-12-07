@@ -1741,12 +1741,13 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Serum revitalizante de puntas de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Experto en reparar puntas y sellar la cutícula de la hebra capilar, en un aceite capilar a base de ingredientes oleosos de origen natural para fortalecer, repolarizar, reparar, hidratar y proporcionar brillo, suavidad y vitalidad.\n\nControl frizz.\nNo aporta grasa.\nCon complejo de silicona vegetal.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - serum revitalizante de puntas - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Milagros/capilar/milagros - serum revitalizante de puntas - frente.webp",
+      "/catalogo-img/Milagros/capilar/milagros - serum revitalizante de puntas - beneficios.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
