@@ -69,6 +69,22 @@ export function parseProductVariant(product) {
     };
   }
 
+  // 1c. Agrupación para Perfumes Capilares Milagros (Perfume mini y Perfume grande por aroma/referencia)
+  if (brand === 'milagros') {
+    const perfMatch = name.match(/^perfume\s+(mini|grande)\s+(.+)$/i);
+    if (perfMatch) {
+      const size = perfMatch[1].toLowerCase();
+      const rawAroma = perfMatch[2].trim();
+      const aroma = rawAroma.split(/\s+/).map(w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join(' ');
+      return {
+        baseName: size === 'mini' ? 'Perfume mini' : 'Perfume grande',
+        toneName: aroma,
+        isTone: false,
+        variantLabel: 'Aroma seleccionado:'
+      };
+    }
+  }
+
   // 2. Tonos de maquillaje estándar:
   // "Base my foundation tono 02" -> base: "Base my foundation", tone: "02"
   // "Polvo suelto mineral tono banana" -> base: "Polvo suelto mineral", tone: "banana"
@@ -240,7 +256,7 @@ export function findProductVariants(productsList, targetProductId) {
   const currentProduct = productsList.find(p => p.id === targetProductId);
   if (!currentProduct) return null;
 
-  const { baseName, isTone } = parseProductVariant(currentProduct);
+  const { baseName, isTone, variantLabel } = parseProductVariant(currentProduct);
   const brand = (currentProduct.brand || 'Luna Viva').trim().toLowerCase();
   const baseLower = baseName.toLowerCase();
 
@@ -317,6 +333,7 @@ export function findProductVariants(productsList, targetProductId) {
     images: cleanUnifiedImages,
     mainImage: cleanUnifiedImages[0] || currentProduct.mainImage,
     isTone: isTone !== false,
+    variantLabel: variantLabel || null,
     variants
   };
 }

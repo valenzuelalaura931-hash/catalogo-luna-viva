@@ -412,7 +412,7 @@ export function ProductPage() {
               }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
                   <label style={{ fontSize: '13px', fontWeight: '600', color: 'var(--text-primary)' }}>
-                    {productVariantsInfo?.isTone !== false ? 'Tono seleccionado:' : 'Variante / Extracto:'} <strong style={{ color: '#8A5B66' }}>{currentToneName || 'Original'}</strong>
+                    {productVariantsInfo?.variantLabel || (productVariantsInfo?.isTone !== false ? 'Tono seleccionado:' : 'Variante / Extracto:')} <strong style={{ color: '#8A5B66' }}>{currentToneName || 'Original'}</strong>
                   </label>
                   <span style={{ fontSize: '11px', color: '#888' }}>
                     {productVariantsInfo.variants.filter(v => (v.stock || 0) > 0).length} de {productVariantsInfo.variants.length} disponibles
