@@ -2,7 +2,7 @@ import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { useParams, Link, useNavigate, useLocation } from 'react-router-dom';
 import { useProducts } from '../context/ProductsContext';
 import { Button } from '../components/ui/Button';
-import { ArrowLeft, MessageCircle, ShoppingBag, ChevronLeft, ChevronRight } from 'lucide-react';
+import { ArrowLeft, MessageCircle, ShoppingBag, ChevronLeft, ChevronRight, ChevronDown, ChevronUp } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useCart } from '../context/CartContext';
 import { useAuth } from '../context/AuthContext';
@@ -96,7 +96,29 @@ export function ProductPage() {
   }, [product, productVariantsInfo]);
 
   const [currentImgIndex, setCurrentImgIndex] = useState(0);
+  const [isDescExpanded, setIsDescExpanded] = useState(false);
+  const [isDescOverflowing, setIsDescOverflowing] = useState(false);
+  const descRef = useRef(null);
   const touchStartX = useRef(null);
+
+  // Reiniciar estado de descripción al cambiar de familia de producto y detectar si supera ~3 renglones
+  useEffect(() => {
+    setIsDescExpanded(false);
+  }, [displayDescription]);
+
+  useEffect(() => {
+    const checkOverflow = () => {
+      const el = descRef.current;
+      if (!el) return;
+      const computed = window.getComputedStyle(el);
+      const fontSize = parseFloat(computed.fontSize) || 14;
+      const collapsedPx = fontSize * 1.65 * 3.1;
+      setIsDescOverflowing(el.scrollHeight > collapsedPx + 4);
+    };
+    checkOverflow();
+    window.addEventListener('resize', checkOverflow);
+    return () => window.removeEventListener('resize', checkOverflow);
+  }, [displayDescription]);
 
   // Mantener el índice de foto y estado de tono sincronizados: al tocar un tono, mostrar su foto específica si tiene toneImage
   useEffect(() => {
@@ -460,7 +482,7 @@ export function ProductPage() {
 
             {/* Descripción del Producto */}
             <div style={{ marginBottom: 'var(--space-6)' }}>
-              <div style={{ borderBottom: '1px solid var(--rosa-suave)', marginBottom: 'var(--space-4)', paddingBottom: 'var(--space-2)' }}>
+              <div style={{ borderBottom: '1px solid var(--rosa-suave)', marginBottom: 'var(--space-3)', paddingBottom: 'var(--space-2)' }}>
                 <span
                   style={{
                     borderBottom: '2px solid var(--accent)',
@@ -475,9 +497,63 @@ export function ProductPage() {
                 </span>
               </div>
 
-              <div style={{ minHeight: '60px', fontSize: 'var(--text-sm)', color: 'var(--text-primary)', opacity: 0.9, lineHeight: 1.6, whiteSpace: 'pre-line' }}>
-                <p>{displayDescription}</p>
+              <div style={{ position: 'relative' }}>
+                <div
+                  ref={descRef}
+                  style={{
+                    fontSize: 'var(--text-sm)',
+                    color: 'var(--text-primary)',
+                    opacity: 0.9,
+                    lineHeight: 1.65,
+                    whiteSpace: 'pre-line',
+                    maxHeight: (!isDescExpanded && isDescOverflowing) ? '5.15em' : 'none',
+                    overflow: 'hidden'
+                  }}
+                >
+                  <p style={{ margin: 0 }}>{displayDescription}</p>
+                </div>
+
+                {!isDescExpanded && isDescOverflowing && (
+                  <div
+                    aria-hidden="true"
+                    style={{
+                      position: 'absolute',
+                      left: 0,
+                      right: 0,
+                      bottom: 0,
+                      height: '2.7em',
+                      background: 'linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.8) 60%, #ffffff 100%)',
+                      pointerEvents: 'none'
+                    }}
+                  />
+                )}
               </div>
+
+              {isDescOverflowing && (
+                <button
+                  type="button"
+                  onClick={() => setIsDescExpanded(prev => !prev)}
+                  style={{
+                    marginTop: '6px',
+                    padding: 0,
+                    background: 'none',
+                    border: 'none',
+                    color: '#C86D8E',
+                    fontWeight: '600',
+                    fontSize: '13px',
+                    cursor: 'pointer',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '4px'
+                  }}
+                >
+                  {isDescExpanded ? (
+                    <>Leer menos <ChevronUp size={15} /></>
+                  ) : (
+                    <>Leer más <ChevronDown size={15} /></>
+                  )}
+                </button>
+              )}
             </div>
 
             {/* CTAs */}
