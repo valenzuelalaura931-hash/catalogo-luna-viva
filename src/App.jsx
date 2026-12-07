@@ -25,15 +25,19 @@ import { CartDrawer } from './components/cart/CartDrawer';
 import { AuthModal } from './components/auth/AuthModal';
 
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { pathname, state } = useLocation();
   
   useEffect(() => {
+    // No saltar hacia arriba al cambiar entre tonos/aromas del mismo producto
+    if (state?.fromToneClick) {
+      return;
+    }
     // Si regresamos a /shop y hay una posición de scroll guardada, no forzar (0, 0)
     if (pathname === '/shop' && sessionStorage.getItem('lv_shop_scroll')) {
       return;
     }
     window.scrollTo(0, 0);
-  }, [pathname]);
+  }, [pathname, state]);
   
   return null;
 }

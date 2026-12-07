@@ -3,10 +3,16 @@ import { useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export function PageLoader() {
-  const { pathname } = useLocation();
+  const { pathname, state } = useLocation();
   const [isLoading, setIsLoading] = useState(false);
 
   useEffect(() => {
+    // No mostrar pantalla de carga al cambiar entre tonos/aromas de un producto
+    if (state?.fromToneClick) {
+      setIsLoading(false);
+      return;
+    }
+
     // Show loader on route change
     setIsLoading(true);
     
@@ -16,7 +22,7 @@ export function PageLoader() {
     }, 600);
 
     return () => clearTimeout(timer);
-  }, [pathname]);
+  }, [pathname, state]);
 
   return (
     <AnimatePresence>
