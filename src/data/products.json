@@ -10007,18 +10007,18 @@
     "barcode": "7709225678409",
     "name": "Acondicionador de cebolla",
     "brand": "Milagros",
-    "category": "Maquillaje",
-    "subcategory": "Maquillaje",
+    "category": "Capilar",
+    "subcategory": "Capilar",
     "price": 39900,
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "acondicionador de cebolla de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Una fórmula que combate el frizz, desenreda al instante y fortalece la fibra capilar para prevenir la caída por quiebre. Con cebolla morada y péptidos que transforman el cabello debilitado en uno más resistente. Restaura, fortalece y devuelve el brillo natural al cabello, dejándolo sedoso y lleno de vida.\n\nIdeal para: Todo tipo de cabello, especialmente aquellos que sufren de resequedad, frizz y puntas quebradizas.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - acondicionador de cebolla.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Milagros/capilar/milagros - acondicionador de cebolla.webp"
     ],
     "lunaRecommends": true,
     "isNew": false,
