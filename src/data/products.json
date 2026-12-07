@@ -16218,12 +16218,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Mascarilla linea profesional de la marca Milagros. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Mascarilla profesional de reparación intensiva para cabello dañado por decoloración, tinturas, alisados o calor.",
     "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - mascarilla linea profesional - frente.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Milagros/capilar/milagros - mascarilla linea profesional - frente.webp",
+      "/catalogo-img/Milagros/capilar/milagros - mascarilla linea profesional - editorial.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
