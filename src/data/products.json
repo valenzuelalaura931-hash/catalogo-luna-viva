@@ -370,12 +370,13 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Shampoo romero y eucalipto de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El Shampoo Control Grasa de Romero y Eucalipto combina activos de origen botánico con un activo especializado que ayuda a estimular el crecimiento y reducir la caída, mientras regula el exceso de sebo del cuero cabelludo sin resecar la fibra capilar.\n\nSu fórmula proporciona una limpieza suave y sensación de frescura, ayudando a mantener el cabello limpio, ligero y con una apariencia saludable por más tiempo. Además, contribuye a equilibrar el cuero cabelludo y a mantener una adecuada hidratación, evitando la sensación de resequedad que pueden dejar los productos para cabello graso.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Origen Botanico/capilar/origen botanico - shampoo romero y eucalipto - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - shampoo romero y eucalipto - frente.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - shampoo romero y eucalipto - beneficios.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
