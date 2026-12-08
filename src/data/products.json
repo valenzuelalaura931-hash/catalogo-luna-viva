@@ -16202,12 +16202,16 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Mascarilla de Jalea Real de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Un ritual capilar con un 87,3 % de ingredientes de origen natural, diseñado para nutrir e hidratar profundamente, fortalecer la fibra capilar, reducir el frizz y prevenir el quiebre, favoreciendo un cabello cada día más largo, suave, saludable y lleno de brillo.\n\nCada mascarilla incluye una infusión de Jalea Real y un mezclador, para que puedas activar tu ritual capilar y disfrutar de una experiencia sensorial con una textura irresistible y una fragancia que enamora.\n\nIdeal para todo tipo de cabello, incluyendo cabellos tinturados y decolorados que necesitan nutrición, fuerza y cuidado adicional.",
     "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Origen Botanico/capilar/origen botanico - mascarilla jalea real - frente.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - mascarilla jalea real - frente.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - mascarilla jalea real - ritual.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - mascarilla jalea real - caja.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - mascarilla jalea real - infusion.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - mascarilla jalea real - linea.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
