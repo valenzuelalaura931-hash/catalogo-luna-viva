@@ -8712,13 +8712,15 @@
     "stock": 0,
     "available": false,
     "isOut": true,
-    "description": "Paleta de sombras tono iris de la marca Montoc. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "La Harmony Eyeshadow Palette es una paleta de sombras compacta que reúne seis tonos esenciales con acabados mate y satinados, pensados para crear looks que le dan intensidad a tu mirada. Ideal para quienes buscan practicidad y una buena pigmentación con una fórmula duradera.\n\nCada tono ha sido seleccionado para que puedas combinarlo fácilmente y lograr transiciones suaves, profundidad en la cuenca y un punto de luz en el párpado móvil o el lagrimal. Sus sombras mate son perfectas para dar estructura y difuminar, mientras que las satinadas añaden dimensión y un toque glow que resalta el maquillaje de ojos.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/montoc/sombras/montoc - paleta de sombras - tono  iris.webp",
+    "mainImage": "/catalogo-img/montoc/sombras/montoc - paleta de sombras harmony - iris portada.webp",
     "images": [
-      "/catalogo-img/montoc/sombras/montoc - paleta de sombras - tono  iris.webp",
-      "/catalogo-img/montoc/sombras/montoc - paleta de sombras - tono  iris1.webp"
+      "/catalogo-img/montoc/sombras/montoc - paleta de sombras harmony - iris portada.webp",
+      "/catalogo-img/montoc/sombras/montoc - paleta de sombras harmony - iris abierta.webp",
+      "/catalogo-img/montoc/sombras/montoc - paleta de sombras harmony - tonos.webp",
+      "/catalogo-img/montoc/sombras/montoc - paleta de sombras harmony - roset.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
