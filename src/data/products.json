@@ -470,12 +470,13 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Termoprotector azul de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El Perfume Termoprotector Desenredante es un perfume capilar 3 en 1, sin alcohol, enriquecido con feromonas y una irresistible fragancia sensual, suave y duradera que convierte cada movimiento de tu cabello en una experiencia de atracción.\n\nSu fórmula con activos de origen botánico, a base de múltiples aminoácidos y antioxidantes, ayuda a proteger la fibra capilar frente a las agresiones del día a día, como el calor, la radiación solar, la contaminación, la sal y el cloro. Además, facilita el desenredo en cabello húmedo y seco, ayuda a controlar el frizz y aporta brillo, suavidad y una apariencia más saludable.\n\nSu sistema de protección antioxidante ayuda a cuidar el cabello frente al estrés ambiental y las agresiones externas, contribuyendo a preservar la calidad de la fibra capilar, mientras perfuma, protege y desenreda.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Origen Botanico/capilar/origen botanico - termoprotector azul - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - termoprotector azul - frente.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - termoprotector - beneficios.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
