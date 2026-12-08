@@ -420,12 +420,13 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Mascarilla bomba botanica de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Es un tratamiento intensivo formulado con activos de origen natural y botánico, aminoácidos, péptidos, colágeno, biotina y aceites naturales de aguacate y Cacay. Su fórmula penetra en la fibra capilar para brindar un cuidado profundo, ayudando a recuperar la apariencia de cabellos secos, opacos, porosos y severamente maltratados.\n\nContribuye a reparar la fibra capilar y mejorar la elasticidad, mientras ayuda a reducir el frizz, suavizar las puntas y facilitar el desenredo. También aporta protección frente a las agresiones ambientales y ayuda a devolverle al cabello su brillo y vitalidad natural.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Origen Botanico/capilar/origen botanico - mascarilla bomba botanica - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - mascarilla bomba botanica - frente.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - mascarilla bomba botanica - beneficios.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
