@@ -246,12 +246,13 @@
     "stock": 5,
     "available": true,
     "isOut": false,
-    "description": "Tratamiento plex de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El Tratamiento Intensivo Plex a base de aguacate, banano y argán es un ritual ultra reparador 3 en 1 que combina ingredientes de origen botánico para transformar cabellos secos, maltratados y sin vida.\n\nSu fórmula ayuda a reparar, hidratar y fortalecer profundamente la fibra capilar, mejorando su resistencia, elasticidad y apariencia. También contribuye a proteger la cutícula frente a las agresiones ocasionadas por procesos químicos y herramientas térmicas, mientras ayuda a controlar el frizz, mejorar la peinabilidad y recuperar el brillo y la suavidad.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Origen Botanico/capilar/origen botanico - tratamiento plex - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - tratamiento plex - frente.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - tratamiento plex - beneficios.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
