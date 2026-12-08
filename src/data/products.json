@@ -445,12 +445,13 @@
     "stock": 4,
     "available": true,
     "isOut": false,
-    "description": "Termoprotector mini de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Un dúo irresistible para perfumar y cuidar tu cabello. Dos perfumes capilares 3 en 1 con feromonas y sin alcohol que ayudan a controlar el frizz, proteger del calor y facilitar el desenredado, dejando una estela de aroma que enamora.\n\nSu fórmula con activos de origen botánico, a base de múltiples aminoácidos y antioxidantes, ayuda a proteger la fibra capilar frente a las agresiones del día a día, como el calor, la radiación solar, la contaminación, la sal y el cloro. Además, facilita el desenredo en cabello húmedo y seco, ayuda a controlar el frizz y aporta brillo, suavidad y una apariencia más saludable.\n\nSu sistema de protección antioxidante ayuda a cuidar el cabello frente al estrés ambiental y las agresiones externas, contribuyendo a preservar la calidad de la fibra capilar, mientras perfuma, protege y desenreda.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Origen Botanico/capilar/origen botanico - termoprotector mini - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - termoprotector mini - frente.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - termoprotector - beneficios.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
