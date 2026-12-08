@@ -4193,12 +4193,13 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Gel hidratante de arroz de la marca Coco pink. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/papelitos bloomshell.webp",
+    "description": "Descubre el Gel Facial Hidratante de Arroz, una fórmula creada para consentir tu piel con una combinación de ingredientes que ayudan a mantenerla hidratada, suave, equilibrada y luminosa. Su textura ligera es ideal para pieles mixtas a grasas, proporcionando hidratación sin dejar una sensación pesada.\n\nEnriquecido con extracto de arroz, centella asiática, niacinamida y ácido hialurónico, este gel combina propiedades hidratantes, calmantes, antioxidantes y reparadoras que ayudan a fortalecer la barrera cutánea, mejorar la apariencia de la piel y mantener un rostro fresco y saludable.\n\nSu fórmula también contiene ingredientes como aloe vera, agua de coco, trehalosa y vitamina E, que complementan el cuidado de la piel, aportando hidratación y ayudando a conservar su suavidad y elasticidad. Es perfecto para incorporar en tu rutina de skincare tanto de día como de noche.",
+    "benefits": "• Textura ligera de rápida absorción, ideal para pieles mixtas a grasas sin sensación pesada\n• Con extracto de arroz, centella asiática, niacinamida y ácido hialurónico\n• Acción hidratante, calmante, antioxidante y reparadora de la barrera cutánea\n• Enriquecido con aloe vera, agua de coco, trehalosa y vitamina E para suavidad y elasticidad\n• Uso diario de día y de noche",
+    "howToUse": "Aplicar sobre el rostro limpio y seco. Masajear suavemente hasta su completa absorción. Usar diariamente de día y de noche, antes del maquillaje o cuando la piel necesite hidratación adicional.",
+    "mainImage": "/catalogo-img/Otros/skincare/otros - gel hidratante de arroz - frente.webp",
     "images": [
-      "/img/papelitos bloomshell.webp"
+      "/catalogo-img/Otros/skincare/otros - gel hidratante de arroz - frente.webp",
+      "/catalogo-img/Otros/skincare/otros - gel hidratante de arroz - respaldo.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
