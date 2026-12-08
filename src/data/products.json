@@ -12340,12 +12340,14 @@
     "stock": 7,
     "available": true,
     "isOut": false,
-    "description": "lip care economico de la marca Guzel. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "Bálsamo labial hidratante que ayuda a mantener los labios suaves, humectados y con una apariencia saludable. Su textura ligera y cómoda aporta un brillo sutil mientras protege de la resequedad, dejando los labios con sensación fresca y nutrida durante el día.",
+    "benefits": "• Hidrata y suaviza los labios ayudando a protegerlos de la resequedad\n• Textura ligera, cómoda y no pegajosa con brillo sutil\n• Aplicador amplio y suave para una cobertura uniforme en cada pasada\n• Ideal para usar solo o sobre tu labial favorito en tu rutina diaria",
+    "howToUse": "Aplica directamente sobre los labios limpios con el aplicador cuantas veces desees durante el día para mantenerlos suaves, hidratados y luminosos.",
+    "mainImage": "/catalogo-img/Otros/labios/otros - lip care economico - tonos.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Otros/labios/otros - lip care economico - tonos.webp",
+      "/catalogo-img/Otros/labios/otros - lip care economico - abierto.webp",
+      "/catalogo-img/Otros/labios/otros - lip care economico - aplicador.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
