@@ -321,12 +321,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Shampoo de menta y aji de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El Shampoo Control Caspa de Menta y Ají combina activos de origen botánico con un activo especializado que ayuda a estimular el crecimiento y reducir la caída, mientras contribuye a controlar la caspa, la descamación y el exceso de sebo sin resecar el cuero cabelludo ni la fibra capilar.\n\nSu fórmula proporciona una limpieza suave y una sensación de frescura, ayudando a mantener el cuero cabelludo equilibrado y confortable. Inspirado en la tendencia de skinification capilar, transforma la limpieza diaria en un ritual de cuidado integral del cuero cabelludo y el cabello.\n\nIdeal para cabellos con caspa, descamación, exceso de grasa, sin volumen, opacos y con tendencia a la caída y al crecimiento lento. Amigable con cabellos naturales, vírgenes y tratados químicamente, y compatible con tratamientos de keratina.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Origen Botanico/capilar/origen botanico - shampoo menta y aji - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - shampoo menta y aji - frente.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - shampoo menta y aji - beneficios.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
