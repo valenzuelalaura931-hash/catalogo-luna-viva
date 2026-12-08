@@ -395,12 +395,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Mantequilla perfumada de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "La Mantequilla Perfumada Corporal combina la riqueza de la manteca de karité orgánica con ingredientes de origen botánico para envolver la piel en una experiencia de nutrición, hidratación y suavidad intensiva.\n\nSu textura cremosa y emoliente ayuda a hidratar profundamente, nutrir y suavizar la piel, contribuyendo a reducir la pérdida de humedad y a mantenerla flexible, confortable y visiblemente saludable, sin dejar una sensación grasosa.\n\nEnriquecida con feromonas y una fragancia cautivadora, transforma el cuidado corporal en un ritual sensorial que deja la piel suave, luminosa y delicadamente perfumada. Sus finas partículas de brillo aportan un sutil efecto glow que realza la apariencia de la piel.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Origen Botanico/corporal/origen botanico - mantequilla perfumada - frente.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Origen Botanico/corporal/origen botanico - mantequilla perfumada - frente.webp",
+      "/catalogo-img/Origen Botanico/corporal/origen botanico - mantequilla perfumada - beneficios.webp"
     ],
     "lunaRecommends": true,
     "isNew": true,
