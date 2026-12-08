@@ -1226,7 +1226,7 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 44900,
-    "stock": 3,
+    "stock": 2,
     "available": true,
     "isOut": false,
     "description": "Shampoo cosmético especializado diseñado para ayudar a controlar la caspa visible, equilibrar el cuero cabelludo y reducir la picazón, actuando sobre las causas más comunes de la descamación sin ser un producto medicado.",
@@ -2399,7 +2399,7 @@
     "category": "Corporal",
     "subcategory": "Corporal",
     "price": 29000,
-    "stock": 5,
+    "stock": 4,
     "available": true,
     "isOut": false,
     "description": "Splash nuevo x200ml Piña colada de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -2697,9 +2697,9 @@
     "category": "Corporal",
     "subcategory": "Corporal",
     "price": 28000,
-    "stock": 1,
-    "available": true,
-    "isOut": false,
+    "stock": 0,
+    "available": false,
+    "isOut": true,
     "description": "Mantequilla x250ml piña colada de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -3068,9 +3068,9 @@
     "category": "Skincare",
     "subcategory": "Skincare",
     "price": 59000,
-    "stock": 1,
-    "available": true,
-    "isOut": false,
+    "stock": 0,
+    "available": false,
+    "isOut": true,
     "description": "La Bloom Essential Cream de Bloomshell es una gel-crema facial de textura ligera diseñada para hidratar, calmar y fortalecer la piel sin sensación pesada. Su fórmula equilibrada ayuda a mantener el pH natural del rostro, dejando la piel fresca, suave y confortable durante todo el día.\nUnifica el tono de piel, textura de rápida absorción.\nIdeal como crema diaria para quienes buscan hidratación efectiva, rápida absorción y cuidado suave, incluso en pieles sensibles.\nContenido 50 ml",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -3094,9 +3094,9 @@
     "category": "Skincare",
     "subcategory": "Skincare",
     "price": 40000,
-    "stock": 1,
-    "available": true,
-    "isOut": false,
+    "stock": 0,
+    "available": false,
+    "isOut": true,
     "description": "El Bloom Cleanser Lumi de Bloomshell es un limpiador facial hidratante para todo tipo de piel, con textura en gel que te deja sensación de calma e hidratación.\nLimpia a profundidad tu piel y hazlo parte de tu rutina de cuidado.\nÚsalo en el día y en la noche.\nNo deja sensación tirante",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
@@ -6572,7 +6572,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 28000,
-    "stock": 4,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "🌟 Controla el brillo y dura todo el día.\n💖 Cobertura construible, ideal para looks casuales o glamurosos.\n😍 Efecto mate, viene en 6 tonos.\n\nNuestra base líquida mate es todo lo que necesitas para un acabado perfecto que dura todo el día. Está diseñada para controlar el brillo sin resecar la hidratación natural de la piel. Es ideal para esas largas jornadas que empiezan en clase y terminan en fiesta.\n\nPiel mate, pero jamás aburrida ✨",
@@ -9999,7 +9999,7 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 39900,
-    "stock": 2,
+    "stock": 1,
     "available": true,
     "isOut": false,
     "description": "Una fórmula que combate el frizz, desenreda al instante y fortalece la fibra capilar para prevenir la caída por quiebre. Con cebolla morada y péptidos que transforman el cabello debilitado en uno más resistente. Restaura, fortalece y devuelve el brillo natural al cabello, dejándolo sedoso y lleno de vida.\n\nIdeal para: Todo tipo de cabello, especialmente aquellos que sufren de resequedad, frizz y puntas quebradizas.",
@@ -10023,7 +10023,7 @@
     "category": "Capilar",
     "subcategory": "Capilar",
     "price": 39900,
-    "stock": 4,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Shampoo de cebolla roja con péptidos, jengibre, cafeína y aceite de argán.\nPara cabello estancado, débil o con frizz que busca crecer más fuerte.",
@@ -10879,7 +10879,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 20000,
-    "stock": 5,
+    "stock": 4,
     "available": true,
     "isOut": false,
     "description": "Lip serum tiramisú de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -12161,7 +12161,7 @@
     "category": "Accesorios de Maquillaje",
     "subcategory": "Accesorios de Maquillaje",
     "price": 5000,
-    "stock": 3,
+    "stock": 2,
     "available": true,
     "isOut": false,
     "description": "Beauty blender pequeña con cortes de la marca Ruby face. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -17634,7 +17634,7 @@
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
     "price": 15000,
-    "stock": 4,
+    "stock": 3,
     "available": true,
     "isOut": false,
     "description": "Polvo suelto arenita / Bob esponja de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
@@ -19106,8 +19106,8 @@
   {
     "id": "LV-1747",
     "sku": "LV-1747",
-    "barcode": "770695377953",
-    "name": "Kit de Jalea Real",
+    "barcode": "770371884759",
+    "name": "Kit Jalea Real",
     "brand": "Origen Botánico",
     "category": "Capilar",
     "subcategory": "Capilar",
@@ -19115,16 +19115,254 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Kit de Jalea Real de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Kit Jalea Real de Origen Botánico. Incluye: Mascarilla de Jalea Real, Tratamiento jalea real y Shampoo jalea real. Rutina completa en combo con productos 100% originales.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
     "mainImage": "/catalogo-img/Origen Botanico/capilar/origen botanico - mascarilla jalea real - linea.webp",
     "images": [
-      "/catalogo-img/Origen Botanico/capilar/origen botanico - mascarilla jalea real - linea.webp"
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - mascarilla jalea real - linea.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - mascarilla jalea real - frente.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - tratamiento jalea real - frente.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - shampoo jalea real - frente.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "isKit": true,
+    "kitItems": [
+      {
+        "productId": "LV-1670",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1010",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1011",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "LV-1748",
+    "sku": "LV-1748",
+    "barcode": "770295705490",
+    "name": "Kit de Reparacion Chocolate rosado",
+    "brand": "Lluvia de Estrellas",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 120900,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Kit de Reparacion Chocolate rosado de Lluvia de Estrellas. Incluye: Acondicionador de chocolate, Shampoo chocolate rosado y Mascarilla chocolate rosado. Rutina completa en combo con productos 100% originales.",
+    "benefits": "Rutina completa y coordinada con productos originales a precio especial de kit.",
+    "howToUse": "Utiliza los productos del kit siguiendo el orden habitual de tu rutina diaria.",
+    "mainImage": "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - acondicionador de chocolate - frente.webp",
+    "images": [
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - acondicionador de chocolate - frente.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - shampoo chocolate rosado - frente.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - mascarilla chocolate rosado - frente.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "isKit": true,
+    "kitItems": [
+      {
+        "productId": "LV-1003",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1004",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1005",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "LV-1749",
+    "sku": "LV-1749",
+    "barcode": "770130559016",
+    "name": "Kit de Brillo Miel Rosada",
+    "brand": "Lluvia de Estrellas",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 119900,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "Kit de Brillo Miel Rosada de Lluvia de Estrellas. Incluye: Shampoo miel rosada, Acondicionador de miel y Mascarilla miel rosada. Rutina completa en combo con productos 100% originales.",
+    "benefits": "Rutina completa y coordinada con productos originales a precio especial de kit.",
+    "howToUse": "Utiliza los productos del kit siguiendo el orden habitual de tu rutina diaria.",
+    "mainImage": "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - shampoo miel rosada - frente.webp",
+    "images": [
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - shampoo miel rosada - frente.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - acondicionador de miel - frente.webp",
+      "/catalogo-img/Lluvia de Estrellas/capilar/lluvia de estrellas - mascarilla miel rosada - frente.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "isKit": true,
+    "kitItems": [
+      {
+        "productId": "LV-1001",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1002",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1006",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "LV-1750",
+    "sku": "LV-1750",
+    "barcode": "770493635877",
+    "name": "Kit brillo intenso basico",
+    "brand": "Click Hair",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 142900,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "Kit brillo intenso basico de Click Hair. Incluye: Shampoo de miel, Acondicionador de miel y Mascarilla de miel. Rutina completa en combo con productos 100% originales.",
+    "benefits": "Rutina completa y coordinada con productos originales a precio especial de kit.",
+    "howToUse": "Utiliza los productos del kit siguiendo el orden habitual de tu rutina diaria.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - shampoo - miel producto.webp",
+    "images": [
+      "/catalogo-img/Click Hair/capilar/click hair - shampoo - miel producto.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - acondicionador - miel con panal.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - mascarilla - miel con panal y rosa.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "isKit": true,
+    "kitItems": [
+      {
+        "productId": "LV-1029",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1030",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1031",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "LV-1751",
+    "sku": "LV-1751",
+    "barcode": "770861609877",
+    "name": "Kit Brillo Intenso Completo",
+    "brand": "Click Hair",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 283900,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Kit Brillo Intenso Completo de Click Hair. Incluye: Shampoo de miel, Acondicionador de miel, Mascarilla de miel, Termoprotector bifasico leche y miel, Mini miel capilar y Perfume capilar miel. Rutina completa en combo con productos 100% originales.",
+    "benefits": "Rutina completa y coordinada con productos originales a precio especial de kit.",
+    "howToUse": "Utiliza los productos del kit siguiendo el orden habitual de tu rutina diaria.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - shampoo - miel producto.webp",
+    "images": [
+      "/catalogo-img/Click Hair/capilar/click hair - shampoo - miel producto.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - acondicionador - miel con panal.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - mascarilla - miel con panal y rosa.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - termoprotector - leche y miel paisaje.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - mini miel para el cabello - portada infografia.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - perfume capilar - miel botella.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "isKit": true,
+    "kitItems": [
+      {
+        "productId": "LV-1029",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1030",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1031",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1032",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1034",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1035",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "LV-1752",
+    "sku": "LV-1752",
+    "barcode": "770711922795",
+    "name": "Kit de Crecimiento",
+    "brand": "Click Hair",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 128900,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Kit de Crecimiento de Click Hair. Incluye: Shampoo de aji, Acondicionador de aji y Tonico capilar de aji. Rutina completa en combo con productos 100% originales.",
+    "benefits": "Rutina completa y coordinada con productos originales a precio especial de kit.",
+    "howToUse": "Utiliza los productos del kit siguiendo el orden habitual de tu rutina diaria.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - shampoo - aji con ajies.webp",
+    "images": [
+      "/catalogo-img/Click Hair/capilar/click hair - shampoo - aji con ajies.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - acondicionador - aji con ajies.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - tonico - aji nueva presentacion.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "isKit": true,
+    "kitItems": [
+      {
+        "productId": "LV-1027",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1028",
+        "qty": 1
+      },
+      {
+        "productId": "LV-1041",
+        "qty": 1
+      }
+    ]
   }
 ]
