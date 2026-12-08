@@ -271,12 +271,13 @@
     "stock": 4,
     "available": true,
     "isOut": false,
-    "description": "Tratamiento jalea real de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Combina el poder nutritivo de la jalea real con una fórmula enriquecida con 11 aminoácidos, provitamina B5 y aceite biotecnológico de microalgas, diseñada para transformar el cabello seco, maltratado, poroso y sin vida.\n\nSu fórmula fortalece, hidrata y ayuda a reparar la fibra capilar, mientras contribuye a sellar la cutícula, reducir la ruptura causada por el estrés mecánico y facilitar el desenredo. También ayuda a controlar el frizz y aporta suavidad, elasticidad y brillo para devolverle al cabello una apariencia más saludable y manejable.\n\nSu versatilidad permite utilizarlo como pre-shampoo, tratamiento o acondicionador, adaptándose a las necesidades de cada cabello y convirtiendo el cuidado capilar en un verdadero ritual de nutrición.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Origen Botanico/capilar/origen botanico - tratamiento jalea real - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - tratamiento jalea real - frente.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - tratamiento jalea real - editorial.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
