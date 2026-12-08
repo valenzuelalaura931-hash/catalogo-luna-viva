@@ -4679,12 +4679,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Splash corporal paisita dulce de la marca Coco pink. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "¡Dulce, coqueta y con mucho encanto paisa! 🍒💗\n\nDéjate conquistar por Paisita Dulce, un splash corporal inspirado en la dulzura, alegría y personalidad de las paisitas. Su delicioso aroma a cereza intensa combina notas frutales y dulces para envolverte en una fragancia encantadora, femenina y llena de personalidad.\n\nSu fórmula está diseñada para refrescar y perfumar la piel, dejando una agradable sensación de frescura y un aroma irresistible. Es ideal para complementar tu rutina diaria y darle a cada momento un toque dulce y especial.",
+    "benefits": "• Aroma: cereza intensa, dulce y frutal\n• Refresca y perfuma delicadamente la piel\n• Ideal para quienes aman las fragancias dulces y afrutadas\n• Perfecto para el uso diario con presentación práctica en atomizador\n• Inspirado en la esencia alegre y encantadora de Antioquia · Contenido: 200 ml",
+    "howToUse": "Rocía suavemente sobre la piel limpia del cuerpo a una distancia de 15 cm después del baño o en cualquier momento del día para refrescar y perfumar tu piel.",
+    "mainImage": "/catalogo-img/Otros/corporal/otros - splash corporal paisita dulce - frente.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Otros/corporal/otros - splash corporal paisita dulce - frente.webp",
+      "/catalogo-img/Otros/corporal/otros - splash corporal paisita dulce - cerezas.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
