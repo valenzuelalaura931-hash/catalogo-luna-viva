@@ -14338,12 +14338,13 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Tinta de labios velvet ink de la marca Myk. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "La Tinta Velvet Ink MYK tiene una textura ligera que se siente cómoda en los labios, dejando un acabado tipo terciopelo con un color uniforme y de buena duración. Su fórmula se adhiere bien sin resecar, logrando un efecto difuminado o más definido según cómo la apliques.\n\nPerfecta para looks naturales o más marcados, dependiendo de la intensidad que quieras.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios - Scarlett tint.webp",
+    "mainImage": "/catalogo-img/Myk/labios/myk - tinta de labios velvet ink - frente.webp",
     "images": [
-      "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios - Scarlett tint.webp"
+      "/catalogo-img/Myk/labios/myk - tinta de labios velvet ink - frente.webp",
+      "/catalogo-img/Myk/labios/myk - tinta de labios velvet ink - caja.webp"
     ],
     "lunaRecommends": true,
     "isNew": false,
