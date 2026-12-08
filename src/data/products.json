@@ -510,12 +510,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Shampoo de cebolla y jengibre de la marca Olé. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El Shampoo Antigrasa Cebolla y Jengibre Olé está especialmente formulado para ayudar a controlar el exceso de grasa en el cuero cabelludo mientras limpia profundamente el cabello y lo deja con una sensación de frescura, suavidad y vitalidad.\n\nSu combinación de extracto de cebolla, jengibre, avena, scutellaria y provitamina B5 ayuda a fortalecer la fibra capilar, revitalizar el cuero cabelludo y mantener el cabello con una apariencia más saludable y ligera.\n\nAdemás, es único por incluir un auténtico trozo de jengibre en su interior.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Ole/capilar/ole - shampoo cebolla y jengibre - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Ole/capilar/ole - shampoo cebolla y jengibre - frente.webp",
+      "/catalogo-img/Ole/capilar/ole - shampoo cebolla y jengibre - beneficios.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
