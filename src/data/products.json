@@ -296,12 +296,13 @@
     "stock": 4,
     "available": true,
     "isOut": false,
-    "description": "Shampoo jalea real de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El Shampoo de Jalea Real limpia suavemente mientras nutre la fibra capilar a profundidad, ayudando a recuperar la apariencia de un cabello seco, maltratado, poroso y sin vida. Su fórmula combina el poder nutritivo de la jalea real con aceite de microalgas biotecnológico, provitamina B5 y 11 aminoácidos para aportar nutrición, fuerza, hidratación y elasticidad.\n\nSu acción ayuda a fortalecer y nutrir el cabello desde la raíz, mientras contribuye a reparar la fibra capilar, sellar la cutícula y mejorar su apariencia. El resultado es un cabello más suave, brillante, flexible y manejable, con menos frizz.\n\nIdeal para cabellos secos, maltratados, opacos, deshidratados, porosos, rebeldes y sin vida, así como para aquellos con poco crecimiento o tendencia a la caída.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Origen Botanico/capilar/origen botanico - shampoo jalea real - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - shampoo jalea real - frente.webp",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - shampoo jalea real - editorial.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
