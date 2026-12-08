@@ -584,12 +584,14 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Shampoo de arroz, avena y linaza de la marca Olé. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Shampoo revitalizante que estimula intensamente el crecimiento del cabello, regenera, fortalece y gracias a sus beneficios hidratantes ayuda a controlar el tan molesto frizz. Formulado a base de una mezcla de cereales como la avena y el agua de arroz, los cuales aportan nutrición a la fibra capilar. Además, tiene en su interior linaza que ayuda a calmar el cuero cabelludo y equilibrar las glándulas sebáceas, aporta vitamina E y actúa como antioxidante para recuperar y regenerar desde su interior los cabellos maltratados. Presentación: 500 ml.\n\nIdeal para: Cabellos secos (frecuencia de lavado cada 5 días).\n\nModo de uso: Aplicar en cabello húmedo, solo en el cuero cabelludo haciendo masajes circulares; lleva la espuma hacia tus puntas y masajea. Repite la aplicación si es necesario.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Ole/capilar/ole - shampoo arroz avena y linaza - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Ole/capilar/ole - shampoo arroz avena y linaza - frente.webp",
+      "/catalogo-img/Ole/capilar/ole - shampoo arroz avena y linaza - beneficios.webp",
+      "/catalogo-img/Ole/capilar/ole - shampoo arroz avena y linaza - editorial.webp"
     ],
     "lunaRecommends": true,
     "isNew": true,
