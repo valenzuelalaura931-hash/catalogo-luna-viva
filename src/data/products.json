@@ -6773,19 +6773,22 @@
     "stock": 0,
     "available": false,
     "isOut": true,
-    "description": "Serum blush tono luce de la marca Montoc. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Presentamos el Serum Blush, un producto revolucionario que transforma tu rutina de maquillaje, integrando hidratación y frescura en cada aplicación. El Serum Blush está formulado para cuidar tu piel, mientras te da ese look sonrojado que todas buscamos.\n\nCon agua como su ingrediente central, este Serum Blush no solo añade color, sino que revitaliza tu piel; su textura es más suave y te ofrece un look natural y delicado.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/montoc/montoc - rubor compacto - pocket blush tono matic.webp",
+    "mainImage": "/catalogo-img/montoc/rubor/montoc - serum blush - rouse.webp",
     "images": [
-      "/catalogo-img/montoc/montoc - rubor compacto - pocket blush tono matic.webp",
-      "/catalogo-img/montoc/montoc - rubor compacto - pocket blush.webp"
+      "/catalogo-img/montoc/rubor/montoc - serum blush - rouse.webp",
+      "/catalogo-img/montoc/rubor/montoc - serum blush - swatches.webp",
+      "/catalogo-img/montoc/rubor/montoc - serum blush - editorial.webp",
+      "/catalogo-img/montoc/rubor/montoc - serum blush - producto 2.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "luce"
+    "tone": "luce",
+    "toneImage": "/catalogo-img/montoc/rubor/montoc - serum blush - swatches.webp"
   },
   {
     "id": "LV-1273",
@@ -19056,18 +19059,22 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Serum blush tono Rouse de la marca Montoc. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Presentamos el Serum Blush, un producto revolucionario que transforma tu rutina de maquillaje, integrando hidratación y frescura en cada aplicación. El Serum Blush está formulado para cuidar tu piel, mientras te da ese look sonrojado que todas buscamos.\n\nCon agua como su ingrediente central, este Serum Blush no solo añade color, sino que revitaliza tu piel; su textura es más suave y te ofrece un look natural y delicado.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/montoc/rubor/montoc - serum blush - rouse.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/montoc/rubor/montoc - serum blush - rouse.webp",
+      "/catalogo-img/montoc/rubor/montoc - serum blush - swatches.webp",
+      "/catalogo-img/montoc/rubor/montoc - serum blush - editorial.webp",
+      "/catalogo-img/montoc/rubor/montoc - serum blush - producto 2.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Rouse"
+    "tone": "Rouse",
+    "toneImage": "/catalogo-img/montoc/rubor/montoc - serum blush - rouse.webp"
   },
   {
     "id": "LV-1745",
