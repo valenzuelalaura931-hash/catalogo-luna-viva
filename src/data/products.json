@@ -1736,12 +1736,14 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Bronceador con aceite de zanahoria de la marca Origen Botánico. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Descubre Ritual de Sol, el bronceador con aceite de zanahoria que convierte la exposición al sol en un ritual de belleza inspirado en la naturaleza. Su fórmula combina el poder del sol con una selección de aceites botánicos provenientes de frutos y semillas, diseñados para acompañar tu piel durante el bronceado y ayudar a conseguir un tono dorado, uniforme, luminoso y de apariencia saludable.\n\nSu formato en spray facilita una aplicación cómoda y uniforme, mientras sus ingredientes de origen botánico envuelven la piel en una experiencia sensorial que celebra el encuentro entre el sol y la naturaleza.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Origen Botanico/corporal/origen botanico - bronceador zanahoria - frente.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Origen Botanico/corporal/origen botanico - bronceador zanahoria - frente.webp",
+      "/catalogo-img/Origen Botanico/corporal/origen botanico - bronceador zanahoria - playa 1.webp",
+      "/catalogo-img/Origen Botanico/corporal/origen botanico - bronceador zanahoria - playa 2.webp"
     ],
     "lunaRecommends": true,
     "isNew": false,
