@@ -535,12 +535,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Shampoo coco, canela y miel de la marca Olé. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Shampoo de alta hidratación formulado a base de canela, ingrediente antioxidante que previene la caída y estimula el crecimiento; acompañado de un complejo vegetal de extractos naturales como miel, algodón, vainilla, apio y leche de coco que le aportan al cabello suavidad, brillo, acondicionamiento y cuidado de la fibra capilar. Presentación: 500 ml.\n\nIdeal para: Cabellos muy secos (frecuencia de lavado cada 8 días o más).\n\nModo de uso: Aplicar en cabello húmedo, solo en el cuero cabelludo haciendo masajes circulares; lleva la espuma hacia tus puntas y masajea en forma de ordeño. Repite la aplicación si es necesario.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Ole/capilar/ole - shampoo coco canela y miel - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Ole/capilar/ole - shampoo coco canela y miel - frente.webp",
+      "/catalogo-img/Ole/capilar/ole - shampoo coco canela y miel - beneficios.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
