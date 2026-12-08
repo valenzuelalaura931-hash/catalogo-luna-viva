@@ -610,12 +610,15 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Acondicionador de arroz de la marca Olé. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Acondicionador diseñado para hidratar, desenredar y fortalecer el cabello desde la raíz hasta las puntas. Su fórmula con proteína de arroz, aminoácidos, aloe vera y extracto de avena ayuda a mejorar la textura, reducir el frizz y aportar suavidad inmediata sin dejar el cabello pesado. Presentación: 500 ml.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/lluvia de estrellas chocolate shampoo.webp",
+    "mainImage": "/catalogo-img/Ole/capilar/ole - acondicionador de arroz - frente.webp",
     "images": [
-      "/img/lluvia de estrellas chocolate shampoo.webp"
+      "/catalogo-img/Ole/capilar/ole - acondicionador de arroz - frente.webp",
+      "/catalogo-img/Ole/capilar/ole - acondicionador de arroz - beneficios.webp",
+      "/catalogo-img/Ole/capilar/ole - acondicionador de arroz - editorial.webp",
+      "/catalogo-img/Ole/capilar/ole - acondicionador de arroz - antes y despues.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
