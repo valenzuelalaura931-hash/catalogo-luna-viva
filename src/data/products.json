@@ -10147,12 +10147,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Aceite 4 en 1 de la marca Prosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "Aceite 4 en 1 de PROSA® para cuidar, regenerar y acelerar el crecimiento de tus pestañas, además de fortalecerlas desde la raíz para ayudar a evitar su caída.\n\nSe recomienda utilizarlo diariamente como aceite desmaquillante suave o como tratamiento nocturno nutritivo. Formulado con 4 aceites naturales (Sábila, Jojoba, Hueso de Mamey y Germen de Trigo) enriquecidos con Vitamina E.\n\nProducto 100% original con elementos de seguridad: tapa grabada con el logo de PROSA®, holograma visible, lote y fecha de caducidad impresos en envase y caja, sello de garantía y código de barras. Contenido: 15 ml.",
+    "benefits": "• Regenera, fortalece y ayuda a acelerar el crecimiento natural de las pestañas\n• Ayuda a prevenir la caída gracias a sus aceites de Sábila, Jojoba, Hueso de Mamey, Germen de Trigo y Vitamina E\n• Doble uso diario: aceite desmaquillante suave o tratamiento nocturno intensivo\n• 100% original con holograma de autenticidad y tapa grabada PROSA® · Contenido: 15 ml",
+    "howToUse": "Coloca una gota sobre tu dedo índice o un cepillo limpio y desliza sobre las pestañas dando un ligero masaje desde la base hacia las puntas. Úsalo diariamente como desmaquillante o tratamiento nocturno.",
+    "mainImage": "/catalogo-img/Prosa/ojos/prosa - aceite 4 en 1 - caja y frasco.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Prosa/ojos/prosa - aceite 4 en 1 - caja y frasco.webp",
+      "/catalogo-img/Prosa/ojos/prosa - aceite 4 en 1 - frasco.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
