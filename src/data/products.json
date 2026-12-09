@@ -14921,12 +14921,13 @@
     "stock": 0,
     "available": false,
     "isOut": true,
-    "description": "Kit perfiladores x3 de la marca Tinrile. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/beauty blender.webp",
+    "description": "Consigue unas cejas más definidas y cuidadas con el Kit de Perfiladores Tinrile x3, un práctico set de cuchillas diseñado para retirar el vello fino del rostro y dar forma a las cejas de manera sencilla y precisa.\n\nCada perfilador cuenta con una cuchilla de acero inoxidable, mango ergonómico y cubierta protectora para mayor seguridad al guardarlo. Su diseño ligero facilita el manejo y permite trabajar zonas pequeñas que requieren mayor precisión.",
+    "benefits": "• Set x3 perfiladores con cuchilla de acero inoxidable y protector de seguridad\n• Ideales para perfilar cejas y retirar el vello fino del rostro con precisión\n• Mango ergonómico y ligero para un control cómodo y seguro\n• Prácticos para llevar en el neceser o cosmetiquera · Ref: OH-26-102",
+    "howToUse": "Con la piel limpia y ligeramente hidratada (o con gel facial), desliza suavemente el perfilador en ángulo de 45° en dirección del crecimiento del vello. Limpia la cuchilla y coloca su cubierta protectora después de cada uso.",
+    "mainImage": "/catalogo-img/Otros/accesorios/otros - kit perfiladores x3 - empaque.webp",
     "images": [
-      "/img/beauty blender.webp"
+      "/catalogo-img/Otros/accesorios/otros - kit perfiladores x3 - empaque.webp",
+      "/catalogo-img/Otros/accesorios/otros - kit perfiladores x3 - detalle.webp"
     ],
     "lunaRecommends": true,
     "isNew": false,
