@@ -5155,12 +5155,13 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Pestañas punto a punto 20d de la marca Sackvis. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "Pestañas punto a punto 20D en presentación de 60 grupos por caja, ideales para experimentar con diferentes estilos y lograr un volumen definido y duradero.\n\nFabricadas con fibras sintéticas tipo visón y rizo C suave y elegante, ofrecen un volumen realista sin verse artificiales, perfectas tanto para un look diario como para maquillaje de noche.\n\nElaboradas con material sintético de alta calidad y libre de químicos irritantes, son resistentes, ligeras y aptas para ojos y pieles sensibles, garantizando comodidad durante todo el día.",
+    "benefits": "• Cada caja contiene 60 grupos 20D para múltiples aplicaciones y estilos personalizados\n• Fibras sintéticas tipo visón con rizo C suave y elegante de volumen realista\n• Material libre de químicos irritantes, seguro y cómodo para ojos sensibles\n• Ideales para looks naturales de día o miradas más intensas de noche",
+    "howToUse": "Retira cada grupito suavemente con pinza de precisión, aplica una fina capa de pegante para pestañas en la base, espera unos segundos y colócalo pegado a la raíz de tus pestañas naturales.",
+    "mainImage": "/catalogo-img/Pestanas/ojos/pestanas - punto a punto 20d - bandeja.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Pestanas/ojos/pestanas - punto a punto 20d - bandeja.webp",
+      "/catalogo-img/Pestanas/ojos/pestanas - punto a punto 20d - rizo.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
