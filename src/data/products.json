@@ -5130,12 +5130,13 @@
     "stock": 8,
     "available": true,
     "isOut": false,
-    "description": "Pestañas punto a punto 10d de la marca Sackvis. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "Pestañas punto a punto 10D elaboradas con fibras sintéticas de alta calidad y base ultraligera de algodón negro, que ofrecen durabilidad, comodidad y un acabado suave que se siente natural sobre los párpados.\n\nCuentan con una longitud entre 1 cm y 1.5 cm, proporcionando un efecto de alargamiento sutil, definido y realista sin verse exagerado. Hechas a mano con diseño DIY, permiten un montaje personalizado y flexible para adaptar el volumen y estilo a tu mirada.",
+    "benefits": "• Fibras sintéticas suaves de alta calidad con base ligera de algodón negro\n• Efecto 10D con longitud de 1 cm a 1.5 cm para una mirada alargada, definida y natural\n• Proceso artesanal (Hand Made) con diseño DIY para aplicación personalizada punto a punto\n• Cómodas, ligeras y reutilizables con el cuidado adecuado",
+    "howToUse": "Toma cuidadosamente cada grupito con pinza de precisión, aplica una pequeña cantidad de pegante para pestañas en la base, espera unos segundos y colócalo lo más cerca posible de la raíz de tus pestañas naturales.",
+    "mainImage": "/catalogo-img/Pestanas/ojos/pestanas - punto a punto 10d - bandeja.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Pestanas/ojos/pestanas - punto a punto 10d - bandeja.webp",
+      "/catalogo-img/Pestanas/ojos/pestanas - punto a punto 10d - detalle.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
