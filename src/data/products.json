@@ -7381,17 +7381,26 @@
     "stock": 16,
     "available": true,
     "isOut": false,
-    "description": "Pestañina profesional de la marca Prosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "Las mejores pestañinas del mercado: fórmula 4 en 1 a prueba de agua que no baja el rizo, nutre tus pestañas y ofrece resultados increíbles a un precio súper accesible.\n\nElige tu referencia favorita según el efecto que buscas:\n• Profesional y Profesional Silicón (Negro o Café): efecto alargador y definición precisa.\n• Maxi Volumen, Maxi Volumen Silicón y Maxi Volumen Borgoña: máximo espesor y volumen intenso.\n• Microfibra: efecto extensiones que alarga y engrosa visiblemente cada pestaña.",
+    "benefits": "• Fórmula 4 en 1 a prueba de agua de altísima duración que NO baja el rizo\n• Nutre, alarga y aporta volumen gracias a sus aceites naturales\n• Variedad de cepillos (tradicional y silicón) y tonos (negro, café y borgoña)\n• Contenido neto: 13 g · Súper económicas y rendidoras",
+    "howToUse": "Riza tus pestañas previamente y aplica desde la raíz hasta las puntas con movimientos suaves en zigzag. Aplica una segunda capa para intensificar el largo y volumen.",
+    "mainImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - comparativa cepillos.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon cafe.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen borgona.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - microfibra.webp"
     ],
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "toneImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional.webp"
   },
   {
     "id": "LV-1296",
@@ -7405,17 +7414,26 @@
     "stock": 0,
     "available": false,
     "isOut": true,
-    "description": "Pestañina profesional silicon cafe de la marca Prosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "Las mejores pestañinas del mercado: fórmula 4 en 1 a prueba de agua que no baja el rizo, nutre tus pestañas y ofrece resultados increíbles a un precio súper accesible.\n\nElige tu referencia favorita según el efecto que buscas:\n• Profesional y Profesional Silicón (Negro o Café): efecto alargador y definición precisa.\n• Maxi Volumen, Maxi Volumen Silicón y Maxi Volumen Borgoña: máximo espesor y volumen intenso.\n• Microfibra: efecto extensiones que alarga y engrosa visiblemente cada pestaña.",
+    "benefits": "• Fórmula 4 en 1 a prueba de agua de altísima duración que NO baja el rizo\n• Nutre, alarga y aporta volumen gracias a sus aceites naturales\n• Variedad de cepillos (tradicional y silicón) y tonos (negro, café y borgoña)\n• Contenido neto: 13 g · Súper económicas y rendidoras",
+    "howToUse": "Riza tus pestañas previamente y aplica desde la raíz hasta las puntas con movimientos suaves en zigzag. Aplica una segunda capa para intensificar el largo y volumen.",
+    "mainImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - comparativa cepillos.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon cafe.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen borgona.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - microfibra.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "toneImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon cafe.webp"
   },
   {
     "id": "LV-1297",
@@ -7429,17 +7447,26 @@
     "stock": 16,
     "available": true,
     "isOut": false,
-    "description": "Pestañina maxi volumen silicon de la marca Prosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "Las mejores pestañinas del mercado: fórmula 4 en 1 a prueba de agua que no baja el rizo, nutre tus pestañas y ofrece resultados increíbles a un precio súper accesible.\n\nElige tu referencia favorita según el efecto que buscas:\n• Profesional y Profesional Silicón (Negro o Café): efecto alargador y definición precisa.\n• Maxi Volumen, Maxi Volumen Silicón y Maxi Volumen Borgoña: máximo espesor y volumen intenso.\n• Microfibra: efecto extensiones que alarga y engrosa visiblemente cada pestaña.",
+    "benefits": "• Fórmula 4 en 1 a prueba de agua de altísima duración que NO baja el rizo\n• Nutre, alarga y aporta volumen gracias a sus aceites naturales\n• Variedad de cepillos (tradicional y silicón) y tonos (negro, café y borgoña)\n• Contenido neto: 13 g · Súper económicas y rendidoras",
+    "howToUse": "Riza tus pestañas previamente y aplica desde la raíz hasta las puntas con movimientos suaves en zigzag. Aplica una segunda capa para intensificar el largo y volumen.",
+    "mainImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - comparativa cepillos.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon cafe.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen borgona.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - microfibra.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": true,
-    "hidden": false
+    "hidden": false,
+    "toneImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen silicon.webp"
   },
   {
     "id": "LV-1298",
@@ -7453,17 +7480,26 @@
     "stock": 22,
     "available": true,
     "isOut": false,
-    "description": "Pestañina microfibra de la marca Prosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "Las mejores pestañinas del mercado: fórmula 4 en 1 a prueba de agua que no baja el rizo, nutre tus pestañas y ofrece resultados increíbles a un precio súper accesible.\n\nElige tu referencia favorita según el efecto que buscas:\n• Profesional y Profesional Silicón (Negro o Café): efecto alargador y definición precisa.\n• Maxi Volumen, Maxi Volumen Silicón y Maxi Volumen Borgoña: máximo espesor y volumen intenso.\n• Microfibra: efecto extensiones que alarga y engrosa visiblemente cada pestaña.",
+    "benefits": "• Fórmula 4 en 1 a prueba de agua de altísima duración que NO baja el rizo\n• Nutre, alarga y aporta volumen gracias a sus aceites naturales\n• Variedad de cepillos (tradicional y silicón) y tonos (negro, café y borgoña)\n• Contenido neto: 13 g · Súper económicas y rendidoras",
+    "howToUse": "Riza tus pestañas previamente y aplica desde la raíz hasta las puntas con movimientos suaves en zigzag. Aplica una segunda capa para intensificar el largo y volumen.",
+    "mainImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - comparativa cepillos.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon cafe.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen borgona.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - microfibra.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": true,
-    "hidden": false
+    "hidden": false,
+    "toneImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - microfibra.webp"
   },
   {
     "id": "LV-1299",
@@ -7477,17 +7513,26 @@
     "stock": 14,
     "available": true,
     "isOut": false,
-    "description": "Pestañina maxi volumen de la marca Prosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "Las mejores pestañinas del mercado: fórmula 4 en 1 a prueba de agua que no baja el rizo, nutre tus pestañas y ofrece resultados increíbles a un precio súper accesible.\n\nElige tu referencia favorita según el efecto que buscas:\n• Profesional y Profesional Silicón (Negro o Café): efecto alargador y definición precisa.\n• Maxi Volumen, Maxi Volumen Silicón y Maxi Volumen Borgoña: máximo espesor y volumen intenso.\n• Microfibra: efecto extensiones que alarga y engrosa visiblemente cada pestaña.",
+    "benefits": "• Fórmula 4 en 1 a prueba de agua de altísima duración que NO baja el rizo\n• Nutre, alarga y aporta volumen gracias a sus aceites naturales\n• Variedad de cepillos (tradicional y silicón) y tonos (negro, café y borgoña)\n• Contenido neto: 13 g · Súper económicas y rendidoras",
+    "howToUse": "Riza tus pestañas previamente y aplica desde la raíz hasta las puntas con movimientos suaves en zigzag. Aplica una segunda capa para intensificar el largo y volumen.",
+    "mainImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - comparativa cepillos.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon cafe.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen borgona.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - microfibra.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "toneImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen.webp"
   },
   {
     "id": "LV-1300",
@@ -7501,17 +7546,26 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Pestañina maxi volumen borgoña de la marca Prosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "Las mejores pestañinas del mercado: fórmula 4 en 1 a prueba de agua que no baja el rizo, nutre tus pestañas y ofrece resultados increíbles a un precio súper accesible.\n\nElige tu referencia favorita según el efecto que buscas:\n• Profesional y Profesional Silicón (Negro o Café): efecto alargador y definición precisa.\n• Maxi Volumen, Maxi Volumen Silicón y Maxi Volumen Borgoña: máximo espesor y volumen intenso.\n• Microfibra: efecto extensiones que alarga y engrosa visiblemente cada pestaña.",
+    "benefits": "• Fórmula 4 en 1 a prueba de agua de altísima duración que NO baja el rizo\n• Nutre, alarga y aporta volumen gracias a sus aceites naturales\n• Variedad de cepillos (tradicional y silicón) y tonos (negro, café y borgoña)\n• Contenido neto: 13 g · Súper económicas y rendidoras",
+    "howToUse": "Riza tus pestañas previamente y aplica desde la raíz hasta las puntas con movimientos suaves en zigzag. Aplica una segunda capa para intensificar el largo y volumen.",
+    "mainImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - comparativa cepillos.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon cafe.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen borgona.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - microfibra.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "toneImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen borgona.webp"
   },
   {
     "id": "LV-1301",
@@ -7525,17 +7579,26 @@
     "stock": 18,
     "available": true,
     "isOut": false,
-    "description": "Pestañina profesional silicon de la marca Prosa. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "Las mejores pestañinas del mercado: fórmula 4 en 1 a prueba de agua que no baja el rizo, nutre tus pestañas y ofrece resultados increíbles a un precio súper accesible.\n\nElige tu referencia favorita según el efecto que buscas:\n• Profesional y Profesional Silicón (Negro o Café): efecto alargador y definición precisa.\n• Maxi Volumen, Maxi Volumen Silicón y Maxi Volumen Borgoña: máximo espesor y volumen intenso.\n• Microfibra: efecto extensiones que alarga y engrosa visiblemente cada pestaña.",
+    "benefits": "• Fórmula 4 en 1 a prueba de agua de altísima duración que NO baja el rizo\n• Nutre, alarga y aporta volumen gracias a sus aceites naturales\n• Variedad de cepillos (tradicional y silicón) y tonos (negro, café y borgoña)\n• Contenido neto: 13 g · Súper económicas y rendidoras",
+    "howToUse": "Riza tus pestañas previamente y aplica desde la raíz hasta las puntas con movimientos suaves en zigzag. Aplica una segunda capa para intensificar el largo y volumen.",
+    "mainImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - coleccion.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - comparativa cepillos.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon cafe.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen silicon.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - maxi volumen borgona.webp",
+      "/catalogo-img/Prosa/ojos/prosa - pestanina - microfibra.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "toneImage": "/catalogo-img/Prosa/ojos/prosa - pestanina - profesional silicon.webp"
   },
   {
     "id": "LV-1302",
