@@ -14549,12 +14549,14 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Beauty blender x9 de la marca Powder puff. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Purpure/accesorios/Purpure- Beauty blender- Magic.webp",
+    "description": "Kit de 9 esponjas de maquillaje ideales para aplicar y difuminar productos líquidos y en crema de manera uniforme. Sus diferentes formas permiten trabajar cómodamente distintas zonas del rostro, desde áreas amplias hasta espacios que requieren mayor precisión.\n\nSu textura suave facilita la aplicación de base, corrector, contorno y otros productos, ayudando a conseguir un acabado uniforme y bien difuminado.",
+    "benefits": "• Incluye 9 esponjas de maquillaje con diferentes formas para aplicación y precisión\n• Textura suave que logra un acabado uniforme y natural\n• Ideales para base, corrector, contorno y productos en crema o líquidos\n• Prácticas para uso personal o profesional · Presentación en bolsa resellable",
+    "howToUse": "Humedécela ligeramente y retira el exceso de agua antes de usarla para aplicar base, corrector o contorno a toquecitos suaves. Lávala periódicamente con jabón suave para mantenerla limpia y en óptimas condiciones.",
+    "mainImage": "/catalogo-img/Otros/accesorios/otros - beauty blender x9 - bolsa.webp",
     "images": [
-      "/catalogo-img/Purpure/accesorios/Purpure- Beauty blender- Magic.webp"
+      "/catalogo-img/Otros/accesorios/otros - beauty blender x9 - bolsa.webp",
+      "/catalogo-img/Otros/accesorios/otros - beauty blender x9 - colores.webp",
+      "/catalogo-img/Otros/accesorios/otros - beauty blender x9 - formas.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
