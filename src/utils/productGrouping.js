@@ -97,6 +97,28 @@ export function parseProductVariant(product) {
     };
   }
 
+  // 1e. Agrupación para Pestañinas Prosa en un solo card con sus referencias como variantes
+  if (brand === 'prosa' && /^pesta[ñn]ina\s+(.+)$/i.test(name)) {
+    const pMatch = name.match(/^pesta[ñn]ina\s+(.+)$/i);
+    const rawRef = pMatch[1].trim();
+    const formattedRef = rawRef
+      .split(/\s+/)
+      .map(w => {
+        const low = w.toLowerCase();
+        if (low === 'silicon' || low === 'silicón') return 'Silicón';
+        if (low === 'cafe' || low === 'café') return 'Café';
+        if (low === 'borgoña' || low === 'borgona') return 'Borgoña';
+        return w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();
+      })
+      .join(' ');
+    return {
+      baseName: 'Pestañina Prosa',
+      toneName: formattedRef,
+      isTone: false,
+      variantLabel: 'Referencia seleccionada:'
+    };
+  }
+
   // 2. Tonos de maquillaje estándar:
   // "Base my foundation tono 02" -> base: "Base my foundation", tone: "02"
   // "Polvo suelto mineral tono banana" -> base: "Polvo suelto mineral", tone: "banana"
