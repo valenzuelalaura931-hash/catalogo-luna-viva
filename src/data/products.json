@@ -5305,12 +5305,16 @@
     "stock": 4,
     "available": true,
     "isOut": false,
-    "description": "Polvo base de la marca Piel canela. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "Polvo Base compacto de Piel Canela con alta cobertura y acabado mate natural de hasta 8 horas, ideal para unificar el tono del rostro y controlar el brillo durante todo el día sin sentirse pesado.\n\nSu fórmula ligera con filtro solar protege la piel y no tapa los poros, permitiéndote lucir un acabado aterciopelado, uniforme y duradero. Presentación rendidora de 20 g con estuche de espejo (rinde hasta 2 meses).",
+    "benefits": "• Alta cobertura y acabado mate de larga duración hasta por 8 horas\n• Contiene filtro solar para ayudar a proteger la piel del día a día\n• Fórmula ligera no comedogénica que no tapa los poros\n• Contenido generoso de 20 g con espejo integrado (rinde aproximadamente 2 meses)",
+    "howToUse": "Aplica sobre la piel previamente hidratada usando una borla o brocha densa a toquecitos suaves para mayor cobertura, o con brocha amplia para sellar y matificar tu base líquida.",
+    "mainImage": "/catalogo-img/Piel Canela/rostro/piel canela - polvo base - coleccion tonos.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Piel Canela/rostro/piel canela - polvo base - coleccion tonos.webp",
+      "/catalogo-img/Piel Canela/rostro/piel canela - polvo base - tono frida.webp",
+      "/catalogo-img/Piel Canela/rostro/piel canela - polvo base - tono juana de arco.webp",
+      "/catalogo-img/Piel Canela/rostro/piel canela - polvo base - tono malala.webp",
+      "/catalogo-img/Piel Canela/rostro/piel canela - polvo base - tono ana frank.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
