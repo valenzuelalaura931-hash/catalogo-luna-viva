@@ -14945,12 +14945,14 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Kit de brochas rosadas x11 de la marca Bh. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/beauty blender.webp",
+    "description": "¡Un kit completo para lograr maquillajes increíbles! El Kit de Brochas Rosadas x 11 incluye diferentes tipos de brochas diseñadas para aplicar, distribuir y difuminar productos de maquillaje en el rostro y los ojos.\n\nSus cerdas suaves permiten trabajar productos en polvo, crema y líquidos, facilitando una aplicación uniforme y un acabado más pulido. Cuenta con mangos rosados y detalles metálicos dorados que le dan un estilo delicado y elegante.\n\nGracias a la variedad de tamaños y formas, es ideal tanto para maquillajes naturales de todos los días como para looks más elaborados.",
+    "benefits": "• Incluye 11 brochas (5 para rostro y 6 para ojos y detalles) en estuche holográfico resellable\n• Cerdas ultrasuaves aptas para productos en polvo, crema y líquidos\n• Mangos en tono rosa pastel con detalles metálicos dorados de estilo elegante\n• Ideal para maquillajes diarios naturales o looks profesionales más elaborados · Ref: OH-26-110",
+    "howToUse": "Utiliza las brochas amplias para aplicar y difuminar base, polvo, rubor y contorno en el rostro, y las brochas de precisión para sombras, difuminado y detalles en los ojos. Lávalas periódicamente con jabón suave.",
+    "mainImage": "/catalogo-img/Otros/accesorios/otros - kit de brochas rosadas x11 - estuche.webp",
     "images": [
-      "/img/beauty blender.webp"
+      "/catalogo-img/Otros/accesorios/otros - kit de brochas rosadas x11 - estuche.webp",
+      "/catalogo-img/Otros/accesorios/otros - kit de brochas rosadas x11 - rostro.webp",
+      "/catalogo-img/Otros/accesorios/otros - kit de brochas rosadas x11 - ojos.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
