@@ -20112,12 +20112,14 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Brocha para base rosada de la marca Ruby face. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "✨ BROCHA PARA BASE ROSADA – RUBY FACE (REF OH-26-016) 💖\n\nBrocha para maquillaje diseñada para facilitar la aplicación y el difuminado de la base, ayudando a conseguir una cobertura uniforme y un acabado más pulido sobre el rostro.\n\nCuenta con cerdas densas y suaves que permiten distribuir el producto cómodamente sin dejar acumulaciones. Su diseño rosado le da un toque femenino y práctico a tu colección de maquillaje.",
+    "benefits": "• Ideal para aplicar y difuminar base con cobertura uniforme\n• Cerdas suaves y densas que no dejan acumulaciones ni rayas\n• Apta para productos líquidos y cremosos\n• Mango rosado cómodo de sujetar e ideal para uso diario · Ref: OH-26-016",
+    "howToUse": "Aplica una pequeña cantidad de base y distribuye sobre el rostro con movimientos suaves desde el centro hacia afuera hasta lograr el acabado deseado. Lávala regularmente con jabón suave.",
+    "mainImage": "/catalogo-img/Ruby face/accesorios/ruby face - brocha para base rosada - frente.avif",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Ruby face/accesorios/ruby face - brocha para base rosada - frente.avif",
+      "/catalogo-img/Ruby face/accesorios/ruby face - brocha para base rosada - detalle 1.avif",
+      "/catalogo-img/Ruby face/accesorios/ruby face - brocha para base rosada - detalle 2.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
