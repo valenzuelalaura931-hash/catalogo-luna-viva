@@ -17248,18 +17248,20 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Pestañas en tira x5 de la marca Sara marin. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "👁️ CAJA X5 PESTAÑAS DE TIRA – SARA MARÍN ✨\n\nHermosas pestañas enteras en tira de Sara Marín en práctica presentación económica de 5 pares, de excelente calidad y acabado definido para realzar tu mirada en cualquier ocasión.\n\nLigeras, flexibles, cómodas de llevar y reutilizables, ideales tanto para uso personal como profesional.",
+    "benefits": "• Caja con 5 pares de pestañas enteras en tira de excelente calidad\n• Banda cómoda y flexible que se adapta con facilidad al contorno del ojo\n• Reutilizables con los cuidados adecuados\n• Disponibles en referencias 122 y 179",
+    "howToUse": "Retira suavemente la pestaña de la bandeja, mide sobre tu párpado y recorta el exceso si es necesario. Aplica una línea delgada de pegante en la banda, espera unos segundos y presiona cuidadosamente sobre la línea natural de tus pestañas.",
+    "mainImage": "/catalogo-img/Sara marin/maquillaje/sara marin - pestanas en tira x5 - ref 122.avif",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Sara marin/maquillaje/sara marin - pestanas en tira x5 - ref 122.avif",
+      "/catalogo-img/Sara marin/maquillaje/sara marin - pestanas en tira x5 - ref 179.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Ref 122"
+    "tone": "Ref 122",
+    "toneImage": "/catalogo-img/Sara marin/maquillaje/sara marin - pestanas en tira x5 - ref 122.avif"
   },
   {
     "id": "LV-1632",
@@ -20046,18 +20048,20 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Pestañas en tira x5 tono Ref 179 de la marca Sara marin. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "👁️ CAJA X5 PESTAÑAS DE TIRA – SARA MARÍN ✨\n\nHermosas pestañas enteras en tira de Sara Marín en práctica presentación económica de 5 pares, de excelente calidad y acabado definido para realzar tu mirada en cualquier ocasión.\n\nLigeras, flexibles, cómodas de llevar y reutilizables, ideales tanto para uso personal como profesional.",
+    "benefits": "• Caja con 5 pares de pestañas enteras en tira de excelente calidad\n• Banda cómoda y flexible que se adapta con facilidad al contorno del ojo\n• Reutilizables con los cuidados adecuados\n• Disponibles en referencias 122 y 179",
+    "howToUse": "Retira suavemente la pestaña de la bandeja, mide sobre tu párpado y recorta el exceso si es necesario. Aplica una línea delgada de pegante en la banda, espera unos segundos y presiona cuidadosamente sobre la línea natural de tus pestañas.",
+    "mainImage": "/catalogo-img/Sara marin/maquillaje/sara marin - pestanas en tira x5 - ref 122.avif",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Sara marin/maquillaje/sara marin - pestanas en tira x5 - ref 122.avif",
+      "/catalogo-img/Sara marin/maquillaje/sara marin - pestanas en tira x5 - ref 179.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Ref 179"
+    "tone": "Ref 179",
+    "toneImage": "/catalogo-img/Sara marin/maquillaje/sara marin - pestanas en tira x5 - ref 179.avif"
   },
   {
     "id": "LV-1771",
