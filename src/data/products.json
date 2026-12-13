@@ -15841,18 +15841,25 @@
     "stock": 7,
     "available": true,
     "isOut": false,
-    "description": "tinta de labios en gel tono fresh red de la marca Ruby rose. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios en gelatina - bloom gelei tono berry.webp",
+    "description": "💋 TINTA DE LABIOS EN GEL (GEL TINT) – RUBY ROSE ✨\n\nTinta para labios Gel Tint de Ruby Rose, tu aliado para unos labios irresistibles. Su fórmula ligera y de larga duración —enriquecida con Ácido Hialurónico y D-Pantenol— se adapta a cualquier look, brindando un acabado natural y radiante sin resecar.\n\nDisponible en tonos vibrantes para que encuentres el perfecto para ti. ¡Atrévete a probarlo y dale color a tu sonrisa!",
+    "benefits": "• Fórmula ligera en gel enriquecida con Ácido Hialurónico y D-Pantenol\n• Larga duración y alta pigmentación modulable sin sensación pegajosa\n• Acabado natural, fresco y radiante que se adapta a cualquier look\n• Aplicador cómodo y preciso para labios (y toque sutil en mejillas)",
+    "howToUse": "Aplica directamente sobre los labios limpios y secos con el aplicador desde el centro hacia los bordes. Difumina para un efecto natural o aplica otra capa para intensificar el tono; puedes finalizar con gloss si lo deseas.",
+    "mainImage": "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - trio.webp",
     "images": [
-      "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios en gelatina - bloom gelei tono berry.webp"
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - trio.webp",
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - fresh red.webp",
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - fresh red abierto.webp",
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - cranberry.webp",
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - cranberry abierto.webp",
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - swatches.webp",
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - cajas.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Fresh red"
+    "tone": "Fresh red",
+    "toneImage": "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - fresh red.webp"
   },
   {
     "id": "LV-1617",
@@ -15866,18 +15873,25 @@
     "stock": 7,
     "available": true,
     "isOut": false,
-    "description": "Tinta de labios en gel tono cran berry de la marca Ruby rose. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios en gelatina - bloom gelei tono berry.webp",
+    "description": "💋 TINTA DE LABIOS EN GEL (GEL TINT) – RUBY ROSE ✨\n\nTinta para labios Gel Tint de Ruby Rose, tu aliado para unos labios irresistibles. Su fórmula ligera y de larga duración —enriquecida con Ácido Hialurónico y D-Pantenol— se adapta a cualquier look, brindando un acabado natural y radiante sin resecar.\n\nDisponible en tonos vibrantes para que encuentres el perfecto para ti. ¡Atrévete a probarlo y dale color a tu sonrisa!",
+    "benefits": "• Fórmula ligera en gel enriquecida con Ácido Hialurónico y D-Pantenol\n• Larga duración y alta pigmentación modulable sin sensación pegajosa\n• Acabado natural, fresco y radiante que se adapta a cualquier look\n• Aplicador cómodo y preciso para labios (y toque sutil en mejillas)",
+    "howToUse": "Aplica directamente sobre los labios limpios y secos con el aplicador desde el centro hacia los bordes. Difumina para un efecto natural o aplica otra capa para intensificar el tono; puedes finalizar con gloss si lo deseas.",
+    "mainImage": "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - trio.webp",
     "images": [
-      "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios en gelatina - bloom gelei tono berry.webp"
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - trio.webp",
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - fresh red.webp",
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - fresh red abierto.webp",
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - cranberry.webp",
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - cranberry abierto.webp",
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - swatches.webp",
+      "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - cajas.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Cran berry"
+    "tone": "Cran berry",
+    "toneImage": "/catalogo-img/Ruby rose/labios/ruby rose - gel tint - cranberry.webp"
   },
   {
     "id": "LV-1628",
