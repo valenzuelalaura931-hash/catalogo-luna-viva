@@ -11619,18 +11619,20 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Labial soft mate tono 04 miami vibes de la marca Samy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "💋 LABIAL LÍQUIDO SOFT MATTE LIQUID LIP CREAM – SAMY (4.5 g) ✨\n\nLabial líquido mate con acabado aterciopelado tipo velvet de Samy. Su textura suave y cremosa se desliza fácilmente sobre los labios y deja un mate suave que se siente cómodo desde la primera aplicación.\n\nSu fórmula de alta cobertura no deja sensación pegajosa ni reseca los labios, logrando unos labios suaves, definidos y protagonistas durante todo el día. Tono: 04 Miami Vibes. Contenido: 4.5 g.",
+    "benefits": "• Acabado mate aterciopelado tipo velvet cómodo desde la primera aplicación\n• Textura suave y cremosa de alta cobertura que se desliza fácilmente\n• No deja sensación pegajosa ni reseca los labios\n• Labios suaves y definidos todo el día · Tono 04 Miami Vibes · Contenido: 4.5 g",
+    "howToUse": "Aplica directamente sobre los labios limpios e hidratados con el aplicador desde el centro hacia las comisuras para lograr una cobertura uniforme y aterciopelada.",
+    "mainImage": "/catalogo-img/Samy/maquillaje/samy - labial soft mate - abierto.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Samy/maquillaje/samy - labial soft mate - abierto.webp",
+      "/catalogo-img/Samy/maquillaje/samy - labial soft mate - frente.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "04 Miami vibes"
+    "tone": "04 Miami vibes",
+    "toneImage": "/catalogo-img/Samy/maquillaje/samy - labial soft mate - abierto.webp"
   },
   {
     "id": "LV-1451",
