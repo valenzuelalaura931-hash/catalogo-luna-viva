@@ -19911,12 +19911,17 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Kit dreamy Honey Val xOG de la marca OG. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "💋 KIT DREAMY HONEY VAL x OG – GLOSS + LIP CONTOUR ✨\n\nOG Outdoor Girl se une con Honey Val para traerte el Kit Dreamy Gloss & Lip Contour: el dúo perfecto para definir, estilizar y darle un brillo irresistible a tus labios.\n\nIncluye:\n• Lápiz Lip Contour tono café oscuro: define y estiliza el contorno de los labios (¡también ideal para delinear y resaltar tu mirada!).\n• Lip Gloss Dreamy con visos rosados y destellos: aporta un efecto juicy, luminoso y voluminoso.\n\nPerfecto para todo tono de piel y para elevar cualquier look, de día o de noche. 💖",
+    "benefits": "• Dúo completo para labios: Lip Contour café oscuro + Lip Gloss con visos y destellos rosados\n• Uso versátil: el lápiz define los labios y también funciona para resaltar la mirada\n• Efecto juicy y luminoso que estiliza y da apariencia de mayor volumen\n• Tonos universales pensados para favorecer cualquier tono de piel",
+    "howToUse": "1. Delinea y define el contorno de tus labios con el Lápiz Lip Contour Dreamy (difumina suavemente hacia adentro si deseas un efecto ombre).\n2. Aplica el Lip Gloss Dreamy en el centro y extiéndelo para lograr un acabado juicy y radiante.\n3. Tip: usa el mismo lápiz café oscuro en la línea de pestañas o de agua para enmarcar tu mirada.",
+    "mainImage": "/catalogo-img/OG/labios/og - kit dreamy honey val - caja.avif",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/OG/labios/og - kit dreamy honey val - caja.avif",
+      "/catalogo-img/OG/labios/og - kit dreamy honey val - gloss botella.avif",
+      "/catalogo-img/OG/labios/og - kit dreamy honey val - gloss textura.avif",
+      "/catalogo-img/OG/labios/og - kit dreamy honey val - lapiz delineador.avif",
+      "/catalogo-img/OG/labios/og - kit dreamy honey val - swatch labios.avif",
+      "/catalogo-img/OG/labios/og - kit dreamy honey val - modelo.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
