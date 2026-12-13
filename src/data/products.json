@@ -10420,18 +10420,19 @@
     "stock": 0,
     "available": false,
     "isOut": true,
-    "description": "Tinta girl boss tono 1 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Purpure/Splash/purpure - splash grande - girl boss.webp",
+    "description": "💋 TINTA DE LABIOS GIRL BOSS – PÚRPURE ✨\n\nRealza tus labios con un toque de color natural, ligero y duradero con la Tinta de Labios Girl Boss de Purpure. Su fórmula fluida de acabado natural aporta color vibrante sin sensación pesada, ideal para lograr un efecto labios mordidos o construir mayor intensidad según tu look del día.",
+    "benefits": "• Color natural y modulable de alta fijación para labios\n• Textura líquida ligera y cómoda que no deja sensación pegajosa\n• Ideal para usar sola o como base debajo de tu gloss o bálsamo favorito\n• Tono 1 · Empaque práctico para llevar en el bolso",
+    "howToUse": "Aplica sobre los labios limpios y secos con el aplicador desde el centro hacia los bordes. Difumina suavemente para un efecto natural o aplica una segunda capa para mayor intensidad.",
+    "mainImage": "/catalogo-img/Purpure/labios/purpure - tinta girl boss - tono 01.webp",
     "images": [
-      "/catalogo-img/Purpure/Splash/purpure - splash grande - girl boss.webp"
+      "/catalogo-img/Purpure/labios/purpure - tinta girl boss - tono 01.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "1"
+    "tone": "1",
+    "toneImage": "/catalogo-img/Purpure/labios/purpure - tinta girl boss - tono 01.webp"
   },
   {
     "id": "LV-1405",
