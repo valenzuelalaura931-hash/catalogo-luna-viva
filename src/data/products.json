@@ -11025,18 +11025,21 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Purpure pop star con destellos de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Purpure/purpure - liner - cafe.webp",
+    "description": "🌟 LIPGLOSS PURPURE POPSTAR CON DESTELLOS 💋\n\nBrilla como una verdadera estrella con el Lipgloss Popstar de Purpure, un gloss con destellos que le da a tus labios un brillo espectacular, un toque de color y un efecto jugoso que no pasa desapercibido. ✨\n\n🌟 ¡Labios de estrella pop en cada sonrisa!",
+    "benefits": "• Brillo con destellos que ilumina tus labios al instante\n• Toque de color para un look llamativo\n• Efecto jugoso con labios de apariencia más voluminosa\n• Textura ligera, suave y cómoda de llevar",
+    "howToUse": "Aplica directamente sobre los labios limpios con el aplicador para un brillo jugoso lleno de destellos, o encima de tu labial favorito para dar un acabado luminoso de estrella pop.",
+    "mainImage": "/catalogo-img/Purpure/labios/purpure - popstar lip gloss destellos - tonos.webp",
     "images": [
-      "/catalogo-img/Purpure/purpure - liner - cafe.webp"
+      "/catalogo-img/Purpure/labios/purpure - popstar lip gloss destellos - tonos.webp",
+      "/catalogo-img/Purpure/labios/purpure - popstar lip gloss destellos - tono 02.webp",
+      "/catalogo-img/Purpure/labios/purpure - popstar lip gloss destellos - tono 03.avif"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "03 Leyenda pop"
+    "tone": "03 Leyenda pop",
+    "toneImage": "/catalogo-img/Purpure/labios/purpure - popstar lip gloss destellos - tono 03.avif"
   },
   {
     "id": "LV-1429",
@@ -19781,18 +19784,21 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Purpure pop star con destellos tono 02 Diva de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "🌟 LIPGLOSS PURPURE POPSTAR CON DESTELLOS 💋\n\nBrilla como una verdadera estrella con el Lipgloss Popstar de Purpure, un gloss con destellos que le da a tus labios un brillo espectacular, un toque de color y un efecto jugoso que no pasa desapercibido. ✨\n\n🌟 ¡Labios de estrella pop en cada sonrisa!",
+    "benefits": "• Brillo con destellos que ilumina tus labios al instante\n• Toque de color para un look llamativo\n• Efecto jugoso con labios de apariencia más voluminosa\n• Textura ligera, suave y cómoda de llevar",
+    "howToUse": "Aplica directamente sobre los labios limpios con el aplicador para un brillo jugoso lleno de destellos, o encima de tu labial favorito para dar un acabado luminoso de estrella pop.",
+    "mainImage": "/catalogo-img/Purpure/labios/purpure - popstar lip gloss destellos - tonos.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Purpure/labios/purpure - popstar lip gloss destellos - tonos.webp",
+      "/catalogo-img/Purpure/labios/purpure - popstar lip gloss destellos - tono 02.webp",
+      "/catalogo-img/Purpure/labios/purpure - popstar lip gloss destellos - tono 03.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "02 Diva"
+    "tone": "02 Diva",
+    "toneImage": "/catalogo-img/Purpure/labios/purpure - popstar lip gloss destellos - tono 02.webp"
   },
   {
     "id": "LV-1766",
