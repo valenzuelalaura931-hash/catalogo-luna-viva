@@ -20405,18 +20405,19 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Rubor mineralizado tono 03 Cute de la marca Anik. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Rubor e iluminador en un solo producto.✨💖 Su textura micropulverizada te dará un efecto húmedo y luminoso que hará ver tu piel muy saludable.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/anik/rubores/anik - rubor mineralizado - tono 03 cute.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/anik/rubores/anik - rubor mineralizado - tono 03 cute.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "03 Cute"
+    "tone": "03 Cute",
+    "toneImage": "/catalogo-img/anik/rubores/anik - rubor mineralizado - tono 03 cute.webp"
   },
   {
     "id": "LV-1793",
