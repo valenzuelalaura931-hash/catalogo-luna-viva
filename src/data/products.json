@@ -11108,11 +11108,12 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Lip gloss candy love de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Purpure/labios/purpure - lip gloss - candy love.webp",
+    "description": "💗 LIP GLOSS CANDY LOVE – PURPURE ✨\n\nCandy Love Purpure: ¡el gloss más amado está de regreso! El favorito de siempre vuelve renovado. Candy Love es el lip gloss más icónico de Purpure, con un tono irresistible que hidrata, brilla y conquista.\n\nSu fórmula suave deja un acabado jugoso y delicioso, perfecto para unos labios que se sienten tan bien como lucen. Contenido neto: 12 g.",
+    "benefits": "• Ultra hidratante: mantiene los labios suaves y cómodos\n• Acabado brillante con efecto jugoso irresistible\n• Cruelty free · Tapa adorable con corazón cromado\n• Contenido: 12 g",
+    "howToUse": "Aplica directamente sobre los labios desde el centro hacia las comisuras. Úsalo solo para un brillo natural o sobre tu labial favorito para dar un efecto jugoso.",
+    "mainImage": "/catalogo-img/Purpure/labios/purpure - lip gloss candy love - tono 03 virtuosa.webp",
     "images": [
+      "/catalogo-img/Purpure/labios/purpure - lip gloss candy love - tono 03 virtuosa.webp",
       "/catalogo-img/Purpure/labios/purpure - lip gloss - candy love.webp",
       "/catalogo-img/Purpure/labios/purpure - lip gloss - candy love1.webp"
     ],
@@ -11120,7 +11121,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "03 Virtuosa"
+    "tone": "03 Virtuosa",
+    "toneImage": "/catalogo-img/Purpure/labios/purpure - lip gloss candy love - tono 03 virtuosa.webp"
   },
   {
     "id": "LV-1432",
