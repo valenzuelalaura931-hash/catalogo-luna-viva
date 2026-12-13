@@ -8732,18 +8732,20 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Rubor en polvo tono 01 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo - candy love tono 03.webp",
+    "description": "💖 RUBOR EN POLVO CANDY LOVE – PÚRPURE ✨\n\nAñade un toque de frescura a tu rostro con el Rubor Candy Love de Purpure. Su fórmula suave y de acabado natural se difumina fácilmente sobre la piel, realzando tus mejillas con un tono dulce, vibrante y radiante.\n\n¡Dale vida y color a tu piel con un rubor que enamora!",
+    "benefits": "• Textura suave en polvo compacto de fácil difuminado\n• Acabado natural que aporta frescura y luminosidad al rostro\n• Pigmentación modulable para un rubor sutil o más intenso\n• Estuche compacto práctico con corazón grabado en relieve",
+    "howToUse": "Toma una pequeña cantidad con una brocha para rubor, sacude el exceso y aplica sobre las manzanitas de tus mejillas difuminando suavemente hacia las sienes.",
+    "mainImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo candy love - tono 01.avif",
     "images": [
-      "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo - candy love tono 03.webp"
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo candy love - tono 01.avif",
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo candy love - tono 03.avif"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "01"
+    "tone": "01",
+    "toneImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo candy love - tono 01.avif"
   },
   {
     "id": "LV-1343",
@@ -18823,18 +18825,20 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Rubor en polvo tono 03 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo - candy love tono 03.webp",
+    "description": "💖 RUBOR EN POLVO CANDY LOVE – PÚRPURE ✨\n\nAñade un toque de frescura a tu rostro con el Rubor Candy Love de Purpure. Su fórmula suave y de acabado natural se difumina fácilmente sobre la piel, realzando tus mejillas con un tono dulce, vibrante y radiante.\n\n¡Dale vida y color a tu piel con un rubor que enamora!",
+    "benefits": "• Textura suave en polvo compacto de fácil difuminado\n• Acabado natural que aporta frescura y luminosidad al rostro\n• Pigmentación modulable para un rubor sutil o más intenso\n• Estuche compacto práctico con corazón grabado en relieve",
+    "howToUse": "Toma una pequeña cantidad con una brocha para rubor, sacude el exceso y aplica sobre las manzanitas de tus mejillas difuminando suavemente hacia las sienes.",
+    "mainImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo candy love - tono 01.avif",
     "images": [
-      "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo - candy love tono 03.webp"
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo candy love - tono 01.avif",
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo candy love - tono 03.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "03"
+    "tone": "03",
+    "toneImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor en polvo candy love - tono 03.avif"
   },
   {
     "id": "LV-1736",
