@@ -3308,12 +3308,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Primer efecto glow de la marca Sagui. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "✨ PRIMER EFECTO GLOW – SAGUI 💖\n\nEl Primer efecto Glow de Sagui prepara la piel antes del maquillaje, aportando un acabado luminoso y saludable. Su textura ligera se funde fácilmente, suavizando la piel, difuminando poros e imperfecciones, y dejando un brillo sutil que realza cualquier look, desde lo natural hasta lo más glamuroso.",
+    "benefits": "• Prepara la piel para mejorar la adherencia y duración del maquillaje\n• Suaviza visualmente la piel ayudando a difuminar poros e imperfecciones\n• Textura ligera de rápida absorción con acabado luminoso y saludable\n• Brillo sutil ideal para looks naturales o glamurosos",
+    "howToUse": "Aplica una pequeña cantidad sobre el rostro limpio e hidratado antes de la base, distribuyendo suavemente con los dedos o una brocha hasta que se funda con la piel.",
+    "mainImage": "/catalogo-img/Sagui/maquillaje/sagui - primer efecto glow - frente.avif",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Sagui/maquillaje/sagui - primer efecto glow - frente.avif",
+      "/catalogo-img/Sagui/maquillaje/sagui - primer efecto glow - detalle.avif"
     ],
     "lunaRecommends": false,
     "isNew": false,
