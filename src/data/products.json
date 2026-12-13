@@ -8661,18 +8661,21 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Iluminador tono 01 sunset royal de la marca Samy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "✨ ILUMINADOR COMPACTO SUNSET GLAM – SAMY (5 g) 💖\n\nPolvo compacto iluminador (Pressed Highlighter) de Samy que deja un acabado satinado luminoso en la piel. Su fórmula sedosa se difumina y funde con facilidad, iluminando el rostro de manera uniforme y natural.\n\nContenido neto: 5 g / 0.17 oz.",
+    "benefits": "• Acabado satinado luminoso de aspecto natural y radiante\n• Fórmula sedosa en polvo compacto fácil de difuminar y fundir en la piel\n• Ilumina uniformemente puntos altos del rostro, escote y hombros\n• Disponible en tonos 01 Sunset Royal y 02 Sunset Sparks · Contenido neto: 5 g / 0.17 oz.",
+    "howToUse": "Toma una pequeña cantidad con brocha abanico o brocha para iluminador y aplica suavemente en la parte alta de los pómulos, puente de la nariz, arco de cupido y arco de la ceja.",
+    "mainImage": "/catalogo-img/Samy/maquillaje/samy - iluminador sunset glam - tono 01 sunset royal.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Samy/maquillaje/samy - iluminador sunset glam - tono 01 sunset royal.webp",
+      "/catalogo-img/Samy/maquillaje/samy - iluminador sunset glam - tono 02 sunset sparks.webp",
+      "/catalogo-img/Samy/maquillaje/samy - iluminador sunset glam - swatches.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "01 Sunset royal"
+    "tone": "01 Sunset royal",
+    "toneImage": "/catalogo-img/Samy/maquillaje/samy - iluminador sunset glam - tono 01 sunset royal.webp"
   },
   {
     "id": "LV-1340",
@@ -8686,18 +8689,21 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Iluminador tono 02 sunset sparks de la marca Samy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/BloomCapuchicBloomshell_1.webp",
+    "description": "✨ ILUMINADOR COMPACTO SUNSET GLAM – SAMY (5 g) 💖\n\nPolvo compacto iluminador (Pressed Highlighter) de Samy que deja un acabado satinado luminoso en la piel. Su fórmula sedosa se difumina y funde con facilidad, iluminando el rostro de manera uniforme y natural.\n\nContenido neto: 5 g / 0.17 oz.",
+    "benefits": "• Acabado satinado luminoso de aspecto natural y radiante\n• Fórmula sedosa en polvo compacto fácil de difuminar y fundir en la piel\n• Ilumina uniformemente puntos altos del rostro, escote y hombros\n• Disponible en tonos 01 Sunset Royal y 02 Sunset Sparks · Contenido neto: 5 g / 0.17 oz.",
+    "howToUse": "Toma una pequeña cantidad con brocha abanico o brocha para iluminador y aplica suavemente en la parte alta de los pómulos, puente de la nariz, arco de cupido y arco de la ceja.",
+    "mainImage": "/catalogo-img/Samy/maquillaje/samy - iluminador sunset glam - tono 01 sunset royal.webp",
     "images": [
-      "/img/BloomCapuchicBloomshell_1.webp"
+      "/catalogo-img/Samy/maquillaje/samy - iluminador sunset glam - tono 01 sunset royal.webp",
+      "/catalogo-img/Samy/maquillaje/samy - iluminador sunset glam - tono 02 sunset sparks.webp",
+      "/catalogo-img/Samy/maquillaje/samy - iluminador sunset glam - swatches.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "02 Sunset sparks"
+    "tone": "02 Sunset sparks",
+    "toneImage": "/catalogo-img/Samy/maquillaje/samy - iluminador sunset glam - tono 02 sunset sparks.webp"
   },
   {
     "id": "LV-1341",
