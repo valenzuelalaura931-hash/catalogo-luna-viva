@@ -12199,12 +12199,14 @@
     "stock": 9,
     "available": true,
     "isOut": false,
-    "description": "Beauty blender x5 de la marca Ruby face. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Purpure/accesorios/Purpure- Beauty blender- Magic.webp",
+    "description": "✨ PAQUETE DE ESPONJAS MINI BEAUTY BLENDER X5 – RUBY FACE 💖\n\nEl paquete de esponjas mini x5 de Ruby Face es el aliado perfecto para lograr un maquillaje impecable en cada aplicación. Suaves, flexibles y en práctico tamaño mini, estas esponjitas permiten difuminar bases, correctores y productos en crema con un acabado uniforme y natural.\n\nGracias a su forma en punta alcanzan fácilmente zonas difíciles como el contorno de ojos y nariz, mientras que su base redondeada es ideal para aplicar producto en áreas más amplias del rostro. Vienen en cinco colores encantadores dentro de un práctico empaque resellable.",
+    "benefits": "• Set de 5 esponjas mini suaves y flexibles en variados colores\n• Punta de precisión ideal para corrector, contorno de ojos y aletas de la nariz\n• Base redondeada perfecta para difuminar base y productos en crema de manera uniforme\n• Práctico empaque con cierre resellable ideal para llevar en la cosmetiquera",
+    "howToUse": "Humedece la esponja con agua y presiona suavemente para retirar el exceso antes de aplicar base, corrector o rubor en crema a toquecitos sobre la piel. Lávala periódicamente con jabón suave.",
+    "mainImage": "/catalogo-img/Ruby face/accesorios/ruby face - beauty blender x5 - esponjas.webp",
     "images": [
-      "/catalogo-img/Purpure/accesorios/Purpure- Beauty blender- Magic.webp"
+      "/catalogo-img/Ruby face/accesorios/ruby face - beauty blender x5 - esponjas.webp",
+      "/catalogo-img/Ruby face/accesorios/ruby face - beauty blender x5 - empaque.webp",
+      "/catalogo-img/Ruby face/accesorios/ruby face - beauty blender x5 - detalle.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
