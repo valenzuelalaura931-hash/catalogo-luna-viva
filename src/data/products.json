@@ -19958,12 +19958,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Kit de Vitamina C en Caja de la marca Bioaqua. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "🍊 KIT FACIAL DE LUJO VITAMINA C EN CAJA – BIOAQUA ✨\n\n¡Despierta tu belleza natural con el Kit Facial de Lujo Vitamina C Bioaqua! Potenciado con antioxidantes, ilumina tu piel, ayuda a disminuir manchas y revitaliza tu rostro con una rutina completa paso a paso.\n\nIncluye 6 productos en tamaño completo en su caja de regalo:\n• Limpiador Facial Hidratante (100 g)\n• Tónico / Esencia Hidratante (120 ml)\n• Loción / Emulsión Hidratante (120 ml)\n• Sérum Facial con Vitamina C (15 ml)\n• Contorno de Ojos (20 g)\n• Crema Facial Hidratante\n\nUna inversión en tu autoestima y bienestar. ¡Haz brillar tu belleza desde adentro hacia afuera! ✨",
+    "benefits": "• Rutina facial completa de 6 pasos en caja de lujo con Vitamina C\n• Potenciado con antioxidantes que iluminan el rostro y unifican el tono\n• Ayuda a atenuar manchas, hidratar profundamente y revitalizar la piel\n• Presentación completa en tamaños regulares, ideal para regalo o rutina diaria",
+    "howToUse": "1. Limpia tu rostro con el Limpiador Facial de Vitamina C y enjuaga.\n2. Aplica el Tónico / Esencia Hidratante a toquecitos.\n3. Aplica el Contorno de Ojos y unas gotas del Sérum Facial.\n4. Finaliza hidratando con la Loción y la Crema Facial (en el día usa protector solar).",
+    "mainImage": "/catalogo-img/Bioaqua/Vitamina c/bioaqua - kit vitamina c en caja - frente.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Bioaqua/Vitamina c/bioaqua - kit vitamina c en caja - frente.webp",
+      "/catalogo-img/Bioaqua/Vitamina c/bioaqua - kit vitamina c en caja - interior bandeja.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
