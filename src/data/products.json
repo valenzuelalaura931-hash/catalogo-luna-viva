@@ -9288,18 +9288,22 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Rubor velvet glam tono 03 iconic de la marca Samy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor liquido - Bloom floral liquid tono2.webp",
+    "description": "✨ RUBOR COMPACTO BAKED BLUSH VELVET GLAM – SAMY 💖\n\n¡Color radiante con acabado luminoso! Rubor compacto horneado con un hermoso acabado marmolizado luminoso, de textura suave y sedosa, que se funde perfectamente con la piel.\n\nSu fórmula pigmentada y satinada aporta un brillo saludable y un toque vibrante de color que destaca e ilumina tus mejillas al instante. Ideal tanto para un look fresco y natural de día como para un acabado más intenso y glamuroso de noche.",
+    "benefits": "• Rubor horneado (Baked Blush) con acabado marmolizado luminoso y satinado\n• Textura suave y sedosa altamente pigmentada que se funde con la piel\n• Aporta un brillo saludable que realza e ilumina las mejillas al instante\n• Modulable: perfecto para looks naturales de día o intensos de noche",
+    "howToUse": "Toma el producto con una brocha para rubor, sacude suavemente el exceso y aplica sobre las mejillas difuminando hacia las sienes. Puedes aplicar una segunda capa para mayor intensidad y luminosidad.",
+    "mainImage": "/catalogo-img/Samy/maquillaje/samy - rubor velvet glam - tono 02 irresistible.webp",
     "images": [
-      "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor liquido - Bloom floral liquid tono2.webp"
+      "/catalogo-img/Samy/maquillaje/samy - rubor velvet glam - tono 02 irresistible.webp",
+      "/catalogo-img/Samy/maquillaje/samy - rubor velvet glam - tono 03 iconic.webp",
+      "/catalogo-img/Samy/maquillaje/samy - rubor velvet glam - swatches.webp",
+      "/catalogo-img/Samy/maquillaje/samy - rubor velvet glam - cerrado.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "03 Iconic"
+    "tone": "03 Iconic",
+    "toneImage": "/catalogo-img/Samy/maquillaje/samy - rubor velvet glam - tono 03 iconic.webp"
   },
   {
     "id": "LV-1363",
@@ -13321,18 +13325,22 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Rubor velvet glam tono 02 irresistible de la marca Samy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor liquido - Bloom floral liquid tono2.webp",
+    "description": "✨ RUBOR COMPACTO BAKED BLUSH VELVET GLAM – SAMY 💖\n\n¡Color radiante con acabado luminoso! Rubor compacto horneado con un hermoso acabado marmolizado luminoso, de textura suave y sedosa, que se funde perfectamente con la piel.\n\nSu fórmula pigmentada y satinada aporta un brillo saludable y un toque vibrante de color que destaca e ilumina tus mejillas al instante. Ideal tanto para un look fresco y natural de día como para un acabado más intenso y glamuroso de noche.",
+    "benefits": "• Rubor horneado (Baked Blush) con acabado marmolizado luminoso y satinado\n• Textura suave y sedosa altamente pigmentada que se funde con la piel\n• Aporta un brillo saludable que realza e ilumina las mejillas al instante\n• Modulable: perfecto para looks naturales de día o intensos de noche",
+    "howToUse": "Toma el producto con una brocha para rubor, sacude suavemente el exceso y aplica sobre las mejillas difuminando hacia las sienes. Puedes aplicar una segunda capa para mayor intensidad y luminosidad.",
+    "mainImage": "/catalogo-img/Samy/maquillaje/samy - rubor velvet glam - tono 02 irresistible.webp",
     "images": [
-      "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor liquido - Bloom floral liquid tono2.webp"
+      "/catalogo-img/Samy/maquillaje/samy - rubor velvet glam - tono 02 irresistible.webp",
+      "/catalogo-img/Samy/maquillaje/samy - rubor velvet glam - tono 03 iconic.webp",
+      "/catalogo-img/Samy/maquillaje/samy - rubor velvet glam - swatches.webp",
+      "/catalogo-img/Samy/maquillaje/samy - rubor velvet glam - cerrado.webp"
     ],
     "lunaRecommends": true,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "02 Irresistible"
+    "tone": "02 Irresistible",
+    "toneImage": "/catalogo-img/Samy/maquillaje/samy - rubor velvet glam - tono 02 irresistible.webp"
   },
   {
     "id": "LV-1520",
