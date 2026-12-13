@@ -14230,19 +14230,21 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Rubor x3 pretty blush de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/montoc/montoc - rubor compacto - pocket blush tono matic.webp",
+    "description": "✨🎨 PALETA DE RUBOR X3 PRETTY BLUSH – PÚRPURE 💖\n\nDescubre la combinación perfecta para un look súper completo y lindo con el Rubor X3 Pretty Blush de Purpure, una paleta con tres texturas de rubor e espejo incluido diseñada para darle vida, color y dimensión a tu rostro en un solo producto.\n\nIncluye rubor compacto (acabado natural y uniforme), rubor satinado (toque luminoso y elegante) y rubor en crema (efecto jugoso, fresco y radiante).",
+    "benefits": "• Tres texturas en una paleta: rubor compacto, satinado y en crema\n• Rubor compacto: acabado natural y uniforme ideal para el día a día\n• Rubor satinado: toque luminoso y elegante con brillo sutil\n• Rubor en crema: efecto jugoso, fresco y radiante · Incluye espejo",
+    "howToUse": "Aplica el rubor en crema sobre las mejillas con los dedos o una esponja para un efecto jugoso, sella con el rubor compacto usando una brocha y finaliza con el rubor satinado en la parte alta del pómulo para iluminar.",
+    "mainImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor x3 pretty blush - tonos.webp",
     "images": [
-      "/catalogo-img/montoc/montoc - rubor compacto - pocket blush tono matic.webp",
-      "/catalogo-img/montoc/montoc - rubor compacto - pocket blush.webp"
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor x3 pretty blush - tonos.webp",
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor x3 pretty blush - tono 01 rebel.webp",
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor x3 pretty blush - tono 02 diva.avif"
     ],
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "01 Rebel"
+    "tone": "01 Rebel",
+    "toneImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor x3 pretty blush - tono 01 rebel.webp"
   },
   {
     "id": "LV-1555",
@@ -19044,19 +19046,21 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Rubor x3 pretty blush tono 02 Diva de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/montoc/montoc - rubor compacto - pocket blush tono matic.webp",
+    "description": "✨🎨 PALETA DE RUBOR X3 PRETTY BLUSH – PÚRPURE 💖\n\nDescubre la combinación perfecta para un look súper completo y lindo con el Rubor X3 Pretty Blush de Purpure, una paleta con tres texturas de rubor e espejo incluido diseñada para darle vida, color y dimensión a tu rostro en un solo producto.\n\nIncluye rubor compacto (acabado natural y uniforme), rubor satinado (toque luminoso y elegante) y rubor en crema (efecto jugoso, fresco y radiante).",
+    "benefits": "• Tres texturas en una paleta: rubor compacto, satinado y en crema\n• Rubor compacto: acabado natural y uniforme ideal para el día a día\n• Rubor satinado: toque luminoso y elegante con brillo sutil\n• Rubor en crema: efecto jugoso, fresco y radiante · Incluye espejo",
+    "howToUse": "Aplica el rubor en crema sobre las mejillas con los dedos o una esponja para un efecto jugoso, sella con el rubor compacto usando una brocha y finaliza con el rubor satinado en la parte alta del pómulo para iluminar.",
+    "mainImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor x3 pretty blush - tonos.webp",
     "images": [
-      "/catalogo-img/montoc/montoc - rubor compacto - pocket blush tono matic.webp",
-      "/catalogo-img/montoc/montoc - rubor compacto - pocket blush.webp"
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor x3 pretty blush - tonos.webp",
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor x3 pretty blush - tono 01 rebel.webp",
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor x3 pretty blush - tono 02 diva.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "02 Diva"
+    "tone": "02 Diva",
+    "toneImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor x3 pretty blush - tono 02 diva.avif"
   },
   {
     "id": "LV-1742",
