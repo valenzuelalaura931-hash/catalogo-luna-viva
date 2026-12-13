@@ -20326,12 +20326,13 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Cosmetiquera multiusos de la marca Anik. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "🌸 COSMETIQUERA MULTIUSOS – ANI-K ✨\n\nLa Cosmetiquera Multiusos Ani-K es el accesorio perfecto para mantener tu maquillaje siempre organizado y al alcance de la mano. Diseñada para quienes buscan orden y estilo en su rutina de belleza, permite guardar y proteger tus productos cosméticos de manera práctica y sencilla.\n\nCuenta con práctico cierre de cremallera, bolsillo lateral, asas cómodas de transporte y un diseño texturizado en tono rosa delicado ideal para el día a día o de viaje. 👜💖",
+    "benefits": "• Amplio espacio interior para guardar y organizar tu maquillaje y productos de skincare\n• Diseño práctico con cierre de cremallera seguro y bolsillo lateral\n• Asas de mano cómodas para transportar fácilmente en la cartera o maleta\n• Acabado rosa texturizado elegante con etiqueta original Ani-K",
+    "howToUse": "Organiza en su interior tus bases, brochas, labiales y esenciales de cuidado diario, cierra la cremallera y llévala cómodamente de sus asas a donde vayas.",
+    "mainImage": "/catalogo-img/anik/accesorios/anik - cosmetiquera multiusos - perfil.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/anik/accesorios/anik - cosmetiquera multiusos - perfil.webp",
+      "/catalogo-img/anik/accesorios/anik - cosmetiquera multiusos - frente.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
