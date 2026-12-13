@@ -16573,18 +16573,20 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Contorno en barra tono 02 fierce de la marca Samy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "✨ CONTORNO EN BARRA CONTOUR STICK VELVET GLAM – SAMY (8.5 g) 💖\n\nContorno en barra Contour Stick de textura cremosa, no oleosa y de tacto seco de Samy, que se difumina fácilmente dejando un acabado uniforme y construible.\n\nEl tono 02 Fierce es ideal para aportar profundidad y definición bajo los pómulos, a lo largo de la línea de la mandíbula, sienes y laterales de la nariz. Contenido: 8.5 g.",
+    "benefits": "• Textura cremosa, no oleosa y de tacto seco para un acabado natural mate\n• Se difumina fácilmente sin dejar parches y permite intensidad construible\n• Ideal para esculpir pómulos, línea de la mandíbula, frente y nariz\n• Tono 02 Fierce en práctico formato retráctil · Contenido: 8.5 g",
+    "howToUse": "Aplica directamente la barra bajo los pómulos, en las sienes, línea de la mandíbula y laterales de la nariz; difumina suavemente con brocha densa o esponja a toquecitos ascendentes.",
+    "mainImage": "/catalogo-img/Samy/maquillaje/samy - contorno en barra - tono 02 fierce.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Samy/maquillaje/samy - contorno en barra - tono 02 fierce.webp",
+      "/catalogo-img/Samy/maquillaje/samy - contorno en barra - swatches.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "02 Fierce"
+    "tone": "02 Fierce",
+    "toneImage": "/catalogo-img/Samy/maquillaje/samy - contorno en barra - tono 02 fierce.webp"
   },
   {
     "id": "LV-1659",
