@@ -18774,18 +18774,20 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Rubor duo tono 02 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "✨💖 RUBOR EN DÚO CON ILUMINADOR – PÚRPURE 🌸🌟\n\nLuce un maquillaje hermoso y radiante con nuestro Rubor en Dúo con Iluminador de Purpure, la combinación perfecta para darle color y luz a tu rostro en un solo producto.\n\nSu textura suave y fácil de difuminar se integra perfectamente en la piel para un acabado fresco, elegante y lleno de vida. Úsalos juntos para un efecto completo o por separado según el estilo que desees.",
+    "benefits": "• Rubor de alta pigmentación con tono fresco y natural que realza tus mejillas al instante\n• Iluminador con brillo sutil y sofisticado para resaltar tus facciones\n• Textura suave fácil de difuminar con acabado radiante\n• Empaque práctico para llevar contigo y retocar en cualquier momento",
+    "howToUse": "Aplica el rubor con una brocha sobre las mejillas difuminando suavemente hacia las sienes, y complementa con el iluminador en la parte alta de los pómulos, arco de la ceja o punta de la nariz. Úsalos juntos o por separado según tu look.",
+    "mainImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor duo - tono 02.avif",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor duo - tono 02.avif",
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor duo - tono 03.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "02"
+    "tone": "02",
+    "toneImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor duo - tono 02.avif"
   },
   {
     "id": "LV-1732",
@@ -18799,18 +18801,20 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Rubor duo tono 03 de la marca Purpure. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "✨💖 RUBOR EN DÚO CON ILUMINADOR – PÚRPURE 🌸🌟\n\nLuce un maquillaje hermoso y radiante con nuestro Rubor en Dúo con Iluminador de Purpure, la combinación perfecta para darle color y luz a tu rostro en un solo producto.\n\nSu textura suave y fácil de difuminar se integra perfectamente en la piel para un acabado fresco, elegante y lleno de vida. Úsalos juntos para un efecto completo o por separado según el estilo que desees.",
+    "benefits": "• Rubor de alta pigmentación con tono fresco y natural que realza tus mejillas al instante\n• Iluminador con brillo sutil y sofisticado para resaltar tus facciones\n• Textura suave fácil de difuminar con acabado radiante\n• Empaque práctico para llevar contigo y retocar en cualquier momento",
+    "howToUse": "Aplica el rubor con una brocha sobre las mejillas difuminando suavemente hacia las sienes, y complementa con el iluminador en la parte alta de los pómulos, arco de la ceja o punta de la nariz. Úsalos juntos o por separado según tu look.",
+    "mainImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor duo - tono 02.avif",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor duo - tono 02.avif",
+      "/catalogo-img/Purpure/maquillaje/purpure - rubor duo - tono 03.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "03"
+    "tone": "03",
+    "toneImage": "/catalogo-img/Purpure/maquillaje/purpure - rubor duo - tono 03.avif"
   },
   {
     "id": "LV-1733",
