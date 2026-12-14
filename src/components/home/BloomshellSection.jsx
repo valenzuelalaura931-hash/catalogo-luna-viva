@@ -45,13 +45,20 @@ export function BloomshellSection() {
             boxShadow: 'var(--shadow-lg)'
           }}
         >
-          <div style={{
-            position: 'absolute',
-            inset: 0,
-            backgroundImage: 'url("/img/BloomCapuchicBloomshell_1.webp")',
-            backgroundSize: 'cover',
-            backgroundPosition: 'center',
-          }} />
+          <picture style={{ display: 'block', width: '100%', height: '100%' }}>
+            <source media="(max-width: 768px)" srcSet="/img/bloomshell-mobile.avif" />
+            <img
+              src="/img/bloomshell-desktop.avif"
+              alt="Colección Pink Mood Bloomshell"
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                objectPosition: 'center',
+                display: 'block'
+              }}
+            />
+          </picture>
         </motion.div>
       </div>
 
