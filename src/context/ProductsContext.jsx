@@ -3,13 +3,13 @@ import initialProductsData from '../data/products.json';
 
 const ProductsContext = createContext();
 
-const SUPABASE_URL = "https://oytdvgeyvuxqafxmgtcp.supabase.co/rest/v1";
-const SUPABASE_KEY = "sb_publishable__oG8sW5N2U7Bg018wfPL3w_3xWijWth";
+const SUPABASE_URL = "https://zjwvqwjcmskbavphmvqh.supabase.co/rest/v1";
+const SUPABASE_KEY = "sb_publishable_jJiN-s_KiE4k-AdHO03ZAw_smfxh7p1";
 
 // Clave para guardar únicamente los campos editados por la administradora (ultra liviano, nunca supera cuota de localStorage)
 const STORAGE_KEY_OVERRIDES = "luna_viva_custom_overrides_v1";
 // Fecha del build oficial: los overrides locales anteriores a esta fecha quedan reemplazados por el JSON oficial
-const CATALOG_BUILD_DATE = "2026-12-01T15:50:00Z";
+const CATALOG_BUILD_DATE = "2026-12-14T20:30:00Z";
 
 // Mapa canónico de productos desde el JSON oficial (fotos y metadatos actualizados del build)
 const canonicalMap = new Map();
@@ -104,22 +104,24 @@ export function ProductsProvider({ children }) {
   const [supabaseBlocked, setSupabaseBlocked] = useState(() => {
     try {
       if (typeof window !== 'undefined' && window.localStorage) {
-        const val = localStorage.getItem('luna_viva_supabase_blocked');
-        return val === null ? true : val === 'true'; // Por defecto activo para evitar errores 402
+        localStorage.removeItem('luna_viva_supabase_blocked');
+        const val = localStorage.getItem('luna_viva_supabase_blocked_v2');
+        return val === 'true';
       }
     } catch (e) {}
-    return true;
+    return false;
   });
 
   const fetchRealtimeProducts = useCallback(async (isSilent = true) => {
     // Si la cuota de Supabase está bloqueada y es consulta en segundo plano, no hacer petición innecesaria
-    if (isSilent && typeof window !== 'undefined' && localStorage.getItem('luna_viva_supabase_blocked') === 'true') {
+    if (isSilent && typeof window !== 'undefined' && localStorage.getItem('luna_viva_supabase_blocked_v2') === 'true') {
       return;
     }
 
     if (!isSilent) setLoading(true);
     try {
-      const res = await fetch(`${SUPABASE_URL}/products?select=*&limit=2000`, {
+      // Consulta liviana: solo stock, precio y metadatos básicos (ahorra >90% de egress y nunca pisa fotos/descripciones)
+      const res = await fetch(`${SUPABASE_URL}/products?select=id,barcode,name,brand,category,price,stock,updated_at&limit=2000`, {
         headers: {
           apikey: SUPABASE_KEY,
           Authorization: `Bearer ${SUPABASE_KEY}`
@@ -128,67 +130,65 @@ export function ProductsProvider({ children }) {
 
       if (res.status === 402) {
         setSupabaseBlocked(true);
-        try { localStorage.setItem('luna_viva_supabase_blocked', 'true'); } catch (e) {}
+        try { localStorage.setItem('luna_viva_supabase_blocked_v2', 'true'); } catch (e) {}
         return;
       }
 
       if (res.ok) {
         setSupabaseBlocked(false);
-        try { localStorage.setItem('luna_viva_supabase_blocked', 'false'); } catch (e) {}
+        try { localStorage.setItem('luna_viva_supabase_blocked_v2', 'false'); } catch (e) {}
         const remoteList = await res.json();
         if (Array.isArray(remoteList) && remoteList.length > 0) {
           const remoteMap = new Map();
           remoteList.forEach(p => remoteMap.set(p.id, p));
 
           setProducts(prevProducts => {
-            // Actualizar stock, precio y metadatos editados en tiempo real
+            const buildTs = new Date(CATALOG_BUILD_DATE).getTime();
+            let parsedOverrides = {};
+            try {
+              if (typeof window !== 'undefined' && window.localStorage) {
+                const ovrRaw = localStorage.getItem(STORAGE_KEY_OVERRIDES);
+                if (ovrRaw) parsedOverrides = JSON.parse(ovrRaw) || {};
+              }
+            } catch (e) {}
+
+            // Actualizar stock y precio en tiempo real SIN sobrescribir nunca las fotos/descripciones de products.json
             const updated = prevProducts.map(prod => {
               const remote = remoteMap.get(prod.id);
               const canon = canonicalMap.get(prod.id);
               const stock = remote ? (Number(remote.stock) || 0) : prod.stock;
               const price = remote ? (Number(remote.price) || prod.price) : prod.price;
 
-              let customMeta = null;
-              if (remote?.notes && remote.notes.trim().startsWith('{')) {
-                try {
-                  customMeta = JSON.parse(remote.notes);
-                } catch (e) { }
-              }
-
-              // Overrides locales del usuario (prioridad absoluta para que nunca se pierdan cambios)
-              let localOvr = null;
-              try {
-                if (typeof window !== 'undefined' && window.localStorage) {
-                  const ovrRaw = localStorage.getItem(STORAGE_KEY_OVERRIDES);
-                  if (ovrRaw) {
-                    const parsedOvr = JSON.parse(ovrRaw);
-                    localOvr = parsedOvr[prod.id] || null;
-                  }
-                }
-              } catch (e) {}
+              const rawOvr = parsedOverrides[prod.id] || null;
+              const ovrTs = rawOvr?.updatedAt ? new Date(rawOvr.updatedAt).getTime() : 0;
+              const localOvr = (rawOvr && ovrTs > buildTs) ? rawOvr : null;
 
               const isHidden = localOvr?.hidden !== undefined
                 ? Boolean(localOvr.hidden)
-                : (customMeta?.hidden !== undefined
-                  ? Boolean(customMeta.hidden)
-                  : Boolean(prod.hidden || canon?.hidden || false));
+                : Boolean(canon?.hidden ?? prod.hidden ?? false);
 
-              const resolvedMainImage = localOvr?.mainImage || customMeta?.mainImage || prod.mainImage || canon?.mainImage;
+              const resolvedMainImage = localOvr?.mainImage || canon?.mainImage || prod.mainImage;
               const resolvedImages = (localOvr?.images && Array.isArray(localOvr.images) && localOvr.images.length > 0)
                 ? localOvr.images
-                : ((customMeta?.images && Array.isArray(customMeta.images))
-                  ? customMeta.images
-                  : (prod.images && Array.isArray(prod.images) ? prod.images : ((canon?.images && canon.images.length > 0) ? canon.images : [canon?.mainImage || prod.mainImage])));
+                : ((canon?.images && Array.isArray(canon.images) && canon.images.length > 0)
+                  ? canon.images
+                  : (Array.isArray(prod.images) && prod.images.length > 0 ? prod.images : [resolvedMainImage]));
 
-              const resolvedDesc = localOvr?.description !== undefined ? localOvr.description : (customMeta?.description || canon?.description || prod.description);
-              const resolvedBenefits = localOvr?.benefits !== undefined ? localOvr.benefits : (customMeta?.benefits || canon?.benefits || prod.benefits);
-              const resolvedHowToUse = localOvr?.howToUse !== undefined ? localOvr.howToUse : (customMeta?.howToUse || canon?.howToUse || prod.howToUse);
+              const resolvedDesc = localOvr?.description !== undefined
+                ? localOvr.description
+                : (canon?.description || prod.description);
+              const resolvedBenefits = localOvr?.benefits !== undefined
+                ? localOvr.benefits
+                : (canon?.benefits || prod.benefits);
+              const resolvedHowToUse = localOvr?.howToUse !== undefined
+                ? localOvr.howToUse
+                : (canon?.howToUse || prod.howToUse);
 
               return {
                 ...prod,
-                name: remote?.name || prod.name,
-                brand: remote?.brand || prod.brand,
-                category: remote?.category || prod.category,
+                name: canon?.name || remote?.name || prod.name,
+                brand: canon?.brand || remote?.brand || prod.brand,
+                category: canon?.category || remote?.category || prod.category,
                 price: price,
                 stock: stock,
                 available: stock > 0,
@@ -202,43 +202,31 @@ export function ProductsProvider({ children }) {
               };
             });
 
-            // Si hay productos nuevos en Supabase que no estaban en initialProductsData, agregarlos
+            // Si hay productos nuevos creados en el POS desde cualquier dispositivo que no estaban en products.json, agregarlos
             remoteList.forEach(r => {
               if (!prevProducts.some(p => p.id === r.id)) {
                 const canon = canonicalMap.get(r.id);
                 const stock = Number(r.stock) || 0;
-
-                let customMeta = null;
-                if (r?.notes && r.notes.trim().startsWith('{')) {
-                  try {
-                    customMeta = JSON.parse(r.notes);
-                  } catch (e) { }
-                }
-
-                const isHidden = customMeta?.hidden !== undefined
-                  ? Boolean(customMeta.hidden)
-                  : Boolean(canon?.hidden || false);
+                const isHidden = Boolean(canon?.hidden || false);
 
                 updated.push({
                   id: r.id,
                   sku: r.id,
                   barcode: r.barcode || '',
-                  name: r.name,
-                  brand: r.brand,
-                  category: r.category || 'Maquillaje',
-                  subcategory: r.category || 'Maquillaje',
+                  name: canon?.name || r.name,
+                  brand: canon?.brand || r.brand,
+                  category: canon?.category || r.category || 'Maquillaje',
+                  subcategory: canon?.subcategory || r.category || 'Maquillaje',
                   price: Number(r.price) || 0,
                   stock: stock,
                   available: stock > 0,
                   isOut: stock <= 0,
                   hidden: isHidden,
-                  description: customMeta?.description || canon?.description || `${r.name} de la marca ${r.brand}. Producto 100% original en Luna Viva Boutique.`,
-                  benefits: customMeta?.benefits || canon?.benefits || 'Fórmula certificada de alta fijación y calidad.',
-                  howToUse: customMeta?.howToUse || canon?.howToUse || 'Aplicar según tu rutina de belleza.',
-                  mainImage: customMeta?.mainImage || canon?.mainImage || '/img/Logo luna.png',
-                  images: (customMeta?.images && Array.isArray(customMeta.images))
-                    ? customMeta.images
-                    : ((canon?.images && canon.images.length > 0) ? canon.images : ['/img/Logo luna.png']),
+                  description: canon?.description || `${r.name} de la marca ${r.brand}. Producto 100% original en Luna Viva Boutique.`,
+                  benefits: canon?.benefits || 'Fórmula certificada de alta fijación y calidad.',
+                  howToUse: canon?.howToUse || 'Aplicar según tu rutina de belleza.',
+                  mainImage: canon?.mainImage || '/img/Logo luna sin fondo.png',
+                  images: (canon?.images && canon.images.length > 0) ? canon.images : ['/img/Logo luna sin fondo.png'],
                   lunaRecommends: canon?.lunaRecommends ?? false,
                   isNew: canon?.isNew ?? true,
                   isBestseller: canon?.isBestseller ?? false
@@ -299,12 +287,12 @@ export function ProductsProvider({ children }) {
   useEffect(() => {
     fetchRealtimeProducts(false);
 
-    // Consulta periódica cada 20 segundos para reflejar ventas y salidas en tiempo real
+    // Consulta periódica cada 45 segundos para reflejar ventas y salidas en tiempo real cuidando cuota
     const interval = setInterval(() => {
       if (typeof document !== 'undefined' && document.visibilityState === 'visible') {
         fetchRealtimeProducts(true);
       }
-    }, 20000);
+    }, 45000);
 
     const onFocus = () => {
       if (document.visibilityState === 'visible') fetchRealtimeProducts(true);
@@ -433,7 +421,7 @@ export function ProductsProvider({ children }) {
 
         if (res.status === 402) {
           setSupabaseBlocked(true);
-          try { localStorage.setItem('luna_viva_supabase_blocked', 'true'); } catch (e) {}
+          try { localStorage.setItem('luna_viva_supabase_blocked_v2', 'true'); } catch (e) {}
         } else if (res.ok) {
           // Si se guardó en Supabase con éxito, sacarlo de pendientes
           setPendingSync(prev => {
@@ -518,7 +506,7 @@ export function ProductsProvider({ children }) {
 
       if (stillPending.length === 0) {
         setSupabaseBlocked(false);
-        try { localStorage.setItem('luna_viva_supabase_blocked', 'false'); } catch (e) {}
+        try { localStorage.setItem('luna_viva_supabase_blocked_v2', 'false'); } catch (e) {}
         return {
           success: true,
           message: `¡Éxito! Se sincronizaron los ${countSuccess} productos pendientes en la nube de Supabase.`
