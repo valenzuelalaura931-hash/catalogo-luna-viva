@@ -155,7 +155,6 @@ export function ProductCard({ product }) {
       {/* Imagen del Producto con Slider Multi-Foto */}
       <div className="product-card-img-wrapper" style={{
         position: 'relative',
-        height: '230px',
         overflow: 'hidden',
         borderTopLeftRadius: 'var(--radius-lg)',
         borderTopRightRadius: 'var(--radius-lg)'
@@ -249,6 +248,9 @@ export function ProductCard({ product }) {
       </div>
 
       <style>{`
+        .product-card-img-wrapper {
+          height: 230px;
+        }
         .product-card-img-link {
           display: block;
           height: 100%;
@@ -277,8 +279,11 @@ export function ProductCard({ product }) {
           font-size: var(--text-lg);
         }
         @media (max-width: 768px) {
+          .product-card-img-wrapper {
+            height: 165px;
+          }
           .product-card-img-link {
-            height: 165px !important;
+            height: 100% !important;
           }
           .product-card-content {
             padding: 10px 8px !important;
