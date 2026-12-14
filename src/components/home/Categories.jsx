@@ -108,15 +108,14 @@ export function Categories() {
               <img
                 src={cat.img}
                 alt={cat.name}
-                className="category-bento-img"
-                style={{ objectPosition: cat.objectPosition || 'center' }}
+                className={`category-bento-img cat-img-${cat.name.toLowerCase()}`}
               />
               <div className={`category-bento-overlay ${cat.featured ? 'is-featured' : 'is-tile'}`} />
               <div className={`category-bento-content ${cat.featured ? 'is-featured' : 'is-tile'}`}>
                 <div className="category-bento-title-row">
                   <h3 className="category-bento-title">{cat.name}</h3>
                   <span className="category-bento-arrow" aria-hidden="true">
-                    <ArrowRight size={14} strokeWidth={2.3} />
+                    <ArrowRight size={13} strokeWidth={2.3} />
                   </span>
                 </div>
                 <p className="category-bento-desc">{cat.desc}</p>
@@ -129,14 +128,14 @@ export function Categories() {
       <style>{`
         .categories-bento-grid {
           display: grid;
-          grid-template-columns: repeat(2, 1fr);
-          gap: 18px;
-          max-width: 940px;
-          margin: 0 auto;
+          grid-template-columns: repeat(5, 1fr);
+          gap: 16px;
+          width: 100%;
         }
         .category-bento-card {
           position: relative;
-          border-radius: 22px;
+          height: 270px;
+          border-radius: 20px;
           overflow: hidden;
           cursor: pointer;
           background-color: #F7DCE4;
@@ -147,13 +146,6 @@ export function Categories() {
         .category-bento-card:hover {
           box-shadow: 0 12px 28px rgba(78, 15, 36, 0.13);
         }
-        .category-bento-card.is-featured {
-          grid-column: 1 / -1;
-          height: 245px;
-        }
-        .category-bento-card.is-tile {
-          height: 265px;
-        }
         .category-bento-img {
           position: absolute;
           inset: 0;
@@ -162,58 +154,45 @@ export function Categories() {
           object-fit: cover;
           transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
         }
+        .cat-img-maquillaje { object-position: 78% 20%; }
+        .cat-img-skincare { object-position: 70% 15%; }
+        .cat-img-capilar { object-position: 75% 20%; }
+        .cat-img-accesorios { object-position: 72% 15%; }
+        .cat-img-corporal { object-position: 70% 20%; }
         .category-bento-card:hover .category-bento-img {
           transform: scale(1.04);
         }
-        .category-bento-overlay.is-featured {
+        .category-bento-overlay {
           position: absolute;
           inset: 0;
-          background: linear-gradient(90deg, rgba(251, 232, 238, 0.9) 0%, rgba(251, 232, 238, 0.52) 40%, rgba(251, 232, 238, 0) 68%);
+          background: linear-gradient(0deg, rgba(252, 237, 242, 0.95) 0%, rgba(252, 237, 242, 0.74) 34%, rgba(252, 237, 242, 0) 64%);
           pointer-events: none;
         }
-        .category-bento-overlay.is-tile {
+        .category-bento-content {
           position: absolute;
-          inset: 0;
-          background: linear-gradient(0deg, rgba(252, 237, 242, 0.94) 0%, rgba(252, 237, 242, 0.68) 32%, rgba(252, 237, 242, 0) 60%);
-          pointer-events: none;
-        }
-        .category-bento-content.is-featured {
-          position: absolute;
-          top: 50%;
-          left: 34px;
-          transform: translateY(-50%);
-          z-index: 2;
-          max-width: 52%;
-        }
-        .category-bento-content.is-tile {
-          position: absolute;
-          bottom: 20px;
-          left: 24px;
-          right: 18px;
+          bottom: 18px;
+          left: 16px;
+          right: 12px;
           z-index: 2;
         }
         .category-bento-title-row {
           display: inline-flex;
           align-items: center;
-          gap: 10px;
-          margin-bottom: 4px;
+          gap: 7px;
+          margin-bottom: 3px;
+          max-width: 100%;
         }
         .category-bento-title {
           font-family: var(--font-heading);
           color: #4E0F24;
           font-weight: 700;
+          font-size: clamp(18px, 1.55vw, 24px);
           margin: 0;
           line-height: 1.05;
         }
-        .category-bento-card.is-featured .category-bento-title {
-          font-size: clamp(26px, 3vw, 38px);
-        }
-        .category-bento-card.is-tile .category-bento-title {
-          font-size: clamp(21px, 2.2vw, 29px);
-        }
         .category-bento-arrow {
-          width: 28px;
-          height: 28px;
+          width: 22px;
+          height: 22px;
           border-radius: 50%;
           background-color: rgba(255, 255, 255, 0.92);
           color: #4E0F24;
@@ -231,10 +210,19 @@ export function Categories() {
         .category-bento-desc {
           font-family: var(--font-body);
           color: #5E2839;
-          font-size: clamp(13px, 1.25vw, 16px);
+          font-size: clamp(11px, 0.95vw, 13.5px);
           font-weight: 500;
           margin: 0;
           line-height: 1.3;
+        }
+
+        @media (max-width: 1024px) and (min-width: 769px) {
+          .categories-bento-grid {
+            gap: 12px;
+          }
+          .category-bento-card {
+            height: 235px;
+          }
         }
 
         @media (max-width: 768px) {
@@ -245,19 +233,31 @@ export function Categories() {
             margin-bottom: var(--space-6) !important;
           }
           .categories-bento-grid {
+            grid-template-columns: repeat(2, 1fr);
             gap: 12px;
           }
           .category-bento-card {
             border-radius: 16px;
           }
           .category-bento-card.is-featured {
+            grid-column: 1 / -1;
             height: 148px;
           }
           .category-bento-card.is-tile {
             height: 175px;
           }
+          .cat-img-maquillaje {
+            object-position: right center;
+          }
+          .category-bento-overlay.is-featured {
+            background: linear-gradient(90deg, rgba(251, 232, 238, 0.92) 0%, rgba(251, 232, 238, 0.55) 42%, rgba(251, 232, 238, 0) 70%);
+          }
           .category-bento-content.is-featured {
+            top: 50%;
+            bottom: auto;
             left: 18px;
+            right: auto;
+            transform: translateY(-50%);
             max-width: 56%;
           }
           .category-bento-content.is-tile {
