@@ -9,8 +9,6 @@ const banners = [
     alt: 'Luna Viva Beauty - El lugar donde tu belleza resplandece',
     cta: { label: 'Ver más' },
   },
-  { src: '/img/banner-chocolate-rosado-lluvia.webp', alt: 'Suavidad y Reparación Extrema - Chocolate Rosado' },
-  { src: '/img/banner candy bum.png', alt: 'Dulzura que envuelve tu piel - Candy Bum' },
 ];
 
 export function Hero() {
@@ -18,6 +16,7 @@ export function Hero() {
   const navigate = useNavigate();
 
   useEffect(() => {
+    if (banners.length <= 1) return;
     const timer = setInterval(() => {
       setCurrent((prev) => (prev + 1) % banners.length);
     }, 5000);
@@ -86,34 +85,36 @@ export function Hero() {
       </div>
 
       {/* Dots indicator */}
-      <div style={{
-        position: 'absolute',
-        bottom: '16px',
-        left: '50%',
-        transform: 'translateX(-50%)',
-        display: 'flex',
-        gap: '10px',
-        zIndex: 10
-      }}>
-        {banners.map((banner, idx) => (
-          <button
-            key={idx}
-            type="button"
-            aria-label={`Ver banner ${idx + 1}: ${banner.alt}`}
-            onClick={() => setCurrent(idx)}
-            style={{
-              width: current === idx ? '28px' : '10px',
-              height: '10px',
-              borderRadius: '5px',
-              backgroundColor: current === idx ? '#EAA3C7' : 'rgba(255,255,255,0.6)',
-              border: 'none',
-              cursor: 'pointer',
-              transition: 'all 0.3s ease',
-              padding: 0
-            }}
-          />
-        ))}
-      </div>
+      {banners.length > 1 && (
+        <div style={{
+          position: 'absolute',
+          bottom: '16px',
+          left: '50%',
+          transform: 'translateX(-50%)',
+          display: 'flex',
+          gap: '10px',
+          zIndex: 10
+        }}>
+          {banners.map((banner, idx) => (
+            <button
+              key={idx}
+              type="button"
+              aria-label={`Ver banner ${idx + 1}: ${banner.alt}`}
+              onClick={() => setCurrent(idx)}
+              style={{
+                width: current === idx ? '28px' : '10px',
+                height: '10px',
+                borderRadius: '5px',
+                backgroundColor: current === idx ? '#EAA3C7' : 'rgba(255,255,255,0.6)',
+                border: 'none',
+                cursor: 'pointer',
+                transition: 'all 0.3s ease',
+                padding: 0
+              }}
+            />
+          ))}
+        </div>
+      )}
 
       <style>{`
         .hero-cta-wrapper {
