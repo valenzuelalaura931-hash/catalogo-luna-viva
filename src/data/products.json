@@ -6713,13 +6713,15 @@
     "stock": 4,
     "available": true,
     "isOut": false,
-    "description": "Kit rubor de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Trendy/accesorios/trendy_brocha_kabuki_rubor_p215.webp",
+    "description": "🌸 KIT RUBOR TOY (CREMA + POLVO) – TRENDY 💖\n\nConsigue un look poderoso con este dúo infaltable de rubores que incluye un rubor en crema y uno en polvo de la misma tonalidad.\n\nPerfecto para dar color a las mejillas con un efecto saludable y fresco: aplica el producto en crema para un acabado radiante y fundente, y séllalo con el polvo para prolongar su duración e intensificar el tono. Alta pigmentación, acabado mate prolijo y tono único.",
+    "benefits": "• Dúo 2 en 1: incluye rubor en crema y rubor en polvo de la misma tonalidad\n• Alta pigmentación y acabado mate prolijo de larga duración\n• Efecto saludable, fresco, radiante y fundente en las mejillas\n• Tono único versátil ideal para usar por separado o sellando crema + polvo",
+    "howToUse": "Aplica una pequeña cantidad del rubor en crema sobre las mejillas y difumina a toquecitos con los dedos o una esponja. Luego sella encima con el rubor en polvo usando una brocha para intensificar el tono y prolongar su duración.",
+    "mainImage": "/catalogo-img/Trendy/rubores/trendy - kit rubor toy - empaque.webp",
     "images": [
-      "/catalogo-img/Trendy/accesorios/trendy_brocha_kabuki_rubor_p215.webp",
-      "/catalogo-img/Trendy/accesorios/trendy_brocha_kabuki_rubor_p215_1.webp"
+      "/catalogo-img/Trendy/rubores/trendy - kit rubor toy - empaque.webp",
+      "/catalogo-img/Trendy/rubores/trendy - kit rubor toy - polvo.webp",
+      "/catalogo-img/Trendy/rubores/trendy - kit rubor toy - crema.webp",
+      "/catalogo-img/Trendy/rubores/trendy - kit rubor toy - swatches.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
