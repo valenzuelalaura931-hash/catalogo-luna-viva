@@ -20209,12 +20209,14 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Brocha para Rubor y Contorno Rosada de la marca Ruby face. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "description": "✨ BROCHA PARA RUBOR Y CONTORNO ROSADA – RUBY FACE (REF OH-26-018) 💖\n\nBrocha de maquillaje con diseño angular, ideal para aplicar y difuminar rubor y contorno de manera uniforme. Su forma permite adaptarse fácilmente a las facciones del rostro y trabajar con mayor precisión zonas como pómulos, mejillas y mandíbula.\n\nSus cerdas suaves y abundantes ayudan a distribuir el producto gradualmente, facilitando un acabado bien difuminado y natural.",
+    "benefits": "• Ideal para aplicar y difuminar rubor y contorno de forma uniforme\n• Diseño angular para mayor precisión en pómulos, mejillas y mandíbula\n• Cerdas suaves y abundantes aptas para productos en polvo\n• Diseño rosado con mango cómodo y ergonómico · Ref: OH-26-018",
+    "howToUse": "Toma una pequeña cantidad de rubor o contorno en polvo, retira el exceso y aplícalo con movimientos suaves siguiendo el ángulo de tus pómulos o mandíbula hasta difuminar de manera natural. Lávala regularmente con jabón suave.",
+    "mainImage": "/catalogo-img/Ruby face/accesorios/ruby face - brocha rubor y contorno rosada - caja.avif",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Ruby face/accesorios/ruby face - brocha rubor y contorno rosada - caja.avif",
+      "/catalogo-img/Ruby face/accesorios/ruby face - brocha rubor y contorno rosada - frente.avif",
+      "/catalogo-img/Ruby face/accesorios/ruby face - brocha rubor y contorno rosada - detalle.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
