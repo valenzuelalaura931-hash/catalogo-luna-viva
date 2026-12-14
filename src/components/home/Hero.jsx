@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 
 const banners = [
   {
-    src: '/img/banner-luna-viva-desktop.webp',
+    src: '/img/banner-luna-viva-desktop.avif',
     mobileSrc: '/img/banner-luna-viva-mobile.webp',
     alt: 'Luna Viva Beauty - El lugar donde tu belleza resplandece',
     cta: { label: 'Ver más' },
@@ -118,8 +118,8 @@ export function Hero() {
       <style>{`
         .hero-cta-wrapper {
           position: absolute;
-          top: 76.5%;
-          left: 4.3%;
+          top: 84.8%;
+          left: 8.1%;
           z-index: 12;
         }
         .hero-cta-btn {
@@ -129,9 +129,9 @@ export function Hero() {
           border-radius: 9999px;
           font-family: var(--font-body);
           font-weight: 500;
-          font-size: clamp(11px, 1.35vw, 19px);
+          font-size: clamp(10px, 1.15vw, 18px);
           line-height: 1.2;
-          padding: 0.55em 1.75em;
+          padding: 0.48em 1.6em;
           cursor: pointer;
           white-space: nowrap;
           box-shadow: 0 4px 12px rgba(120, 5, 40, 0.25);
