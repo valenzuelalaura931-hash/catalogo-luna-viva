@@ -672,6 +672,7 @@ export function ProductPage() {
               {relatedProducts.map((p) => (
                 <div
                   key={p.id}
+                  className="related-card"
                   onClick={() => {
                     trackProductEvent(p.id, 'click');
                     navigate(`/product/${p.id}`);
@@ -686,19 +687,19 @@ export function ProductPage() {
                     cursor: 'pointer'
                   }}
                 >
-                  <div style={{ height: '200px', overflow: 'hidden', backgroundColor: '#FFF5F8' }}>
+                  <div className="related-card-img" style={{ height: '200px', overflow: 'hidden', backgroundColor: '#FFF5F8' }}>
                     <img
                       src={p.mainImage}
                       alt={p.name}
                       style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
                     />
                   </div>
-                  <div style={{ padding: 'var(--space-4)', display: 'flex', flexDirection: 'column', flexGrow: 1 }}>
-                    <span style={{ fontSize: 'var(--text-xs)', color: 'var(--text-secondary)', textTransform: 'uppercase' }}>{p.brand}</span>
-                    <h3 style={{ fontSize: 'var(--text-base)', margin: 'var(--space-1) 0 var(--space-2)' }}>{p.name}</h3>
-                    <div style={{ marginTop: 'auto', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                      <span style={{ fontWeight: '600' }}>{p.price ? `$ ${p.price.toLocaleString('es-CO')}` : '[PRECIO]'}</span>
-                      <Button variant="secondary" size="sm">Ver</Button>
+                  <div className="related-card-body" style={{ padding: 'var(--space-4)', display: 'flex', flexDirection: 'column', flexGrow: 1 }}>
+                    <span className="related-card-brand" style={{ fontSize: 'var(--text-xs)', color: 'var(--text-secondary)', textTransform: 'uppercase' }}>{p.brand}</span>
+                    <h3 className="related-card-title" style={{ fontSize: 'var(--text-base)', margin: 'var(--space-1) 0 var(--space-2)' }}>{p.name}</h3>
+                    <div className="related-card-footer" style={{ marginTop: 'auto', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
+                      <span className="related-card-price" style={{ fontWeight: '600' }}>{p.price ? `$ ${p.price.toLocaleString('es-CO')}` : '[PRECIO]'}</span>
+                      <Button className="related-card-btn" variant="secondary" size="sm">Ver</Button>
                     </div>
                   </div>
                 </div>
@@ -781,23 +782,37 @@ export function ProductPage() {
             flex-direction: column !important;
           }
           .related-grid {
-            display: flex !important;
-            flex-wrap: nowrap;
-            overflow-x: auto;
-            gap: var(--space-4) !important;
-            padding-bottom: var(--space-4);
-            scroll-snap-type: x mandatory;
-            -webkit-overflow-scrolling: touch;
-            scrollbar-width: none;
-            -ms-overflow-style: none;
+            display: grid !important;
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            gap: 10px !important;
           }
-          .related-grid::-webkit-scrollbar {
-            display: none;
+          .related-card-img {
+            height: 140px !important;
           }
-          .related-grid > div {
-            min-width: 160px;
-            flex: 0 0 auto;
-            scroll-snap-align: start;
+          .related-card-body {
+            padding: 10px 8px !important;
+          }
+          .related-card-brand {
+            font-size: 10px !important;
+          }
+          .related-card-title {
+            font-size: 13px !important;
+            line-height: 1.3 !important;
+            height: 34px !important;
+            overflow: hidden !important;
+            display: -webkit-box !important;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            margin: 2px 0 6px !important;
+          }
+          .related-card-price {
+            font-size: 13.5px !important;
+            white-space: nowrap;
+          }
+          .related-card-btn {
+            padding: 4px 10px !important;
+            font-size: 11.5px !important;
+            min-height: unset !important;
           }
         }
       `}</style>
