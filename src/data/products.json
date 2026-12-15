@@ -21464,5 +21464,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1832",
+    "sku": "LV-1832",
+    "barcode": "677144890547",
+    "name": "Splash x215ml Blueberry",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 29000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🫐 SPLASH BLUEBERRY 215 ML – PURPURE 💜✨\n\nDéjate envolver por un aroma dulce, fresco y delicioso a blueberry. 💜 Este splash deja tu piel oliendo espectacular y, además, sus hermosos destellos le dan un toque de luminosidad que hace que tu piel se vea preciosa✨\n\n🎀 Perfecto para esos días en los que quieres oler delicioso y llevar un poquito de glow contigo🫐✨",
+    "benefits": "🫐 Aroma dulce, fresco y delicioso a blueberry\n✨ Con hermosos destellos que aportan un toque de luminosidad y glow\n💜 Deja tu piel perfumada y radiante durante el día\n💧 Contenido: 215 ml",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - splash corporal blueberry 215ml.webp",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - splash corporal blueberry 215ml.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
