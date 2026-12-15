@@ -95,11 +95,15 @@ export function getWordVariants(word) {
  * Evalúa si un producto o grupo de productos coincide con la búsqueda
  * Retorna { matches: boolean, score: number }
  */
+const STOPWORDS = new Set(['de', 'del', 'la', 'el', 'los', 'las', 'en', 'con', 'para', 'por', 'y', 'a', 'o', 'un', 'una']);
+
 export function matchProductSearch(item, rawQuery) {
   const normQ = normalizeText(rawQuery);
   if (!normQ) return { matches: true, score: 0 };
 
-  const tokens = normQ.split(/\s+/).filter(Boolean);
+  const allTokens = normQ.split(/\s+/).filter(Boolean);
+  const meaningfulTokens = allTokens.filter(t => !STOPWORDS.has(t));
+  const tokens = meaningfulTokens.length > 0 ? meaningfulTokens : allTokens;
   if (tokens.length === 0) return { matches: true, score: 0 };
 
   const name = normalizeText(item.name);

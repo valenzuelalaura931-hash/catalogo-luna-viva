@@ -1,9 +1,11 @@
-import React, { useState } from 'react';
+import React, { useState, useMemo } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ShoppingBag, Search, Menu, X, User, LogOut, ShieldCheck, Sparkles } from 'lucide-react';
 import { useCart } from '../../context/CartContext';
 import { useProducts } from '../../context/ProductsContext';
 import { useAuth } from '../../context/AuthContext';
+import { matchProductSearch } from '../../utils/searchUtils';
+import { groupProducts } from '../../utils/productGrouping';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export function Header() {
@@ -65,16 +67,44 @@ export function Header() {
     cursor: 'pointer'
   };
 
-  const searchResults = searchQuery.trim()
-    ? products.filter(p =>
-      !p.hidden && (
-        p.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        p.brand.toLowerCase().includes(searchQuery.toLowerCase())
-      )
-    ).slice(0, 5)
-    : [];
+  const groupedVisibleProducts = useMemo(() => {
+    const visible = products.filter(p => p && !p.hidden).map(p => ({ ...p }));
+    return groupProducts(visible);
+  }, [products]);
 
-  const DesktopNav = () => (
+  const { searchResults, totalSearchMatches } = useMemo(() => {
+    const q = searchQuery.trim();
+    if (!q) return { searchResults: [], totalSearchMatches: 0 };
+
+    const matched = [];
+    groupedVisibleProducts.forEach(group => {
+      const res = matchProductSearch(group, q);
+      if (res.matches) {
+        const variants = Array.isArray(group.variants) && group.variants.length > 0 ? group.variants : [group];
+        const bestVariant = variants.find(v => (Number(v.stock) || 0) > 0) || group.defaultVariant || variants[0] || group;
+        matched.push({
+          id: bestVariant.id,
+          name: group.name || bestVariant.name,
+          brand: group.brand || bestVariant.brand,
+          category: group.category || bestVariant.category,
+          subcategory: group.subcategory || bestVariant.subcategory,
+          price: Number(bestVariant.price) || Number(group.price) || 0,
+          mainImage: bestVariant.mainImage || group.mainImage,
+          available: (Number(group.totalStock ?? bestVariant.stock) || 0) > 0,
+          score: res.score
+        });
+      }
+    });
+
+    matched.sort((a, b) => {
+      if (a.available !== b.available) return a.available ? -1 : 1;
+      return b.score - a.score;
+    });
+
+    return { searchResults: matched.slice(0, 6), totalSearchMatches: matched.length };
+  }, [groupedVisibleProducts, searchQuery]);
+
+  const renderDesktopNav = () => (
     <nav className="desktop-only" style={{
       gap: 'var(--space-6)',
       fontWeight: '500',
@@ -90,18 +120,18 @@ export function Header() {
     </nav>
   );
 
-  const RightIcons = () => (
+  const renderRightIcons = () => (
     <div className="header-right-icons" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
       <div style={{ display: 'flex', alignItems: 'center', position: 'relative' }}>
         <AnimatePresence>
           {isSearchOpen && (
             <motion.form
               initial={{ width: 0, opacity: 0 }}
-              animate={{ width: 140, opacity: 1 }}
+              animate={{ width: 175, opacity: 1 }}
               exit={{ width: 0, opacity: 0 }}
               transition={{ duration: 0.25 }}
               onSubmit={handleSearch}
-              style={{ overflow: 'hidden', marginRight: '6px' }}
+              style={{ overflow: 'hidden', marginRight: '6px', maxWidth: '42vw' }}
             >
               <input
                 type="text"
@@ -127,7 +157,7 @@ export function Header() {
 
         {/* Search Dropdown Results */}
         <AnimatePresence>
-          {isSearchOpen && searchResults.length > 0 && (
+          {isSearchOpen && searchQuery.trim() && (
             <motion.div
               initial={{ opacity: 0, y: -10 }}
               animate={{ opacity: 1, y: 0 }}
@@ -147,69 +177,93 @@ export function Header() {
               }}
             >
               <div style={{ padding: '0 16px' }}>
-                {searchResults.map((p, idx) => (
-                  <div key={p.id} style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    padding: '12px 0',
-                    borderBottom: idx === searchResults.length - 1 ? 'none' : '1px solid #f5f5f5'
-                  }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '12px', minWidth: 0, flex: 1 }}>
-                      <img
-                        src={p.mainImage}
-                        alt={p.name}
-                        style={{ width: '50px', height: '50px', objectFit: 'cover', borderRadius: '4px', flexShrink: 0 }}
-                      />
-                      <div style={{ minWidth: 0 }}>
-                        <Link
-                          to={`/product/${p.id}`}
-                          onClick={() => { setIsSearchOpen(false); setSearchQuery(''); }}
-                          style={{
-                            fontWeight: 'bold',
-                            color: 'var(--text-primary)',
-                            textDecoration: 'none',
-                            fontSize: '13px',
-                            display: 'block',
-                            marginBottom: '2px',
-                            lineHeight: '1.2',
-                            whiteSpace: 'nowrap',
-                            overflow: 'hidden',
-                            textOverflow: 'ellipsis'
-                          }}
-                        >
-                          {p.name}
-                        </Link>
-                        <div style={{ fontSize: '10px', color: '#999', textTransform: 'uppercase' }}>
-                          {p.category}{p.subcategory ? `, ${p.subcategory}` : ''}
+                {searchResults.length > 0 ? (
+                  <>
+                    {searchResults.map((p, idx) => (
+                      <div key={p.id} style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'space-between',
+                        padding: '12px 0',
+                        borderBottom: idx === searchResults.length - 1 ? 'none' : '1px solid #f5f5f5'
+                      }}>
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '12px', minWidth: 0, flex: 1 }}>
+                          <img
+                            src={p.mainImage}
+                            alt={p.name}
+                            style={{ width: '50px', height: '50px', objectFit: 'cover', borderRadius: '4px', flexShrink: 0 }}
+                          />
+                          <div style={{ minWidth: 0 }}>
+                            <Link
+                              to={`/product/${p.id}`}
+                              onClick={() => { setIsSearchOpen(false); setSearchQuery(''); }}
+                              style={{
+                                fontWeight: 'bold',
+                                color: 'var(--text-primary)',
+                                textDecoration: 'none',
+                                fontSize: '13px',
+                                display: 'block',
+                                marginBottom: '2px',
+                                lineHeight: '1.2',
+                                whiteSpace: 'nowrap',
+                                overflow: 'hidden',
+                                textOverflow: 'ellipsis'
+                              }}
+                            >
+                              {p.name}
+                            </Link>
+                            <div style={{ fontSize: '10px', color: '#999', textTransform: 'uppercase' }}>
+                              {p.brand}{p.category ? ` • ${p.category}` : ''}
+                            </div>
+                          </div>
+                        </div>
+
+                        <div style={{ textAlign: 'right', flexShrink: 0, marginLeft: '8px' }}>
+                          <div style={{ fontWeight: 'bold', fontSize: '12px', marginBottom: '6px' }}>
+                            {p.price ? `$${p.price.toLocaleString('es-CO')}` : 'Próximamente'}
+                          </div>
+                          <Link
+                            to={`/product/${p.id}`}
+                            onClick={() => { setIsSearchOpen(false); setSearchQuery(''); }}
+                            style={{
+                              display: 'inline-block',
+                              backgroundColor: '#F3B1D5',
+                              color: 'white',
+                              fontSize: '10px',
+                              fontWeight: '700',
+                              padding: '4px 10px',
+                              borderRadius: '20px',
+                              textDecoration: 'none',
+                              letterSpacing: '0.05em'
+                            }}
+                          >
+                            VER
+                          </Link>
                         </div>
                       </div>
-                    </div>
-
-                    <div style={{ textAlign: 'right', flexShrink: 0, marginLeft: '8px' }}>
-                      <div style={{ fontWeight: 'bold', fontSize: '12px', marginBottom: '6px' }}>
-                        {p.price ? `$${p.price.toLocaleString()}` : 'Próximamente'}
+                    ))}
+                    {totalSearchMatches > searchResults.length && (
+                      <div style={{ padding: '10px 0 12px', borderTop: '1px solid #f5f5f5', textAlign: 'center' }}>
+                        <Link
+                          to={`/shop?search=${encodeURIComponent(searchQuery.trim())}`}
+                          onClick={() => { setIsSearchOpen(false); setSearchQuery(''); }}
+                          style={{
+                            fontSize: '12px',
+                            fontWeight: '700',
+                            color: '#8A5B66',
+                            textDecoration: 'none'
+                          }}
+                        >
+                          Ver los {totalSearchMatches} resultados →
+                        </Link>
                       </div>
-                      <Link
-                        to={`/product/${p.id}`}
-                        onClick={() => { setIsSearchOpen(false); setSearchQuery(''); }}
-                        style={{
-                          display: 'inline-block',
-                          backgroundColor: '#F3B1D5',
-                          color: 'white',
-                          fontSize: '10px',
-                          fontWeight: '700',
-                          padding: '4px 10px',
-                          borderRadius: '20px',
-                          textDecoration: 'none',
-                          letterSpacing: '0.05em'
-                        }}
-                      >
-                        LEER MÁS
-                      </Link>
-                    </div>
+                    )}
+                  </>
+                ) : (
+                  <div style={{ padding: '16px 0', textAlign: 'center', fontSize: '12.5px', color: '#888' }}>
+                    Sin resultados para "{searchQuery}"
                   </div>
-                ))}
+                )}
               </div>
             </motion.div>
           )}
@@ -450,7 +504,7 @@ export function Header() {
 
           {/* Desktop: Nav Links (Left) */}
           <div className="desktop-only" style={{ flex: 1 }}>
-            <DesktopNav />
+            {renderDesktopNav()}
           </div>
 
           {/* Logo (Center) */}
@@ -467,7 +521,7 @@ export function Header() {
 
           {/* Icons (Right) */}
           <div style={{ flex: '0 0 auto', display: 'flex', justifyContent: 'flex-end' }}>
-            <RightIcons />
+            {renderRightIcons()}
           </div>
         </div>
       </header>
@@ -510,12 +564,12 @@ export function Header() {
 
           {/* Desktop: Nav Links (Center) */}
           <div className="desktop-only" style={{ flex: 2, display: 'flex', justifyContent: 'center' }}>
-            <DesktopNav />
+            {renderDesktopNav()}
           </div>
 
           {/* Icons (Right) */}
           <div style={{ flex: '0 0 auto', display: 'flex', justifyContent: 'flex-end' }}>
-            <RightIcons />
+            {renderRightIcons()}
           </div>
         </div>
       </header>
