@@ -11280,7 +11280,7 @@
     "id": "LV-1438",
     "sku": "LV-1438",
     "barcode": "7709829058560",
-    "name": "Voluminizador boutique",
+    "name": "Voluminizador boutique tono 02",
     "brand": "Trendy",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -11288,13 +11288,13 @@
     "stock": 1,
     "available": true,
     "isOut": false,
-    "description": "Voluminizador boutique de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El brillo que aporta un toque de color sutil y un acabado luminoso sobre tus labios.\n\nEs ideal para dar volumen de forma natural. Su fórmula ligera ofrece un efecto voluminizador suave. Cuenta con aplicador de silicona, que permite una aplicación uniforme, precisa y delicada, adaptándose perfectamente a la forma de los labios. Disponible en tonos transparentes y un poco más rojizos, perfectos para el uso diario o para complementar cualquier look. Producto no apto para niñas menores de 13 años.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Trendy/Labios/trendy - voluminizador - smoothie lips.webp",
+    "mainImage": "/catalogo-img/Trendy/Labios/trendy - voluminizador boutique - tono 02.webp",
     "images": [
-      "/catalogo-img/Trendy/Labios/trendy - voluminizador - smoothie lips.webp",
-      "/catalogo-img/Trendy/Labios/trendy - voluminizador - smoothie lips1.webp"
+      "/catalogo-img/Trendy/Labios/trendy - voluminizador boutique - tono 02.webp",
+      "/catalogo-img/Trendy/Labios/trendy - voluminizador boutique - swatches.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
