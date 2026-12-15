@@ -10888,7 +10888,7 @@
     "id": "LV-1423",
     "sku": "LV-1423",
     "barcode": "7709447448521",
-    "name": "Labial doble eclipse",
+    "name": "Labial doble eclipse tono 05",
     "brand": "Trendy",
     "category": "Maquillaje",
     "subcategory": "Maquillaje",
@@ -10896,13 +10896,13 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Labial doble eclipse de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Un lip combo en un solo producto.\nEl dúo dinámico para un maquillaje de labios completo y de impacto.\nPor un costado viene un gloss con color y por el otro un labial en barra que aporta un acabado semi mate precioso.\nVienen 6 tonos disponibles entre rosas y rojos.\nSon de una textura suave sin sentirse pesados.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Trendy/Labios/trendy - labial doble - toy story.webp",
+    "mainImage": "/catalogo-img/Trendy/Labios/trendy - labial doble eclipse - productos.webp",
     "images": [
-      "/catalogo-img/Trendy/Labios/trendy - labial doble - toy story.webp",
-      "/catalogo-img/Trendy/Labios/trendy - labial doble - toy story1.webp"
+      "/catalogo-img/Trendy/Labios/trendy - labial doble eclipse - productos.webp",
+      "/catalogo-img/Trendy/Labios/trendy - labial doble eclipse - swatches.webp"
     ],
     "lunaRecommends": true,
     "isNew": false,
@@ -21119,5 +21119,55 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": true
+  },
+  {
+    "id": "LV-1811",
+    "sku": "LV-1811",
+    "barcode": "7709447448521",
+    "name": "Labial doble eclipse tono 04",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 16000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Un lip combo en un solo producto.\nEl dúo dinámico para un maquillaje de labios completo y de impacto.\nPor un costado viene un gloss con color y por el otro un labial en barra que aporta un acabado semi mate precioso.\nVienen 6 tonos disponibles entre rosas y rojos.\nSon de una textura suave sin sentirse pesados.",
+    "benefits": "Dúo gloss con color y labial en barra semi mate en un solo producto.",
+    "howToUse": "Aplica primero el labial en barra para definir y dar color semi mate, y añade el gloss encima si deseas un acabado brillante.",
+    "mainImage": "/catalogo-img/Trendy/Labios/trendy - labial doble eclipse - productos.webp",
+    "images": [
+      "/catalogo-img/Trendy/Labios/trendy - labial doble eclipse - productos.webp",
+      "/catalogo-img/Trendy/Labios/trendy - labial doble eclipse - swatches.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1812",
+    "sku": "LV-1812",
+    "barcode": "7709447448521",
+    "name": "Labial doble eclipse tono 01",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 16000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "Un lip combo en un solo producto.\nEl dúo dinámico para un maquillaje de labios completo y de impacto.\nPor un costado viene un gloss con color y por el otro un labial en barra que aporta un acabado semi mate precioso.\nVienen 6 tonos disponibles entre rosas y rojos.\nSon de una textura suave sin sentirse pesados.",
+    "benefits": "Dúo gloss con color y labial en barra semi mate en un solo producto.",
+    "howToUse": "Aplica primero el labial en barra para definir y dar color semi mate, y añade el gloss encima si deseas un acabado brillante.",
+    "mainImage": "/catalogo-img/Trendy/Labios/trendy - labial doble eclipse - productos.webp",
+    "images": [
+      "/catalogo-img/Trendy/Labios/trendy - labial doble eclipse - productos.webp",
+      "/catalogo-img/Trendy/Labios/trendy - labial doble eclipse - swatches.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
