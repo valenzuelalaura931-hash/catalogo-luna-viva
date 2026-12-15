@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useEffect, useCallback } from 'react';
+import React, { createContext, useContext, useState, useEffect, useCallback, useRef } from 'react';
 import initialProductsData from '../data/products.json';
 import { fetchTopPopularity, getLocalPopularityMap } from '../utils/popularity';
 
@@ -11,6 +11,31 @@ const SUPABASE_KEY = "sb_publishable_jJiN-s_KiE4k-AdHO03ZAw_smfxh7p1";
 const STORAGE_KEY_OVERRIDES = "luna_viva_custom_overrides_v1";
 // Fecha del build oficial: los overrides locales anteriores a esta fecha quedan reemplazados por el JSON oficial
 const CATALOG_BUILD_DATE = "2026-12-14T20:30:00Z";
+// Fecha desde la cual sincronizamos cambios de tonos/metadatos editados en el POS
+const NOTES_SYNC_SINCE = "2026-12-15T01:00:00Z";
+
+function normalizeToneCompare(str) {
+  return String(str || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+}
+
+function applyToneToProductName(rawName, tone) {
+  const baseStr = String(rawName || '').trim();
+  const toneStr = String(tone || '').trim();
+  if (!toneStr) return baseStr;
+  const match = baseStr.match(/\s*[-–—/]?\s*\btono\b\s*[:#]?\s*(.+)$/i);
+  if (match) {
+    if (normalizeToneCompare(match[1]) === normalizeToneCompare(toneStr)) {
+      return baseStr;
+    }
+    const cleanBase = baseStr.slice(0, match.index).replace(/[-–—/:]+$/, '').trim();
+    return cleanBase ? `${cleanBase} tono ${toneStr}` : baseStr;
+  }
+  return `${baseStr} tono ${toneStr}`;
+}
 
 // Mapa canónico de productos desde el JSON oficial (fotos y metadatos actualizados del build)
 const canonicalMap = new Map();
@@ -90,6 +115,8 @@ export function ProductsProvider({ children }) {
   const [loading, setLoading] = useState(false);
   const [lastSync, setLastSync] = useState(null);
   const [popularityMap, setPopularityMap] = useState(() => getLocalPopularityMap());
+  const remoteNotesCacheRef = useRef(new Map());
+  const syncedUpdatedAtRef = useRef(new Map());
 
   // Lista de cambios pendientes guardados localmente para sincronizar cuando Supabase esté disponible
   const [pendingSync, setPendingSync] = useState(() => {
@@ -144,25 +171,44 @@ export function ProductsProvider({ children }) {
           const remoteMap = new Map();
           remoteList.forEach(p => remoteMap.set(p.id, p));
 
-          // Para productos/kits nuevos creados en el POS que aún no están en products.json, obtener sus metadatos (notes)
-          const extraNotesMap = new Map();
-          const brandNewIds = remoteList
-            .filter(r => r && r.id && !canonicalMap.has(r.id))
-            .map(r => r.id)
-            .slice(0, 60);
-          if (brandNewIds.length > 0) {
+          // Obtener notes (tonos, kits, fotos) únicamente para productos nuevos o editados recientemente en el POS
+          const notesSyncSinceTs = new Date(NOTES_SYNC_SINCE).getTime();
+          const idsNeedingNotes = remoteList
+            .filter(r => {
+              if (!r || !r.id) return false;
+              const prevTsStr = syncedUpdatedAtRef.current.get(r.id);
+              const isNewFromPos = !canonicalMap.has(r.id) && (!remoteNotesCacheRef.current.has(r.id) || (r.updated_at && r.updated_at !== prevTsStr));
+              const updatedTs = r.updated_at ? new Date(r.updated_at).getTime() : 0;
+              const isRecentlyEdited = updatedTs > notesSyncSinceTs && r.updated_at !== prevTsStr;
+              return isNewFromPos || isRecentlyEdited;
+            })
+            .map(r => r.id);
+
+          for (let i = 0; i < idsNeedingNotes.length; i += 50) {
+            const batchIds = idsNeedingNotes.slice(i, i + 50);
             try {
-              const idFilter = brandNewIds.map(id => encodeURIComponent(id)).join(',');
+              const idFilter = batchIds.map(id => encodeURIComponent(id)).join(',');
               const notesRes = await fetch(`${SUPABASE_URL}/products?id=in.(${idFilter})&select=id,notes`, {
                 headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}` }
               });
               if (notesRes.ok) {
                 const notesRows = await notesRes.json();
+                const receivedIds = new Set();
                 (notesRows || []).forEach(nr => {
-                  if (nr?.id && typeof nr.notes === 'string' && nr.notes.trim().startsWith('{')) {
-                    try {
-                      extraNotesMap.set(nr.id, JSON.parse(nr.notes));
-                    } catch (e) {}
+                  if (!nr?.id) return;
+                  receivedIds.add(nr.id);
+                  let meta = {};
+                  if (typeof nr.notes === 'string' && nr.notes.trim().startsWith('{')) {
+                    try { meta = JSON.parse(nr.notes) || {}; } catch (e) { meta = {}; }
+                  }
+                  remoteNotesCacheRef.current.set(nr.id, meta);
+                  const rItem = remoteMap.get(nr.id);
+                  if (rItem) syncedUpdatedAtRef.current.set(nr.id, rItem.updated_at || '__fetched__');
+                });
+                batchIds.forEach(bid => {
+                  if (!receivedIds.has(bid)) {
+                    const rItem = remoteMap.get(bid);
+                    if (rItem) syncedUpdatedAtRef.current.set(bid, rItem.updated_at || '__fetched__');
                   }
                 });
               }
@@ -189,6 +235,8 @@ export function ProductsProvider({ children }) {
             const updated = activePrevProducts.map(prod => {
               const remote = remoteMap.get(prod.id);
               const canon = canonicalMap.get(prod.id);
+              const hasRemoteMeta = remoteNotesCacheRef.current.has(prod.id);
+              const meta = hasRemoteMeta ? remoteNotesCacheRef.current.get(prod.id) : null;
               const stock = remote ? (Number(remote.stock) || 0) : prod.stock;
               const price = remote ? (Number(remote.price) || prod.price) : prod.price;
 
@@ -200,16 +248,27 @@ export function ProductsProvider({ children }) {
                 ? Boolean(localOvr.hidden)
                 : Boolean(canon?.hidden ?? prod.hidden ?? false);
 
-              const resolvedMainImage = localOvr?.mainImage || canon?.mainImage || prod.mainImage;
+              const resolvedTone = hasRemoteMeta
+                ? String(meta?.tone || '').trim()
+                : String(prod.tone || '').trim();
+              const baseName = canon?.name || remote?.name || prod.name;
+              const resolvedName = resolvedTone
+                ? applyToneToProductName(baseName, resolvedTone)
+                : (hasRemoteMeta && !canon?.name ? (remote?.name || baseName) : baseName);
+
+              const metaImages = Array.isArray(meta?.images) && meta.images.length > 0
+                ? meta.images
+                : (meta?.mainImage ? [meta.mainImage] : null);
+              const resolvedMainImage = localOvr?.mainImage || canon?.mainImage || meta?.mainImage || prod.mainImage;
               const resolvedImages = (localOvr?.images && Array.isArray(localOvr.images) && localOvr.images.length > 0)
                 ? localOvr.images
                 : ((canon?.images && Array.isArray(canon.images) && canon.images.length > 0)
                   ? canon.images
-                  : (Array.isArray(prod.images) && prod.images.length > 0 ? prod.images : [resolvedMainImage]));
+                  : (metaImages || (Array.isArray(prod.images) && prod.images.length > 0 ? prod.images : [resolvedMainImage])));
 
               const resolvedDesc = localOvr?.description !== undefined
                 ? localOvr.description
-                : (canon?.description || prod.description);
+                : (canon?.description || meta?.description || prod.description);
               const resolvedBenefits = localOvr?.benefits !== undefined
                 ? localOvr.benefits
                 : (canon?.benefits || prod.benefits);
@@ -219,7 +278,8 @@ export function ProductsProvider({ children }) {
 
               return {
                 ...prod,
-                name: canon?.name || remote?.name || prod.name,
+                name: resolvedName,
+                tone: resolvedTone,
                 brand: canon?.brand || remote?.brand || prod.brand,
                 category: canon?.category || remote?.category || prod.category,
                 price: price,
@@ -227,12 +287,13 @@ export function ProductsProvider({ children }) {
                 available: stock > 0,
                 isOut: stock <= 0,
                 hidden: isHidden,
-                isKit: Boolean(canon?.isKit ?? prod.isKit ?? false),
+                isKit: Boolean(canon?.isKit ?? meta?.isKit ?? prod.isKit ?? false),
                 mainImage: resolvedMainImage,
                 images: resolvedImages,
                 description: resolvedDesc,
                 benefits: resolvedBenefits,
-                howToUse: resolvedHowToUse
+                howToUse: resolvedHowToUse,
+                updated_at: remote?.updated_at || prod.updated_at || ''
               };
             });
 
@@ -240,7 +301,7 @@ export function ProductsProvider({ children }) {
             remoteList.forEach(r => {
               if (!activePrevProducts.some(p => p.id === r.id)) {
                 const canon = canonicalMap.get(r.id);
-                const meta = extraNotesMap.get(r.id) || {};
+                const meta = remoteNotesCacheRef.current.get(r.id) || {};
                 const stock = Number(r.stock) || 0;
                 const isHidden = Boolean(canon?.hidden || false);
                 const metaImages = Array.isArray(meta.images) && meta.images.length > 0
@@ -250,15 +311,17 @@ export function ProductsProvider({ children }) {
                 const resolvedImgs = (canon?.images && canon.images.length > 0)
                   ? canon.images
                   : (metaImages || ['/img/Logo luna sin fondo.png']);
-                const toneSuffix = meta.tone && !String(r.name || '').toLowerCase().includes('tono')
-                  ? ` tono ${meta.tone}`
-                  : '';
+                const resolvedTone = String(meta.tone || '').trim();
+                const resolvedName = canon?.name
+                  ? (resolvedTone ? applyToneToProductName(canon.name, resolvedTone) : canon.name)
+                  : applyToneToProductName(r.name, resolvedTone);
 
                 updated.push({
                   id: r.id,
                   sku: r.id,
                   barcode: r.barcode || '',
-                  name: canon?.name || `${r.name}${toneSuffix}`,
+                  name: resolvedName,
+                  tone: resolvedTone,
                   brand: canon?.brand || r.brand,
                   category: canon?.category || r.category || 'Maquillaje',
                   subcategory: canon?.subcategory || r.category || 'Maquillaje',
@@ -275,7 +338,8 @@ export function ProductsProvider({ children }) {
                   images: resolvedImgs,
                   lunaRecommends: canon?.lunaRecommends ?? false,
                   isNew: canon?.isNew ?? true,
-                  isBestseller: canon?.isBestseller ?? false
+                  isBestseller: canon?.isBestseller ?? false,
+                  updated_at: r.updated_at || ''
                 });
               }
             });

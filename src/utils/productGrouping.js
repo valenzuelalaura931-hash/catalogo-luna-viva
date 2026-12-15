@@ -143,6 +143,15 @@ export function parseProductVariant(product) {
   };
 }
 
+function isRealProductImg(url) {
+  if (!url || typeof url !== 'string') return false;
+  const low = url.toLowerCase();
+  if (low.includes('logo luna sin fondo') || low.includes('logo%20luna') || low.includes('banner candy bum')) {
+    return false;
+  }
+  return true;
+}
+
 /**
  * Agrupa una lista de productos en tarjetas únicas con variantes de tono / extracto
  */
@@ -206,22 +215,31 @@ export function groupProducts(productsList, includeHidden = false) {
     const totalStock = group.variants.reduce((acc, v) => acc + (Number(v.stock) || 0), 0);
 
     // Colección de fotos limpia y sin duplicados para el card basada en la variante activa
-    // Priorizar siempre defaultVariant.mainImage como portada principal
-    const authoritativeImages = (Array.isArray(defaultVariant?.images) && defaultVariant.images.length > 0)
-      ? defaultVariant.images
-      : (Array.isArray(group.images) && group.images.length > 0 ? group.images : [defaultVariant?.mainImage || group.mainImage].filter(Boolean));
+    // Priorizar siempre fotos reales sobre el logo por defecto
+    const authoritativeImages = (Array.isArray(defaultVariant?.images) && defaultVariant.images.some(isRealProductImg))
+      ? defaultVariant.images.filter(isRealProductImg)
+      : (Array.isArray(group.images) && group.images.some(isRealProductImg)
+        ? group.images.filter(isRealProductImg)
+        : [defaultVariant?.mainImage, group.mainImage].filter(isRealProductImg));
 
     const cleanGroupImages = [];
-    if (defaultVariant?.mainImage) {
+    if (isRealProductImg(defaultVariant?.mainImage)) {
       cleanGroupImages.push(defaultVariant.mainImage);
     }
     authoritativeImages.forEach(img => {
-      if (img && !cleanGroupImages.includes(img)) cleanGroupImages.push(img);
+      if (isRealProductImg(img) && !cleanGroupImages.includes(img)) cleanGroupImages.push(img);
     });
 
-    // Agregar fotos de portada de otras variantes solo si son únicas y no repetidas
+    // Agregar fotos reales de otras variantes del mismo producto si la variante activa no tiene propia
     group.variants.forEach(v => {
-      if (v.mainImage && !cleanGroupImages.includes(v.mainImage)) {
+      if (Array.isArray(v.images)) {
+        v.images.forEach(img => {
+          if (isRealProductImg(img) && !cleanGroupImages.includes(img)) {
+            cleanGroupImages.push(img);
+          }
+        });
+      }
+      if (isRealProductImg(v.mainImage) && !cleanGroupImages.includes(v.mainImage)) {
         cleanGroupImages.push(v.mainImage);
       }
     });
@@ -318,14 +336,17 @@ export function findProductVariants(productsList, targetProductId) {
     unifiedHowToUse = "Limpia y seca tu rostro. Aplica el velo ajustándolo a las facciones de tu rostro. Deja actuar de 15 a 20 minutos. Retira la mascarilla y masajea suavemente el sérum restante hasta su total absorción.";
   }
 
-  // Determinar galería de fotos respetando las fotos editadas del producto actual
+  // Determinar galería de fotos priorizando fotos reales (evitando el logo placeholder si alguna variante hermana tiene foto)
   let bestGallery = [];
-  if (Array.isArray(currentProduct.images) && currentProduct.images.length > 0) {
-    bestGallery = currentProduct.images;
+  const currentRealImages = Array.isArray(currentProduct.images) ? currentProduct.images.filter(isRealProductImg) : [];
+  if (currentRealImages.length > 0) {
+    bestGallery = currentRealImages;
   } else {
-    const sortedByImages = [...siblings].sort((a, b) => (b.images?.length || 0) - (a.images?.length || 0));
-    if (sortedByImages[0]?.images && Array.isArray(sortedByImages[0].images) && sortedByImages[0].images.length > 0) {
-      bestGallery = sortedByImages[0].images;
+    const siblingWithRealImgs = [...siblings]
+      .map(s => ({ ...s, _realImgs: (Array.isArray(s.images) ? s.images : [s.mainImage]).filter(isRealProductImg) }))
+      .sort((a, b) => b._realImgs.length - a._realImgs.length);
+    if (siblingWithRealImgs[0]?._realImgs?.length > 0) {
+      bestGallery = siblingWithRealImgs[0]._realImgs;
     } else if (currentProduct.mainImage) {
       bestGallery = [currentProduct.mainImage];
     }
