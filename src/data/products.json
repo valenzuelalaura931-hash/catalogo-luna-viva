@@ -21269,5 +21269,29 @@
     "hidden": false,
     "tone": "03",
     "toneImage": "/catalogo-img/Purpure/labios/purpure - lip gloss adiction - tono 03.avif"
+  },
+  {
+    "id": "LV-1827",
+    "sku": "LV-1827",
+    "barcode": "610985567377",
+    "name": "Aceite corporal coco paradise",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 29900,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "COCO PARADISE – BODY OIL 🥥✨\n\nEscapa al paraíso con el aceite corporal Coco Paradise de Purpure. Su fórmula ligera nutre tu piel y la deja suave, con un brillo dorado y destellos que iluminan, y un delicioso aroma tropical a coco. 🌴\n\nAROMA: Coco tropical\nCONTENIDO: 150 ml / 5.07 fl.oz.",
+    "benefits": "💧 Ayuda a mantener la piel humectada, suave y nutrida.\n✨ Sus destellos dorados dan a tu piel un brillo luminoso y bronceado.\n🥥 Aroma tropical a coco que te acompaña durante el día.\n🧴 Práctico dispensador tipo bomba para aplicar la cantidad justa.\n☀️ Ideal para resaltar piernas, brazos y escote en tus looks de playa o de noche.",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - aceite corporal coco paradise.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - aceite corporal coco paradise.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
