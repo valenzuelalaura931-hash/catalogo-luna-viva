@@ -17505,12 +17505,19 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Set de brochas morado de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Empieza a crear tus looks con el Kit de 5 Brochas Piel Morado de Trendy. Es una opción práctica para quienes están comenzando en el mundo del maquillaje. Incluye cinco brochas de diferentes formas y densidades: las de cerdas más sueltas son ideales para aplicar productos en polvo, mientras que las más compactas facilitan la aplicación de base, corrector y otros productos en crema. Además, sus cerdas suaves permiten trabajar los productos cómodamente y conseguir un acabado uniforme. Gracias a su tamaño práctico y su cosmetiquera, puedes guardarlas y llevarlas contigo a donde quieras. ¡Cinco brochas para practicar, experimentar y encontrar tu propio estilo!",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Trendy/Accesorios/trendy - set brochas morado - 1.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Trendy/Accesorios/trendy - set brochas morado - 1.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - set brochas morado - 2.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - set brochas morado - 3.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - set brochas morado - 4.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - set brochas morado - 5.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - set brochas morado - 6.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - set brochas morado - 7.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - set brochas morado - 8.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
