@@ -21365,5 +21365,31 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1821",
+    "sku": "LV-1821",
+    "barcode": "610985566974",
+    "name": "Tinta strawb tono 02",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 14000,
+    "stock": 6,
+    "available": true,
+    "isOut": false,
+    "description": "STRAWB TINT – TINTA DE LABIOS 🍓💋\n\n¡Labios con color natural y fresco todo el día! Strawb Tint de Purpure es una tinta líquida de labios que aporta un hermoso color rojo con efecto natural, perfecta para un look fresco, coqueto y sin esfuerzo. 💄✨\n\nSu textura ligera se desliza fácilmente y te permite construir el color a tu gusto: una capa para un efecto sutil tipo \"labios mordidos\" o varias capas para un tono más intenso. Además, su adorable empaque con tapa de corazón 💗 es perfecto para llevar en tu cosmetiquera.\n\nTONOS DISPONIBLES:\nTono 02: rojo cereza intenso 🍒",
+    "benefits": "💋 Color natural y fresco en tus labios.\n🍓 Efecto tinta: puedes graduar la intensidad capa por capa.\n🪶 Textura ligera y cómoda.\n💗 Empaque súper tierno con tapa de corazón.\n👜 Tamaño práctico para llevar contigo.",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Purpure/labios/purpure - tinta strawb - tono 02.avif",
+    "images": [
+      "/catalogo-img/Purpure/labios/purpure - tinta strawb - tono 02.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "02",
+    "toneImage": "/catalogo-img/Purpure/labios/purpure - tinta strawb - tono 02.avif"
   }
 ]
