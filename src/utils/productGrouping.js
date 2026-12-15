@@ -175,12 +175,14 @@ export function groupProducts(productsList, includeHidden = false) {
         lunaRecommends: product.lunaRecommends,
         isNew: product.isNew,
         isBestseller: product.isBestseller,
+        isKit: Boolean(product.isKit),
         isTone: isTone !== false,
         variants: []
       });
     }
 
     const group = groupsMap.get(groupKey);
+    if (product.isKit) group.isKit = true;
 
     group.variants.push({
       ...product,

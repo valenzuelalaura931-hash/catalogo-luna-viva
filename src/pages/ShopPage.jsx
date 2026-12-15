@@ -160,9 +160,16 @@ export function ShopPage() {
 
   // Filtrar productos agrupados con búsqueda inteligente (palabras clave, tonos, sinónimos y orden por relevancia)
   const filteredProducts = useMemo(() => {
+    const isGroupKit = (g) => Boolean(
+      g?.isKit ||
+      (Array.isArray(g?.variants) && g.variants.some(v => v?.isKit)) ||
+      /\bkit\b/i.test(g?.name || '')
+    );
+
     const list = [];
     groupedProducts.forEach(group => {
       const matchesCategory = selectedCategory === 'Todas' ||
+        (selectedCategory === 'Kits' && isGroupKit(group)) ||
         group.category === selectedCategory ||
         (selectedCategory === 'Accesorios' && (group.category === 'Accesorios de Maquillaje' || group.category === 'Accesorios')) ||
         (selectedCategory === 'Accesorios de Maquillaje' && (group.category === 'Accesorios' || group.category === 'Accesorios de Maquillaje')) ||
@@ -328,7 +335,7 @@ export function ShopPage() {
             flexWrap: 'wrap',
             padding: '4px 0'
           }}>
-            {['Todas', 'Maquillaje', 'Skincare', 'Capilar', 'Accesorios', 'Corporal'].map((cat) => {
+            {['Todas', 'Kits', 'Maquillaje', 'Skincare', 'Capilar', 'Accesorios', 'Corporal'].map((cat) => {
               const isSelected = selectedCategory === cat || 
                 (cat === 'Accesorios' && (selectedCategory === 'Accesorios de Maquillaje' || selectedCategory === 'Accesorios')) ||
                 (cat === 'Capilar' && selectedCategory === 'Cabello');

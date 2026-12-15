@@ -144,6 +144,31 @@ export function ProductsProvider({ children }) {
           const remoteMap = new Map();
           remoteList.forEach(p => remoteMap.set(p.id, p));
 
+          // Para productos/kits nuevos creados en el POS que aún no están en products.json, obtener sus metadatos (notes)
+          const extraNotesMap = new Map();
+          const brandNewIds = remoteList
+            .filter(r => r && r.id && !canonicalMap.has(r.id))
+            .map(r => r.id)
+            .slice(0, 60);
+          if (brandNewIds.length > 0) {
+            try {
+              const idFilter = brandNewIds.map(id => encodeURIComponent(id)).join(',');
+              const notesRes = await fetch(`${SUPABASE_URL}/products?id=in.(${idFilter})&select=id,notes`, {
+                headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}` }
+              });
+              if (notesRes.ok) {
+                const notesRows = await notesRes.json();
+                (notesRows || []).forEach(nr => {
+                  if (nr?.id && typeof nr.notes === 'string' && nr.notes.trim().startsWith('{')) {
+                    try {
+                      extraNotesMap.set(nr.id, JSON.parse(nr.notes));
+                    } catch (e) {}
+                  }
+                });
+              }
+            } catch (e) {}
+          }
+
           setProducts(prevProducts => {
             const buildTs = new Date(CATALOG_BUILD_DATE).getTime();
             let parsedOverrides = {};
@@ -202,6 +227,7 @@ export function ProductsProvider({ children }) {
                 available: stock > 0,
                 isOut: stock <= 0,
                 hidden: isHidden,
+                isKit: Boolean(canon?.isKit ?? prod.isKit ?? false),
                 mainImage: resolvedMainImage,
                 images: resolvedImages,
                 description: resolvedDesc,
@@ -212,16 +238,27 @@ export function ProductsProvider({ children }) {
 
             // Si hay productos nuevos creados en el POS desde cualquier dispositivo que no estaban en products.json, agregarlos
             remoteList.forEach(r => {
-              if (!prevProducts.some(p => p.id === r.id)) {
+              if (!activePrevProducts.some(p => p.id === r.id)) {
                 const canon = canonicalMap.get(r.id);
+                const meta = extraNotesMap.get(r.id) || {};
                 const stock = Number(r.stock) || 0;
                 const isHidden = Boolean(canon?.hidden || false);
+                const metaImages = Array.isArray(meta.images) && meta.images.length > 0
+                  ? meta.images
+                  : (meta.mainImage ? [meta.mainImage] : null);
+                const resolvedImg = canon?.mainImage || meta.mainImage || (metaImages && metaImages[0]) || '/img/Logo luna sin fondo.png';
+                const resolvedImgs = (canon?.images && canon.images.length > 0)
+                  ? canon.images
+                  : (metaImages || ['/img/Logo luna sin fondo.png']);
+                const toneSuffix = meta.tone && !String(r.name || '').toLowerCase().includes('tono')
+                  ? ` tono ${meta.tone}`
+                  : '';
 
                 updated.push({
                   id: r.id,
                   sku: r.id,
                   barcode: r.barcode || '',
-                  name: canon?.name || r.name,
+                  name: canon?.name || `${r.name}${toneSuffix}`,
                   brand: canon?.brand || r.brand,
                   category: canon?.category || r.category || 'Maquillaje',
                   subcategory: canon?.subcategory || r.category || 'Maquillaje',
@@ -230,11 +267,12 @@ export function ProductsProvider({ children }) {
                   available: stock > 0,
                   isOut: stock <= 0,
                   hidden: isHidden,
-                  description: canon?.description || `${r.name} de la marca ${r.brand}. Producto 100% original en Luna Viva Boutique.`,
+                  isKit: Boolean(canon?.isKit || meta.isKit || /\bkit\b/i.test(r.name || '')),
+                  description: canon?.description || meta.description || meta.userNote || `${r.name} de la marca ${r.brand}. Producto 100% original en Luna Viva Boutique.`,
                   benefits: canon?.benefits || 'Fórmula certificada de alta fijación y calidad.',
                   howToUse: canon?.howToUse || 'Aplicar según tu rutina de belleza.',
-                  mainImage: canon?.mainImage || '/img/Logo luna sin fondo.png',
-                  images: (canon?.images && canon.images.length > 0) ? canon.images : ['/img/Logo luna sin fondo.png'],
+                  mainImage: resolvedImg,
+                  images: resolvedImgs,
                   lunaRecommends: canon?.lunaRecommends ?? false,
                   isNew: canon?.isNew ?? true,
                   isBestseller: canon?.isBestseller ?? false

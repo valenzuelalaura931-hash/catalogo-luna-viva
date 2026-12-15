@@ -66,6 +66,16 @@ export function FilterSidebar({
             />
             Todas
           </label>
+          <label style={{ display: 'flex', alignItems: 'center', gap: '8px', cursor: 'pointer', fontSize: 'var(--text-sm)' }}>
+            <input 
+              type="radio" 
+              name="category" 
+              checked={selectedCategory === 'Kits'} 
+              onChange={() => setSelectedCategory('Kits')}
+              style={{ accentColor: 'var(--accent)' }}
+            />
+            Kits & Combos
+          </label>
           {categories.map((cat, i) => (
             <label key={i} style={{ display: 'flex', alignItems: 'center', gap: '8px', cursor: 'pointer', fontSize: 'var(--text-sm)' }}>
               <input 

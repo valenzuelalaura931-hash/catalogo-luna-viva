@@ -4,7 +4,6 @@ import { ShoppingBag, Search, Menu, X, User, LogOut, ShieldCheck, Sparkles } fro
 import { useCart } from '../../context/CartContext';
 import { useProducts } from '../../context/ProductsContext';
 import { useAuth } from '../../context/AuthContext';
-import { matchProductSearch } from '../../utils/searchUtils';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export function Header() {
@@ -27,10 +26,11 @@ export function Header() {
   }, []);
 
   const handleSearch = (e) => {
-    if (e && e.preventDefault) e.preventDefault();
+    e.preventDefault();
     if (searchQuery.trim()) {
       navigate(`/shop?search=${encodeURIComponent(searchQuery.trim())}`);
       setIsSearchOpen(false);
+      setSearchQuery('');
     }
   };
 
@@ -65,23 +65,14 @@ export function Header() {
     cursor: 'pointer'
   };
 
-  const { searchResults, totalSearchMatches } = React.useMemo(() => {
-    const q = searchQuery.trim();
-    if (!q) return { searchResults: [], totalSearchMatches: 0 };
-    const matches = [];
-    (products || []).forEach(p => {
-      if (p.hidden) return;
-      const res = matchProductSearch(p, q);
-      if (res.matches) {
-        matches.push({ product: p, score: res.score });
-      }
-    });
-    matches.sort((a, b) => b.score - a.score);
-    return {
-      searchResults: matches.slice(0, 8).map(m => m.product),
-      totalSearchMatches: matches.length
-    };
-  }, [products, searchQuery]);
+  const searchResults = searchQuery.trim()
+    ? products.filter(p =>
+      !p.hidden && (
+        p.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        p.brand.toLowerCase().includes(searchQuery.toLowerCase())
+      )
+    ).slice(0, 5)
+    : [];
 
   const DesktopNav = () => (
     <nav className="desktop-only" style={{
@@ -91,6 +82,7 @@ export function Header() {
       alignItems: 'center'
     }}>
       <Link to="/" className="desktop-nav-link">INICIO</Link>
+      <Link to="/shop?category=Kits" className="desktop-nav-link">KITS</Link>
       <Link to="/shop?category=Accesorios" className="desktop-nav-link">ACCESORIOS</Link>
       <Link to="/shop?category=Capilar" className="desktop-nav-link">CABELLO</Link>
       <Link to="/shop?category=Skincare" className="desktop-nav-link">SKINCARE</Link>
@@ -105,7 +97,7 @@ export function Header() {
           {isSearchOpen && (
             <motion.form
               initial={{ width: 0, opacity: 0 }}
-              animate={{ width: 180, opacity: 1 }}
+              animate={{ width: 140, opacity: 1 }}
               exit={{ width: 0, opacity: 0 }}
               transition={{ duration: 0.25 }}
               onSubmit={handleSearch}
@@ -115,34 +107,21 @@ export function Header() {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Buscar o relacionados..."
+                placeholder="Buscar..."
                 autoFocus
                 style={{
                   width: '100%',
-                  padding: '6px 12px',
+                  padding: '5px 10px',
                   borderRadius: 'var(--radius-full)',
-                  border: '1.5px solid #F3B1D5',
+                  border: '1px solid #ddd',
                   outline: 'none',
-                  fontSize: '12px',
-                  backgroundColor: '#FFFFFF',
-                  boxShadow: '0 2px 8px rgba(243, 177, 213, 0.25)'
+                  fontSize: '12px'
                 }}
               />
             </motion.form>
           )}
         </AnimatePresence>
-        <div
-          onClick={(e) => {
-            if (isSearchOpen && searchQuery.trim()) {
-              handleSearch(e);
-            } else {
-              setIsSearchOpen(!isSearchOpen);
-            }
-          }}
-          className="header-icon-btn"
-          title={isSearchOpen && searchQuery.trim() ? "Ver productos en pantalla" : "Buscar productos"}
-          style={{ cursor: 'pointer' }}
-        >
+        <div onClick={() => setIsSearchOpen(!isSearchOpen)} className="header-icon-btn" style={{ cursor: 'pointer' }}>
           <img src="/img/buscador.png" alt="Buscar" className="header-search-icon" />
         </div>
 
@@ -157,52 +136,16 @@ export function Header() {
                 position: 'absolute',
                 top: 'calc(100% + 12px)',
                 right: 0,
-                width: '350px',
+                width: '320px',
                 maxWidth: 'calc(100vw - 32px)',
                 backgroundColor: 'white',
-                boxShadow: '0 8px 30px rgba(0,0,0,0.15)',
-                borderRadius: '12px',
-                maxHeight: '460px',
+                boxShadow: '0 4px 20px rgba(0,0,0,0.15)',
+                borderRadius: '8px',
+                maxHeight: '400px',
                 overflowY: 'auto',
-                zIndex: 99,
-                border: '1px solid #F3E5EB'
+                zIndex: 99
               }}
             >
-              {/* Botón superior directo para ver todos los cards en pantalla completa */}
-              <div
-                onClick={handleSearch}
-                style={{
-                  padding: '12px 16px',
-                  background: 'linear-gradient(135deg, #FFF0F5 0%, #FFE4EE 100%)',
-                  borderBottom: '1px solid #F3D2DF',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'space-between',
-                  cursor: 'pointer',
-                  borderRadius: '12px 12px 0 0',
-                  transition: 'background 0.2s ease'
-                }}
-                title="Ver todos los productos en tarjetas en la pantalla"
-              >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                  <Search size={15} color="#D9537F" />
-                  <span style={{ fontSize: '13px', fontWeight: '700', color: '#D9537F' }}>
-                    Ver resultados en pantalla
-                  </span>
-                </div>
-                <span style={{
-                  fontSize: '12px',
-                  fontWeight: '700',
-                  color: '#3B3537',
-                  backgroundColor: '#FFFFFF',
-                  padding: '3px 8px',
-                  borderRadius: '12px',
-                  border: '1px solid #F3D2DF'
-                }}>
-                  {totalSearchMatches} {totalSearchMatches === 1 ? 'producto' : 'productos'} ➔
-                </span>
-              </div>
-
               <div style={{ padding: '0 16px' }}>
                 {searchResults.map((p, idx) => (
                   <div key={p.id} style={{
@@ -216,20 +159,20 @@ export function Header() {
                       <img
                         src={p.mainImage}
                         alt={p.name}
-                        style={{ width: '48px', height: '48px', objectFit: 'cover', borderRadius: '6px', flexShrink: 0, border: '1px solid #F5EBF0' }}
+                        style={{ width: '50px', height: '50px', objectFit: 'cover', borderRadius: '4px', flexShrink: 0 }}
                       />
                       <div style={{ minWidth: 0 }}>
                         <Link
                           to={`/product/${p.id}`}
-                          onClick={() => { setIsSearchOpen(false); }}
+                          onClick={() => { setIsSearchOpen(false); setSearchQuery(''); }}
                           style={{
-                            fontWeight: '600',
+                            fontWeight: 'bold',
                             color: 'var(--text-primary)',
                             textDecoration: 'none',
                             fontSize: '13px',
                             display: 'block',
-                            marginBottom: '3px',
-                            lineHeight: '1.25',
+                            marginBottom: '2px',
+                            lineHeight: '1.2',
                             whiteSpace: 'nowrap',
                             overflow: 'hidden',
                             textOverflow: 'ellipsis'
@@ -237,19 +180,19 @@ export function Header() {
                         >
                           {p.name}
                         </Link>
-                        <div style={{ fontSize: '10px', color: '#888', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
-                          <span style={{ fontWeight: '700', color: '#D9537F' }}>{p.brand}</span> · {p.category}
+                        <div style={{ fontSize: '10px', color: '#999', textTransform: 'uppercase' }}>
+                          {p.category}{p.subcategory ? `, ${p.subcategory}` : ''}
                         </div>
                       </div>
                     </div>
 
-                    <div style={{ textAlign: 'right', flexShrink: 0, marginLeft: '10px' }}>
-                      <div style={{ fontWeight: '700', fontSize: '13px', marginBottom: '6px', color: '#3B3537' }}>
+                    <div style={{ textAlign: 'right', flexShrink: 0, marginLeft: '8px' }}>
+                      <div style={{ fontWeight: 'bold', fontSize: '12px', marginBottom: '6px' }}>
                         {p.price ? `$${p.price.toLocaleString()}` : 'Próximamente'}
                       </div>
                       <Link
                         to={`/product/${p.id}`}
-                        onClick={() => { setIsSearchOpen(false); }}
+                        onClick={() => { setIsSearchOpen(false); setSearchQuery(''); }}
                         style={{
                           display: 'inline-block',
                           backgroundColor: '#F3B1D5',
@@ -262,249 +205,226 @@ export function Header() {
                           letterSpacing: '0.05em'
                         }}
                       >
-                        VER PRODUCTO
+                        LEER MÁS
                       </Link>
                     </div>
                   </div>
                 ))}
-              </div>
-
-              {/* Botón inferior siempre accesible */}
-              <div
-                onClick={handleSearch}
-                style={{
-                  padding: '11px 16px',
-                  textAlign: 'center',
-                  backgroundColor: '#FAFAFA',
-                  borderTop: '1px solid #F0F0F0',
-                  cursor: 'pointer',
-                  fontSize: '12px',
-                  fontWeight: '700',
-                  color: '#D9537F',
-                  borderRadius: '0 0 12px 12px',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: '6px'
-                }}
-              >
-                <span>Ver todos los resultados para "{searchQuery}"</span>
-                <span>➔</span>
               </div>
             </motion.div>
           )}
         </AnimatePresence>
       </div>
 
-        {/* Cart Button */}
-        <div
-          onClick={() => setIsCartOpen(true)}
-          className="header-icon-btn"
-          style={{ position: 'relative', cursor: 'pointer' }}
-        >
-          <img src="/img/bolsa.webp" alt="Carrito" className="header-cart-icon" />
-          {totalItems > 0 && (
-            <span style={{
-              position: 'absolute',
-              top: '-2px',
-              right: '-3px',
-              backgroundColor: '#EAA3C7',
-              color: 'white',
-              fontSize: '9px',
-              fontWeight: 'bold',
-              borderRadius: '50%',
-              width: '16px',
-              height: '16px',
+      {/* Cart Button */}
+      <div
+        onClick={() => setIsCartOpen(true)}
+        className="header-icon-btn"
+        style={{ position: 'relative', cursor: 'pointer' }}
+      >
+        <img src="/img/bolsa.webp" alt="Carrito" className="header-cart-icon" />
+        {totalItems > 0 && (
+          <span style={{
+            position: 'absolute',
+            top: '-2px',
+            right: '-3px',
+            backgroundColor: '#EAA3C7',
+            color: 'white',
+            fontSize: '9px',
+            fontWeight: 'bold',
+            borderRadius: '50%',
+            width: '16px',
+            height: '16px',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            lineHeight: 1
+          }}>
+            {totalItems}
+          </span>
+        )}
+      </div>
+
+      {/* User / Admin Button */}
+      <div style={{ position: 'relative' }}>
+        {isAdmin ? (
+          <button
+            type="button"
+            onClick={() => setIsUserMenuOpen(!isUserMenuOpen)}
+            className="header-icon-btn admin-badge-btn"
+            title="Panel Administradora"
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '4px',
+              background: 'linear-gradient(135deg, #FFF0F5 0%, #FEDDE6 100%)',
+              border: '1px solid #EAA3C7',
+              borderRadius: '20px',
+              padding: '4px 10px',
+              cursor: 'pointer',
+              color: '#8A5B66',
+              fontWeight: '700',
+              fontSize: '11px',
+              height: '32px'
+            }}
+          >
+            <span>👑</span>
+            <span className="desktop-only">Admin</span>
+          </button>
+        ) : currentUser ? (
+          <button
+            type="button"
+            onClick={() => setIsUserMenuOpen(!isUserMenuOpen)}
+            className="header-icon-btn"
+            title={currentUser.name}
+            style={{
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              lineHeight: 1
-            }}>
-              {totalItems}
-            </span>
-          )}
-        </div>
+              width: '32px',
+              height: '32px',
+              borderRadius: '50%',
+              backgroundColor: '#FEDDE6',
+              border: '1px solid #EAA3C7',
+              cursor: 'pointer',
+              color: '#8A5B66',
+              fontWeight: '700',
+              fontSize: '12px'
+            }}
+          >
+            {currentUser.name ? currentUser.name.charAt(0).toUpperCase() : <User size={16} />}
+          </button>
+        ) : (
+          <div
+            onClick={() => openAuthModal('login')}
+            className="header-icon-btn"
+            title="Iniciar Sesión / Registro"
+            style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}
+          >
+            <User size={21} color="#767676" />
+          </div>
+        )}
 
-        {/* User / Admin Button */}
-        <div style={{ position: 'relative' }}>
-          {isAdmin ? (
-            <button
-              type="button"
-              onClick={() => setIsUserMenuOpen(!isUserMenuOpen)}
-              className="header-icon-btn admin-badge-btn"
-              title="Panel Administradora"
+        {/* User Dropdown */}
+        <AnimatePresence>
+          {isUserMenuOpen && (
+            <motion.div
+              initial={{ opacity: 0, y: -6, scale: 0.95 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: -6, scale: 0.95 }}
+              transition={{ duration: 0.15 }}
               style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '4px',
-                background: 'linear-gradient(135deg, #FFF0F5 0%, #FEDDE6 100%)',
-                border: '1px solid #EAA3C7',
-                borderRadius: '20px',
-                padding: '4px 10px',
-                cursor: 'pointer',
-                color: '#8A5B66',
-                fontWeight: '700',
-                fontSize: '11px',
-                height: '32px'
+                position: 'absolute',
+                top: 'calc(100% + 8px)',
+                right: 0,
+                backgroundColor: 'white',
+                borderRadius: '12px',
+                boxShadow: '0 8px 30px rgba(0,0,0,0.12)',
+                border: '1px solid #F3E5EB',
+                padding: '12px',
+                minWidth: '210px',
+                zIndex: 110
               }}
             >
-              <span>👑</span>
-              <span className="desktop-only">Admin</span>
-            </button>
-          ) : currentUser ? (
-            <button
-              type="button"
-              onClick={() => setIsUserMenuOpen(!isUserMenuOpen)}
-              className="header-icon-btn"
-              title={currentUser.name}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                width: '32px',
-                height: '32px',
-                borderRadius: '50%',
-                backgroundColor: '#FEDDE6',
-                border: '1px solid #EAA3C7',
-                cursor: 'pointer',
-                color: '#8A5B66',
-                fontWeight: '700',
-                fontSize: '12px'
-              }}
-            >
-              {currentUser.name ? currentUser.name.charAt(0).toUpperCase() : <User size={16} />}
-            </button>
-          ) : (
-            <div
-              onClick={() => openAuthModal('login')}
-              className="header-icon-btn"
-              title="Iniciar Sesión / Registro"
-              style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}
-            >
-              <User size={21} color="#767676" />
-            </div>
+              {isAdmin ? (
+                <>
+                  <div style={{ paddingBottom: '8px', borderBottom: '1px solid #f5f5f5', marginBottom: '8px' }}>
+                    <p style={{ margin: 0, fontSize: '10px', color: '#8A5B66', textTransform: 'uppercase', letterSpacing: '0.06em', fontWeight: '700' }}>👑 Sesión Administradora</p>
+                    <p style={{ margin: '2px 0 0 0', fontSize: '13px', fontWeight: '700', color: '#1A1A1A' }}>{currentUser?.name || 'Laura Rosero'}</p>
+                  </div>
+                  <button
+                    onClick={() => { setIsUserMenuOpen(false); navigate('/admin'); }}
+                    style={{
+                      width: '100%',
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: '8px',
+                      padding: '9px 12px',
+                      backgroundColor: '#FEDDE6',
+                      color: '#1A1A1A',
+                      borderRadius: '8px',
+                      border: 'none',
+                      fontSize: '12px',
+                      fontWeight: '700',
+                      cursor: 'pointer',
+                      marginBottom: '6px',
+                      textAlign: 'left'
+                    }}
+                  >
+                    <span>✏️</span> Editar Catálogo
+                  </button>
+                  <button
+                    onClick={() => { setIsUserMenuOpen(false); logout(); }}
+                    style={{
+                      width: '100%',
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: '8px',
+                      padding: '8px 12px',
+                      backgroundColor: 'transparent',
+                      color: '#991b1b',
+                      borderRadius: '8px',
+                      border: 'none',
+                      fontSize: '12px',
+                      cursor: 'pointer',
+                      textAlign: 'left'
+                    }}
+                  >
+                    <LogOut size={14} /> Cerrar Sesión
+                  </button>
+                </>
+              ) : currentUser ? (
+                <>
+                  <div style={{ paddingBottom: '8px', borderBottom: '1px solid #f5f5f5', marginBottom: '8px' }}>
+                    <p style={{ margin: 0, fontSize: '10px', color: '#888', textTransform: 'uppercase', letterSpacing: '0.06em' }}>Mi Cuenta</p>
+                    <p style={{ margin: '2px 0 0 0', fontSize: '13px', fontWeight: '700', color: '#1A1A1A' }}>{currentUser.name}</p>
+                    <p style={{ margin: '2px 0 0 0', fontSize: '11px', color: '#666', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{currentUser.email}</p>
+                  </div>
+                  <button
+                    onClick={() => { setIsUserMenuOpen(false); navigate('/checkout'); }}
+                    style={{
+                      width: '100%',
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: '8px',
+                      padding: '8px 12px',
+                      backgroundColor: '#FAF5F7',
+                      color: '#1A1A1A',
+                      borderRadius: '8px',
+                      border: 'none',
+                      fontSize: '12px',
+                      cursor: 'pointer',
+                      marginBottom: '6px',
+                      textAlign: 'left'
+                    }}
+                  >
+                    <ShoppingBag size={14} /> Ir a Pagar
+                  </button>
+                  <button
+                    onClick={() => { setIsUserMenuOpen(false); logout(); }}
+                    style={{
+                      width: '100%',
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: '8px',
+                      padding: '8px 12px',
+                      backgroundColor: 'transparent',
+                      color: '#991b1b',
+                      borderRadius: '8px',
+                      border: 'none',
+                      fontSize: '12px',
+                      cursor: 'pointer',
+                      textAlign: 'left'
+                    }}
+                  >
+                    <LogOut size={14} /> Cerrar Sesión
+                  </button>
+                </>
+              ) : null}
+            </motion.div>
           )}
-
-          {/* User Dropdown */}
-          <AnimatePresence>
-            {isUserMenuOpen && (
-              <motion.div
-                initial={{ opacity: 0, y: -6, scale: 0.95 }}
-                animate={{ opacity: 1, y: 0, scale: 1 }}
-                exit={{ opacity: 0, y: -6, scale: 0.95 }}
-                transition={{ duration: 0.15 }}
-                style={{
-                  position: 'absolute',
-                  top: 'calc(100% + 8px)',
-                  right: 0,
-                  backgroundColor: 'white',
-                  borderRadius: '12px',
-                  boxShadow: '0 8px 30px rgba(0,0,0,0.12)',
-                  border: '1px solid #F3E5EB',
-                  padding: '12px',
-                  minWidth: '210px',
-                  zIndex: 110
-                }}
-              >
-                {isAdmin ? (
-                  <>
-                    <div style={{ paddingBottom: '8px', borderBottom: '1px solid #f5f5f5', marginBottom: '8px' }}>
-                      <p style={{ margin: 0, fontSize: '10px', color: '#8A5B66', textTransform: 'uppercase', letterSpacing: '0.06em', fontWeight: '700' }}>👑 Sesión Administradora</p>
-                      <p style={{ margin: '2px 0 0 0', fontSize: '13px', fontWeight: '700', color: '#1A1A1A' }}>{currentUser?.name || 'Laura Rosero'}</p>
-                    </div>
-                    <button
-                      onClick={() => { setIsUserMenuOpen(false); navigate('/admin'); }}
-                      style={{
-                        width: '100%',
-                        display: 'flex',
-                        alignItems: 'center',
-                        gap: '8px',
-                        padding: '9px 12px',
-                        backgroundColor: '#FEDDE6',
-                        color: '#1A1A1A',
-                        borderRadius: '8px',
-                        border: 'none',
-                        fontSize: '12px',
-                        fontWeight: '700',
-                        cursor: 'pointer',
-                        marginBottom: '6px',
-                        textAlign: 'left'
-                      }}
-                    >
-                      <span>✏️</span> Editar Catálogo
-                    </button>
-                    <button
-                      onClick={() => { setIsUserMenuOpen(false); logout(); }}
-                      style={{
-                        width: '100%',
-                        display: 'flex',
-                        alignItems: 'center',
-                        gap: '8px',
-                        padding: '8px 12px',
-                        backgroundColor: 'transparent',
-                        color: '#991b1b',
-                        borderRadius: '8px',
-                        border: 'none',
-                        fontSize: '12px',
-                        cursor: 'pointer',
-                        textAlign: 'left'
-                      }}
-                    >
-                      <LogOut size={14} /> Cerrar Sesión
-                    </button>
-                  </>
-                ) : currentUser ? (
-                  <>
-                    <div style={{ paddingBottom: '8px', borderBottom: '1px solid #f5f5f5', marginBottom: '8px' }}>
-                      <p style={{ margin: 0, fontSize: '10px', color: '#888', textTransform: 'uppercase', letterSpacing: '0.06em' }}>Mi Cuenta</p>
-                      <p style={{ margin: '2px 0 0 0', fontSize: '13px', fontWeight: '700', color: '#1A1A1A' }}>{currentUser.name}</p>
-                      <p style={{ margin: '2px 0 0 0', fontSize: '11px', color: '#666', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{currentUser.email}</p>
-                    </div>
-                    <button
-                      onClick={() => { setIsUserMenuOpen(false); navigate('/checkout'); }}
-                      style={{
-                        width: '100%',
-                        display: 'flex',
-                        alignItems: 'center',
-                        gap: '8px',
-                        padding: '8px 12px',
-                        backgroundColor: '#FAF5F7',
-                        color: '#1A1A1A',
-                        borderRadius: '8px',
-                        border: 'none',
-                        fontSize: '12px',
-                        cursor: 'pointer',
-                        marginBottom: '6px',
-                        textAlign: 'left'
-                      }}
-                    >
-                      <ShoppingBag size={14} /> Ir a Pagar
-                    </button>
-                    <button
-                      onClick={() => { setIsUserMenuOpen(false); logout(); }}
-                      style={{
-                        width: '100%',
-                        display: 'flex',
-                        alignItems: 'center',
-                        gap: '8px',
-                        padding: '8px 12px',
-                        backgroundColor: 'transparent',
-                        color: '#991b1b',
-                        borderRadius: '8px',
-                        border: 'none',
-                        fontSize: '12px',
-                        cursor: 'pointer',
-                        textAlign: 'left'
-                      }}
-                    >
-                      <LogOut size={14} /> Cerrar Sesión
-                    </button>
-                  </>
-                ) : null}
-              </motion.div>
-            )}
-          </AnimatePresence>
-        </div>
+        </AnimatePresence>
+      </div>
     </div>
   );
 
@@ -650,6 +570,7 @@ export function Header() {
               {/* Nav Links */}
               <nav style={{ display: 'flex', flexDirection: 'column' }}>
                 <div onClick={() => handleNavClick('/')} style={mobileNavLinkStyle}>INICIO</div>
+                <div onClick={() => handleNavClick('/shop?category=Kits')} style={mobileNavLinkStyle}>KITS</div>
                 <div onClick={() => handleNavClick('/shop?category=Accesorios')} style={mobileNavLinkStyle}>ACCESORIOS</div>
                 <div onClick={() => handleNavClick('/shop?category=Capilar')} style={mobileNavLinkStyle}>CABELLO</div>
                 <div onClick={() => handleNavClick('/shop?category=Skincare')} style={mobileNavLinkStyle}>SKINCARE</div>

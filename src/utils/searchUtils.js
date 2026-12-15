@@ -58,7 +58,11 @@ const SYNONYMS = {
   'centella': ['centella', 'centella asiatica'],
   'arroz': ['arroz', 'rice'],
   'vitamina c': ['vitamina c', 'antioxidante'],
-  'acido hialuronico': ['acido hialuronico', 'hialuronico', 'hidratante']
+  'acido hialuronico': ['acido hialuronico', 'hialuronico', 'hidratante'],
+  'kit': ['kit', 'kits', 'combo', 'combos', 'rutina'],
+  'kits': ['kit', 'kits', 'combo', 'combos', 'rutina'],
+  'combo': ['combo', 'combos', 'kit', 'kits'],
+  'combos': ['combo', 'combos', 'kit', 'kits']
 };
 
 export function getWordVariants(word) {
