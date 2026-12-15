@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useRef, useEffect } from 'react';
+import React, { useState, useMemo, useRef, useEffect, useCallback } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { useProducts } from '../context/ProductsContext';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
@@ -19,8 +19,59 @@ import {
   Eye,
   Lock,
   ShieldCheck,
-  AlertCircle
+  AlertCircle,
+  ShoppingBag,
+  Users,
+  Phone,
+  Mail,
+  MapPin,
+  Clock
 } from 'lucide-react';
+
+const SUPABASE_URL = "https://zjwvqwjcmskbavphmvqh.supabase.co/rest/v1";
+const SUPABASE_KEY = "sb_publishable_jJiN-s_KiE4k-AdHO03ZAw_smfxh7p1";
+
+function safeParseNotes(notes) {
+  if (!notes || typeof notes !== 'string') return {};
+  try {
+    return JSON.parse(notes) || {};
+  } catch (e) {
+    return {};
+  }
+}
+
+function formatShortDate(isoOrId) {
+  if (!isoOrId) return 'Sin fecha';
+  let ts = Date.parse(isoOrId);
+  if (Number.isNaN(ts) && typeof isoOrId === 'string') {
+    const match = isoOrId.match(/_(\d{13})(?:_|$)/);
+    if (match) ts = Number(match[1]);
+  }
+  if (!ts || Number.isNaN(ts)) return 'Sin fecha';
+  const diffMin = Math.floor((Date.now() - ts) / 60000);
+  if (diffMin >= 0 && diffMin < 1) return 'Justo ahora';
+  if (diffMin >= 1 && diffMin < 60) return `Hace ${diffMin} min`;
+  const diffH = Math.floor(diffMin / 60);
+  if (diffH >= 1 && diffH < 24) return `Hace ${diffH} h`;
+  try {
+    return new Date(ts).toLocaleString('es-CO', {
+      day: '2-digit',
+      month: 'short',
+      hour: '2-digit',
+      minute: '2-digit'
+    });
+  } catch (e) {
+    return new Date(ts).toISOString().slice(0, 16).replace('T', ' ');
+  }
+}
+
+function formatWaLink(rawPhone, text = '') {
+  const digits = String(rawPhone || '').replace(/\D/g, '');
+  if (!digits) return null;
+  const intl = digits.length === 10 && digits.startsWith('3') ? `57${digits}` : digits;
+  const q = text ? `?text=${encodeURIComponent(text)}` : '';
+  return `https://wa.me/${intl}${q}`;
+}
 
 export function AdminCatalogPage() {
   const { isAdmin, currentUser, loginAdmin, logout } = useAuth();
@@ -35,6 +86,20 @@ export function AdminCatalogPage() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const [isSyncing, setIsSyncing] = useState(false);
+
+  const initialTab = searchParams.get('tab');
+  const [activeTab, setActiveTab] = useState(
+    initialTab === 'carts' || initialTab === 'customers' ? initialTab : 'catalog'
+  );
+  const [webCarts, setWebCarts] = useState([]);
+  const [cartsLoading, setCartsLoading] = useState(false);
+  const [cartsError, setCartsError] = useState('');
+  const [cartSearch, setCartSearch] = useState('');
+
+  const [webCustomers, setWebCustomers] = useState([]);
+  const [customersLoading, setCustomersLoading] = useState(false);
+  const [customersError, setCustomersError] = useState('');
+  const [customerSearch, setCustomerSearch] = useState('');
 
   // Estados de login administrativo si no está autenticada
   const [pinInput, setPinInput] = useState('');
@@ -357,6 +422,120 @@ export function AdminCatalogPage() {
     }
   };
 
+  const fetchWebCarts = useCallback(async () => {
+    setCartsLoading(true);
+    setCartsError('');
+    try {
+      const res = await fetch(
+        `${SUPABASE_URL}/accounts?channel=eq.web_cart&select=id,customerName,phone,items,notes,updated_at&order=updated_at.desc&limit=200`,
+        {
+          headers: {
+            apikey: SUPABASE_KEY,
+            Authorization: `Bearer ${SUPABASE_KEY}`
+          }
+        }
+      );
+      if (res.status === 402) {
+        setCartsError('La cuota mensual de Supabase está temporalmente limitada (402).');
+        return;
+      }
+      if (!res.ok) throw new Error('No se pudieron cargar los carritos.');
+      const rows = await res.json();
+      const nonEmpty = (Array.isArray(rows) ? rows : []).filter(
+        r => Array.isArray(r.items) && r.items.length > 0
+      );
+      setWebCarts(nonEmpty);
+    } catch (err) {
+      setCartsError(err.message || 'Error consultando carritos en Supabase.');
+    } finally {
+      setCartsLoading(false);
+    }
+  }, []);
+
+  const fetchWebCustomers = useCallback(async () => {
+    setCustomersLoading(true);
+    setCustomersError('');
+    try {
+      const res = await fetch(
+        `${SUPABASE_URL}/accounts?channel=eq.web_customer&select=id,customerName,phone,notes,updated_at&order=id.desc&limit=500`,
+        {
+          headers: {
+            apikey: SUPABASE_KEY,
+            Authorization: `Bearer ${SUPABASE_KEY}`
+          }
+        }
+      );
+      if (res.status === 402) {
+        setCustomersError('La cuota mensual de Supabase está temporalmente limitada (402).');
+        return;
+      }
+      if (!res.ok) throw new Error('No se pudieron cargar las clientas registradas.');
+      const rows = await res.json();
+      setWebCustomers(Array.isArray(rows) ? rows : []);
+    } catch (err) {
+      setCustomersError(err.message || 'Error consultando clientas en Supabase.');
+    } finally {
+      setCustomersLoading(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (!isAdmin) return;
+    if (activeTab === 'carts') fetchWebCarts();
+    if (activeTab === 'customers') fetchWebCustomers();
+  }, [isAdmin, activeTab, fetchWebCarts, fetchWebCustomers]);
+
+  const handleDeleteWebCart = async (cartId) => {
+    try {
+      const res = await fetch(`${SUPABASE_URL}/accounts?id=eq.${encodeURIComponent(cartId)}`, {
+        method: 'DELETE',
+        headers: {
+          apikey: SUPABASE_KEY,
+          Authorization: `Bearer ${SUPABASE_KEY}`
+        }
+      });
+      if (res.ok) {
+        setWebCarts(prev => prev.filter(c => c.id !== cartId));
+        showToast('✓ Carrito eliminado de la lista.', 'success');
+      } else {
+        showToast('No se pudo eliminar el carrito.', 'error');
+      }
+    } catch (e) {
+      showToast('Error al eliminar el carrito.', 'error');
+    }
+  };
+
+  const filteredCarts = useMemo(() => {
+    const q = cartSearch.toLowerCase().trim();
+    if (!q) return webCarts;
+    return webCarts.filter(c => {
+      const meta = safeParseNotes(c.notes);
+      const itemNames = (Array.isArray(c.items) ? c.items : []).map(i => i.name || '').join(' ').toLowerCase();
+      return (
+        (c.customerName || '').toLowerCase().includes(q) ||
+        (c.phone || '').toLowerCase().includes(q) ||
+        (meta.email || '').toLowerCase().includes(q) ||
+        (meta.city || '').toLowerCase().includes(q) ||
+        itemNames.includes(q)
+      );
+    });
+  }, [webCarts, cartSearch]);
+
+  const filteredCustomers = useMemo(() => {
+    const q = customerSearch.toLowerCase().trim();
+    if (!q) return webCustomers;
+    return webCustomers.filter(c => {
+      const meta = safeParseNotes(c.notes);
+      return (
+        (c.customerName || '').toLowerCase().includes(q) ||
+        (c.phone || '').toLowerCase().includes(q) ||
+        (meta.email || '').toLowerCase().includes(q) ||
+        (meta.city || '').toLowerCase().includes(q) ||
+        (meta.address || '').toLowerCase().includes(q)
+      );
+    });
+  }, [webCustomers, customerSearch]);
+
   const handleAdminLoginSubmit = async (e) => {
     e.preventDefault();
     setPinError('');
@@ -573,6 +752,478 @@ export function AdminCatalogPage() {
             </button>
           </div>
         </div>
+
+        {/* Navegación por Pestañas del Panel Admin */}
+        <div style={{
+          display: 'flex',
+          flexWrap: 'wrap',
+          gap: '10px',
+          marginBottom: '20px'
+        }}>
+          {[
+            { id: 'catalog', label: 'Catálogo y Fotos', icon: ImageIcon, count: products.length },
+            { id: 'carts', label: 'Carritos Activos', icon: ShoppingBag, count: webCarts.length || null },
+            { id: 'customers', label: 'Clientas Registradas', icon: Users, count: webCustomers.length || null }
+          ].map(tab => {
+            const IconComp = tab.icon;
+            const isActive = activeTab === tab.id;
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => setActiveTab(tab.id)}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  padding: '10px 18px',
+                  borderRadius: '14px',
+                  border: isActive ? '1.5px solid #8A5B66' : '1px solid #EFE6EA',
+                  backgroundColor: isActive ? '#8A5B66' : '#FFFFFF',
+                  color: isActive ? '#FFFFFF' : '#3B3537',
+                  fontSize: '13.5px',
+                  fontWeight: '700',
+                  cursor: 'pointer',
+                  boxShadow: isActive ? '0 4px 12px rgba(138,91,102,0.22)' : '0 2px 6px rgba(0,0,0,0.03)',
+                  transition: 'all 0.15s ease'
+                }}
+              >
+                <IconComp size={16} />
+                <span>{tab.label}</span>
+                {tab.count !== null && (
+                  <span style={{
+                    fontSize: '11px',
+                    fontWeight: '700',
+                    padding: '2px 8px',
+                    borderRadius: '999px',
+                    backgroundColor: isActive ? 'rgba(255,255,255,0.22)' : '#F9EEF2',
+                    color: isActive ? '#FFFFFF' : '#8A5B66'
+                  }}>
+                    {tab.count}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+
+        {activeTab === 'carts' && (
+          <div style={{
+            backgroundColor: '#FFFFFF',
+            borderRadius: '20px',
+            padding: '24px',
+            boxShadow: '0 2px 12px rgba(0,0,0,0.04)',
+            border: '1px solid #EFE6EA',
+            marginBottom: '28px'
+          }}>
+            <div style={{
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              flexWrap: 'wrap',
+              gap: '12px',
+              marginBottom: '18px'
+            }}>
+              <div>
+                <h2 style={{ fontSize: '18px', fontWeight: '700', color: '#3B3537', margin: '0 0 4px' }}>
+                  Carritos Activos en el Catálogo
+                </h2>
+                <p style={{ fontSize: '12.5px', color: '#777', margin: 0 }}>
+                  Productos que tus clientas tienen agregados actualmente (sin finalizar pedido aún). Se actualiza solo al abrir esta pestaña para cuidar tu cuota.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={fetchWebCarts}
+                disabled={cartsLoading}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  padding: '9px 14px',
+                  borderRadius: '10px',
+                  border: 'none',
+                  backgroundColor: '#F9EEF2',
+                  color: '#8A5B66',
+                  fontSize: '12.5px',
+                  fontWeight: '700',
+                  cursor: cartsLoading ? 'wait' : 'pointer'
+                }}
+              >
+                <RefreshCw size={14} className={cartsLoading ? 'animate-spin' : ''} />
+                {cartsLoading ? 'Actualizando...' : 'Actualizar Carritos'}
+              </button>
+            </div>
+
+            {/* KPI resumen carritos */}
+            <div style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))',
+              gap: '12px',
+              marginBottom: '18px'
+            }}>
+              <div style={{ backgroundColor: '#FFF5F8', padding: '14px 16px', borderRadius: '14px', border: '1px solid #FEDDE6' }}>
+                <div style={{ fontSize: '11.5px', color: '#8A5B66', fontWeight: '600' }}>Carritos con productos</div>
+                <div style={{ fontSize: '22px', fontWeight: '800', color: '#3B3537' }}>{webCarts.length}</div>
+              </div>
+              <div style={{ backgroundColor: '#F9EEF2', padding: '14px 16px', borderRadius: '14px', border: '1px solid #EFE6EA' }}>
+                <div style={{ fontSize: '11.5px', color: '#8A5B66', fontWeight: '600' }}>Clientas identificadas</div>
+                <div style={{ fontSize: '22px', fontWeight: '800', color: '#3B3537' }}>
+                  {webCarts.filter(c => Boolean(c.phone || safeParseNotes(c.notes).customerId)).length}
+                </div>
+              </div>
+              <div style={{ backgroundColor: '#ECFDF5', padding: '14px 16px', borderRadius: '14px', border: '1px solid #D1FAE5' }}>
+                <div style={{ fontSize: '11.5px', color: '#065F46', fontWeight: '600' }}>Valor total en carritos</div>
+                <div style={{ fontSize: '22px', fontWeight: '800', color: '#065F46' }}>
+                  ${webCarts.reduce((sum, c) => {
+                    const items = Array.isArray(c.items) ? c.items : [];
+                    return sum + items.reduce((s, it) => s + (Number(it.price) || 0) * (Number(it.qty) || 1), 0);
+                  }, 0).toLocaleString('es-CO')}
+                </div>
+              </div>
+            </div>
+
+            <div style={{ position: 'relative', marginBottom: '18px' }}>
+              <Search size={16} color="#888" style={{ position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)' }} />
+              <input
+                type="text"
+                placeholder="Buscar carrito por nombre de clienta, teléfono, ciudad o producto..."
+                value={cartSearch}
+                onChange={(e) => setCartSearch(e.target.value)}
+                style={{
+                  width: '100%',
+                  padding: '10px 14px 10px 38px',
+                  borderRadius: '12px',
+                  border: '1px solid #E5E0E2',
+                  fontSize: '13px',
+                  outline: 'none'
+                }}
+              />
+            </div>
+
+            {cartsError && (
+              <div style={{ padding: '14px', borderRadius: '12px', backgroundColor: '#FEF2F2', color: '#991B1B', fontSize: '13px', marginBottom: '14px' }}>
+                {cartsError}
+              </div>
+            )}
+
+            {cartsLoading && webCarts.length === 0 ? (
+              <div style={{ textAlign: 'center', padding: '40px 16px', color: '#8A5B66', fontSize: '14px' }}>
+                Cargando carritos activos...
+              </div>
+            ) : filteredCarts.length === 0 ? (
+              <div style={{ textAlign: 'center', padding: '40px 16px', color: '#888', fontSize: '14px' }}>
+                No hay carritos activos en este momento. Cuando tus clientas agreguen productos al carrito aparecerán aquí.
+              </div>
+            ) : (
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '16px' }}>
+                {filteredCarts.map(cart => {
+                  const meta = safeParseNotes(cart.notes);
+                  const items = Array.isArray(cart.items) ? cart.items : [];
+                  const total = items.reduce((s, it) => s + (Number(it.price) || 0) * (Number(it.qty) || 1), 0);
+                  const totalUnits = items.reduce((s, it) => s + (Number(it.qty) || 1), 0);
+                  const isRegistered = Boolean(meta.customerId || cart.phone);
+                  const waUrl = formatWaLink(
+                    cart.phone,
+                    `Hola ${cart.customerName || ''}, vimos que dejaste ${totalUnits} producto(s) en tu carrito de Luna Viva 💕 ¿Te ayudamos a completar tu pedido?`
+                  );
+
+                  return (
+                    <div key={cart.id} style={{
+                      border: '1px solid #EFE6EA',
+                      borderRadius: '16px',
+                      padding: '16px',
+                      backgroundColor: '#FFFDFE',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: '10px'
+                    }}>
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '8px' }}>
+                        <div>
+                          <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap' }}>
+                            <strong style={{ fontSize: '14.5px', color: '#3B3537' }}>
+                              {cart.customerName || 'Visitante Web'}
+                            </strong>
+                            <span style={{
+                              fontSize: '10.5px',
+                              fontWeight: '700',
+                              padding: '2px 8px',
+                              borderRadius: '999px',
+                              backgroundColor: isRegistered ? '#ECFDF5' : '#F3F4F6',
+                              color: isRegistered ? '#065F46' : '#6B7280'
+                            }}>
+                              {isRegistered ? 'Registrada' : 'Visitante'}
+                            </span>
+                          </div>
+                          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', marginTop: '4px', fontSize: '11.5px', color: '#777' }}>
+                            <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+                              <Clock size={12} /> {formatShortDate(cart.updated_at)}
+                            </span>
+                            {meta.city && (
+                              <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+                                <MapPin size={12} /> {meta.city}
+                              </span>
+                            )}
+                          </div>
+                          {cart.phone && (
+                            <div style={{ fontSize: '12px', color: '#555', marginTop: '3px' }}>
+                              📱 {cart.phone} {meta.email ? `• ${meta.email}` : ''}
+                            </div>
+                          )}
+                        </div>
+
+                        <button
+                          type="button"
+                          onClick={() => handleDeleteWebCart(cart.id)}
+                          title="Quitar carrito de la lista"
+                          style={{
+                            background: 'none',
+                            border: '1px solid #F3E4EA',
+                            borderRadius: '8px',
+                            padding: '6px',
+                            color: '#999',
+                            cursor: 'pointer'
+                          }}
+                        >
+                          <Trash2 size={14} />
+                        </button>
+                      </div>
+
+                      <div style={{
+                        backgroundColor: '#FAF5F7',
+                        borderRadius: '12px',
+                        padding: '10px 12px',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '6px',
+                        maxHeight: '190px',
+                        overflowY: 'auto'
+                      }}>
+                        {items.map((it, idx) => (
+                          <div key={`${it.id}-${idx}`} style={{
+                            display: 'flex',
+                            justifyContent: 'space-between',
+                            alignItems: 'center',
+                            gap: '8px',
+                            fontSize: '12.5px',
+                            borderBottom: idx < items.length - 1 ? '1px dashed #E8DCE1' : 'none',
+                            paddingBottom: idx < items.length - 1 ? '5px' : 0
+                          }}>
+                            <Link
+                              to={`/product/${it.id}`}
+                              style={{ color: '#3B3537', textDecoration: 'none', fontWeight: '600', flex: 1 }}
+                            >
+                              {it.qty}x {it.name}
+                            </Link>
+                            <span style={{ color: '#8A5B66', fontWeight: '700', whiteSpace: 'nowrap' }}>
+                              ${((Number(it.price) || 0) * (Number(it.qty) || 1)).toLocaleString('es-CO')}
+                            </span>
+                          </div>
+                        ))}
+                      </div>
+
+                      <div style={{
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        alignItems: 'center',
+                        paddingTop: '4px',
+                        marginTop: 'auto'
+                      }}>
+                        <span style={{ fontSize: '13px', fontWeight: '700', color: '#3B3537' }}>
+                          Total ({totalUnits} u.): <span style={{ color: '#8A5B66' }}>${total.toLocaleString('es-CO')}</span>
+                        </span>
+                        {waUrl && (
+                          <a
+                            href={waUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            style={{
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              gap: '5px',
+                              padding: '6px 12px',
+                              borderRadius: '999px',
+                              backgroundColor: '#25D366',
+                              color: '#FFFFFF',
+                              fontSize: '11.5px',
+                              fontWeight: '700',
+                              textDecoration: 'none'
+                            }}
+                          >
+                            <Phone size={12} /> Escribir
+                          </a>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        )}
+
+        {activeTab === 'customers' && (
+          <div style={{
+            backgroundColor: '#FFFFFF',
+            borderRadius: '20px',
+            padding: '24px',
+            boxShadow: '0 2px 12px rgba(0,0,0,0.04)',
+            border: '1px solid #EFE6EA',
+            marginBottom: '28px'
+          }}>
+            <div style={{
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              flexWrap: 'wrap',
+              gap: '12px',
+              marginBottom: '18px'
+            }}>
+              <div>
+                <h2 style={{ fontSize: '18px', fontWeight: '700', color: '#3B3537', margin: '0 0 4px' }}>
+                  Clientas Registradas en el Catálogo
+                </h2>
+                <p style={{ fontSize: '12.5px', color: '#777', margin: 0 }}>
+                  Usuarios que han creado cuenta en la tienda web ({webCustomers.length} registradas).
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={fetchWebCustomers}
+                disabled={customersLoading}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  padding: '9px 14px',
+                  borderRadius: '10px',
+                  border: 'none',
+                  backgroundColor: '#F9EEF2',
+                  color: '#8A5B66',
+                  fontSize: '12.5px',
+                  fontWeight: '700',
+                  cursor: customersLoading ? 'wait' : 'pointer'
+                }}
+              >
+                <RefreshCw size={14} className={customersLoading ? 'animate-spin' : ''} />
+                {customersLoading ? 'Actualizando...' : 'Actualizar Clientas'}
+              </button>
+            </div>
+
+            <div style={{ position: 'relative', marginBottom: '18px' }}>
+              <Search size={16} color="#888" style={{ position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)' }} />
+              <input
+                type="text"
+                placeholder="Buscar clienta por nombre, correo, teléfono, ciudad o dirección..."
+                value={customerSearch}
+                onChange={(e) => setCustomerSearch(e.target.value)}
+                style={{
+                  width: '100%',
+                  padding: '10px 14px 10px 38px',
+                  borderRadius: '12px',
+                  border: '1px solid #E5E0E2',
+                  fontSize: '13px',
+                  outline: 'none'
+                }}
+              />
+            </div>
+
+            {customersError && (
+              <div style={{ padding: '14px', borderRadius: '12px', backgroundColor: '#FEF2F2', color: '#991B1B', fontSize: '13px', marginBottom: '14px' }}>
+                {customersError}
+              </div>
+            )}
+
+            {customersLoading && webCustomers.length === 0 ? (
+              <div style={{ textAlign: 'center', padding: '40px 16px', color: '#8A5B66', fontSize: '14px' }}>
+                Cargando clientas registradas...
+              </div>
+            ) : filteredCustomers.length === 0 ? (
+              <div style={{ textAlign: 'center', padding: '40px 16px', color: '#888', fontSize: '14px' }}>
+                Aún no hay clientas registradas con cuenta web en Supabase.
+              </div>
+            ) : (
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '14px' }}>
+                {filteredCustomers.map(cust => {
+                  const meta = safeParseNotes(cust.notes);
+                  const waUrl = formatWaLink(
+                    cust.phone,
+                    `Hola ${cust.customerName || ''} 💕 Gracias por registrarte en Luna Viva.`
+                  );
+                  return (
+                    <div key={cust.id} style={{
+                      border: '1px solid #EFE6EA',
+                      borderRadius: '16px',
+                      padding: '16px',
+                      backgroundColor: '#FFFDFE',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: '8px'
+                    }}>
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '8px' }}>
+                        <strong style={{ fontSize: '15px', color: '#3B3537' }}>
+                          {cust.customerName || 'Sin nombre'}
+                        </strong>
+                        <span style={{ fontSize: '11px', color: '#8A5B66', fontWeight: '600', whiteSpace: 'nowrap' }}>
+                          {formatShortDate(meta.createdAt || cust.updated_at || cust.id)}
+                        </span>
+                      </div>
+
+                      {meta.email && (
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '12.5px', color: '#555' }}>
+                          <Mail size={13} color="#8A5B66" />
+                          <span style={{ wordBreak: 'break-all' }}>{meta.email}</span>
+                        </div>
+                      )}
+
+                      {cust.phone && (
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '12.5px', color: '#555' }}>
+                          <Phone size={13} color="#8A5B66" />
+                          <span>{cust.phone}</span>
+                        </div>
+                      )}
+
+                      {(meta.city || meta.address) && (
+                        <div style={{ display: 'flex', alignItems: 'flex-start', gap: '6px', fontSize: '12.5px', color: '#666' }}>
+                          <MapPin size={13} color="#8A5B66" style={{ marginTop: '2px', flexShrink: 0 }} />
+                          <span>
+                            {[meta.city, meta.address].filter(Boolean).join(' • ')}
+                          </span>
+                        </div>
+                      )}
+
+                      {waUrl && (
+                        <div style={{ marginTop: '4px' }}>
+                          <a
+                            href={waUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            style={{
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              gap: '5px',
+                              padding: '6px 12px',
+                              borderRadius: '999px',
+                              backgroundColor: '#25D366',
+                              color: '#FFFFFF',
+                              fontSize: '11.5px',
+                              fontWeight: '700',
+                              textDecoration: 'none'
+                            }}
+                          >
+                            <Phone size={12} /> Contactar por WhatsApp
+                          </a>
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        )}
+
+        {activeTab === 'catalog' && (<>
 
         {/* Barra de Modo Local Seguro & Sincronización */}
         <div style={{
@@ -1452,6 +2103,7 @@ export function AdminCatalogPage() {
             </div>
           )}
         </div>
+        </>)}
       </div>
     </div>
   );
