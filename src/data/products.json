@@ -17655,12 +17655,13 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Primer masmelo de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Primer con textura siliconada, diseñado para alisar la piel y difuminar la apariencia de los poros. Su acabado mate ayuda a controlar el brillo, por lo que es ideal para pieles mixtas a grasas. Su textura ligera se desliza fácilmente y requiere poca cantidad para lograr un efecto visible, ofreciendo un excelente rendimiento.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Trendy/Maquillaje/trendy - primer masmelo - producto.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Trendy/Maquillaje/trendy - primer masmelo - producto.webp",
+      "/catalogo-img/Trendy/Maquillaje/trendy - primer masmelo - textura.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
