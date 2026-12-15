@@ -20993,12 +20993,14 @@
     "stock": 4,
     "available": true,
     "isOut": false,
-    "description": "Lip balm hidratante kisses sin color de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Los lip balm Kisses son la clave para lograr unos labios suaves, brillantes y con ese acabado jugoso que nunca pasa de moda.\nVienen en 2 referencias que no aportan color, realzan la belleza natural de tus labios, aportando un brillo hermoso y una apariencia saludable.\nSu textura es cómoda, ligera y agradable de llevar durante el día, dejando los labios con una apariencia saludable y luminosa.\nAdemás, su práctico tamaño de bolsillo es perfecto para llevarlo contigo a todas partes y retocar cuando quieras.\nSe envían surtidos.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Trendy/Labios/trendy - lip balm kisses - producto.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Trendy/Labios/trendy - lip balm kisses - producto.webp",
+      "/catalogo-img/Trendy/Labios/trendy - lip balm kisses - rosa.webp",
+      "/catalogo-img/Trendy/Labios/trendy - lip balm kisses - morado.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
