@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useCart } from '../context/CartContext';
 import { useAuth } from '../context/AuthContext';
+import { trackProductEvent } from '../utils/popularity';
 import { Button } from '../components/ui/Button';
 import { ArrowLeft, MessageCircle, User, CheckCircle2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -65,6 +66,11 @@ export function CheckoutPage() {
 
     const waLink = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(orderDetails)}`;
     
+    // Registrar compras en el algoritmo de popularidad
+    cartItems.forEach(item => {
+      if (item?.id) trackProductEvent(item.id, 'purchase');
+    });
+
     // Abrir WhatsApp en otra pestaña
     window.open(waLink, '_blank');
     

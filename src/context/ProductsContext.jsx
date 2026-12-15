@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useState, useEffect, useCallback } from 'react';
 import initialProductsData from '../data/products.json';
+import { fetchTopPopularity, getLocalPopularityMap } from '../utils/popularity';
 
 const ProductsContext = createContext();
 
@@ -88,6 +89,7 @@ export function ProductsProvider({ children }) {
 
   const [loading, setLoading] = useState(false);
   const [lastSync, setLastSync] = useState(null);
+  const [popularityMap, setPopularityMap] = useState(() => getLocalPopularityMap());
 
   // Lista de cambios pendientes guardados localmente para sincronizar cuando Supabase esté disponible
   const [pendingSync, setPendingSync] = useState(() => {
@@ -284,8 +286,30 @@ export function ProductsProvider({ children }) {
     }
   }, []);
 
+  const refreshPopularity = useCallback(async () => {
+    const scores = await fetchTopPopularity(80);
+    setPopularityMap(prev => {
+      const next = { ...prev };
+      Object.entries(scores || {}).forEach(([id, sc]) => {
+        next[id] = Math.max(Number(next[id]) || 0, Number(sc) || 0);
+      });
+      return next;
+    });
+  }, []);
+
   useEffect(() => {
     fetchRealtimeProducts(false);
+    refreshPopularity();
+
+    const onPopularityUpdated = (e) => {
+      const { productId, points } = e?.detail || {};
+      if (!productId || !points) return;
+      setPopularityMap(prev => ({
+        ...prev,
+        [productId]: (Number(prev[productId]) || 0) + points
+      }));
+    };
+    window.addEventListener('lv-popularity-updated', onPopularityUpdated);
 
     // Consulta periódica cada 45 segundos para reflejar ventas y salidas en tiempo real cuidando cuota
     const interval = setInterval(() => {
@@ -295,17 +319,21 @@ export function ProductsProvider({ children }) {
     }, 45000);
 
     const onFocus = () => {
-      if (document.visibilityState === 'visible') fetchRealtimeProducts(true);
+      if (document.visibilityState === 'visible') {
+        fetchRealtimeProducts(true);
+        refreshPopularity();
+      }
     };
     window.addEventListener('focus', onFocus);
     window.addEventListener('online', onFocus);
 
     return () => {
       clearInterval(interval);
+      window.removeEventListener('lv-popularity-updated', onPopularityUpdated);
       window.removeEventListener('focus', onFocus);
       window.removeEventListener('online', onFocus);
     };
-  }, [fetchRealtimeProducts]);
+  }, [fetchRealtimeProducts, refreshPopularity]);
 
   const updateProductDetails = async (productId, fields) => {
     try {
@@ -552,7 +580,9 @@ export function ProductsProvider({ children }) {
       pendingSync,
       supabaseBlocked,
       syncPendingWithSupabase,
-      exportCatalogBackup
+      exportCatalogBackup,
+      popularityMap,
+      refreshPopularity
     }}>
       {children}
     </ProductsContext.Provider>

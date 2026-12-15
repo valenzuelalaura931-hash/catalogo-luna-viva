@@ -3,12 +3,15 @@ import { motion } from 'framer-motion';
 // Button removed as per user request
 // no icons needed
 import { Link, useLocation } from 'react-router-dom';
+import { trackProductEvent } from '../../utils/popularity';
 
 export function ProductCard({ product }) {
   const location = useLocation();
 
   const handleProductClick = () => {
     try {
+      const targetId = selectedVariant?.id || product?.id;
+      if (targetId) trackProductEvent(targetId, 'click');
       if (window.scrollY > 0) {
         sessionStorage.setItem('lv_shop_scroll', window.scrollY.toString());
       }

@@ -7,6 +7,7 @@ import { motion } from 'framer-motion';
 import { useCart } from '../context/CartContext';
 import { useAuth } from '../context/AuthContext';
 import { findProductVariants, parseProductVariant } from '../utils/productGrouping';
+import { trackProductEvent } from '../utils/popularity';
 
 export function ProductPage() {
   const { id } = useParams();
@@ -30,6 +31,13 @@ export function ProductPage() {
   const { isAdmin, openAuthModal } = useAuth();
 
   const product = products.find(p => p.id === id);
+
+  // Registrar vista/clic al abrir el producto (deduplicado por sesión)
+  useEffect(() => {
+    if (product?.id && !(product.hidden && !isAdmin)) {
+      trackProductEvent(product.id, 'click');
+    }
+  }, [product?.id, product?.hidden, isAdmin]);
 
   if (!product || (product.hidden && !isAdmin)) {
     return (
@@ -562,7 +570,12 @@ export function ProductPage() {
                 variant="outline"
                 size="lg"
                 disabled={product.stock <= 0}
-                onClick={() => product.stock > 0 && addToCart(product)}
+                onClick={() => {
+                  if (product.stock > 0) {
+                    trackProductEvent(product.id, 'cart_add');
+                    addToCart(product);
+                  }
+                }}
                 style={{
                   flexGrow: 1,
                   display: 'flex',
@@ -578,6 +591,7 @@ export function ProductPage() {
                   href={`https://wa.me/${phoneNumber}?text=${waMessage}`}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackProductEvent(product.id, 'purchase')}
                   style={{ flexGrow: 1 }}
                 >
                   <Button variant="primary" size="lg" fullWidth style={{

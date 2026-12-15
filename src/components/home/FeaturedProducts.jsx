@@ -1,14 +1,63 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import { Button } from '../ui/Button';
 import { useProducts } from '../../context/ProductsContext';
+import { groupProducts } from '../../utils/productGrouping';
+import { trackProductEvent } from '../../utils/popularity';
 
 export function FeaturedProducts() {
   const navigate = useNavigate();
-  const { products: allProducts } = useProducts();
-  // Get 4 bestsellers in stock that are not hidden
-  const products = allProducts.filter(p => !p.hidden && p.stock > 0 && p.isBestseller).slice(0, 4);
+  const { products: allProducts, popularityMap } = useProducts();
+
+  // Algoritmo de Favoritos: combina ventas/clics/carrito globales, stock real y diversidad (máx 1 card por línea de producto)
+  const products = useMemo(() => {
+    const eligible = allProducts.filter(p => {
+      if (!p || p.hidden) return false;
+      if ((Number(p.stock) || 0) <= 0) return false;
+      const img = String(p.mainImage || '');
+      if (!img || img.includes('Logo') || img.includes('banner candy bum')) return false;
+      return true;
+    });
+
+    const grouped = groupProducts(eligible);
+
+    const scored = grouped.map(group => {
+      const variants = Array.isArray(group.variants) && group.variants.length > 0 ? group.variants : [group];
+      const availableVariants = variants.filter(v => (Number(v.stock) || 0) > 0);
+      const bestVariant = [...availableVariants].sort((a, b) => {
+        const sa = Number(popularityMap?.[a.id]) || 0;
+        const sb = Number(popularityMap?.[b.id]) || 0;
+        if (sb !== sa) return sb - sa;
+        return (Number(b.stock) || 0) - (Number(a.stock) || 0);
+      })[0] || group.defaultVariant || variants[0] || group;
+
+      const totalScore = variants.reduce((sum, v) => sum + (Number(popularityMap?.[v.id]) || 0), 0);
+      const bestsellerBonus = variants.some(v => v.isBestseller) ? 0.5 : 0;
+
+      return {
+        id: bestVariant.id,
+        name: group.name || bestVariant.name,
+        brand: group.brand || bestVariant.brand,
+        price: Number(bestVariant.price) || Number(group.price) || 0,
+        mainImage: bestVariant.mainImage || group.mainImage,
+        score: totalScore + bestsellerBonus,
+        stock: Number(group.totalStock ?? bestVariant.stock) || 0
+      };
+    });
+
+    scored.sort((a, b) => {
+      if (b.score !== a.score) return b.score - a.score;
+      return b.stock - a.stock;
+    });
+
+    return scored.slice(0, 4);
+  }, [allProducts, popularityMap]);
+
+  const handleOpenProduct = (productId) => {
+    trackProductEvent(productId, 'click');
+    navigate(`/product/${productId}`);
+  };
 
   return (
     <section style={{ padding: 'var(--space-16) 0', backgroundColor: 'var(--rosa-suave)' }}>
@@ -26,7 +75,7 @@ export function FeaturedProducts() {
           {products.map((p, i) => (
             <motion.div
               key={p.id}
-              onClick={() => navigate(`/product/${p.id}`)}
+              onClick={() => handleOpenProduct(p.id)}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -50,7 +99,7 @@ export function FeaturedProducts() {
                 <h3 style={{ fontSize: 'var(--text-lg)', margin: 'var(--space-1) 0 var(--space-2)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{p.name}</h3>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                   <span style={{ fontWeight: '600', color: 'var(--text-primary)' }}>{p.price ? `$${p.price.toLocaleString()}` : 'Próximamente'}</span>
-                  <Button variant="secondary" size="sm" onClick={(e) => { e.stopPropagation(); navigate(`/product/${p.id}`); }}>Ver más</Button>
+                  <Button variant="secondary" size="sm" onClick={(e) => { e.stopPropagation(); handleOpenProduct(p.id); }}>Ver más</Button>
                 </div>
               </div>
             </motion.div>
