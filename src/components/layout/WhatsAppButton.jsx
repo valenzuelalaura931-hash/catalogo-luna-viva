@@ -34,13 +34,13 @@ export function WhatsAppButton() {
           position: fixed;
           bottom: 24px;
           right: 20px;
-          width: 85px;
+          width: 104px;
           z-index: 1000;
           cursor: pointer;
         }
         @media (max-width: 768px) {
           .floating-whatsapp-btn {
-            width: 62px !important;
+            width: 74px !important;
             bottom: 16px !important;
             right: 12px !important;
           }
