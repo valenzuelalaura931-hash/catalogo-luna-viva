@@ -6,7 +6,7 @@ import { ArrowLeft, MessageCircle, ShoppingBag, ChevronLeft, ChevronRight, Chevr
 import { motion } from 'framer-motion';
 import { useCart } from '../context/CartContext';
 import { useAuth } from '../context/AuthContext';
-import { findProductVariants, parseProductVariant } from '../utils/productGrouping';
+import { findProductVariants, parseProductVariant, groupProducts } from '../utils/productGrouping';
 import { trackProductEvent } from '../utils/popularity';
 
 export function ProductPage() {
@@ -27,7 +27,7 @@ export function ProductPage() {
   };
   const [activeTab, setActiveTab] = useState('description');
   const { addToCart } = useCart();
-  const { products } = useProducts();
+  const { products, popularityMap } = useProducts();
   const { isAdmin, openAuthModal } = useAuth();
 
   const product = products.find(p => p.id === id);
@@ -170,13 +170,64 @@ export function ProductPage() {
   };
 
 
-  // Productos relacionados (misma categoría, excluyendo el actual y sus variantes hermanas)
+  // Productos relacionados: algoritmo de popularidad, priorizando misma categoría y máximo 1 card por producto (sin repetir tonos)
   const relatedProducts = useMemo(() => {
-    const siblingIds = productVariantsInfo ? new Set(productVariantsInfo.variants.map(v => v.id)) : new Set([product.id]);
-    return products
-      .filter(p => !p.hidden && p.category === product.category && !siblingIds.has(p.id))
-      .slice(0, 4);
-  }, [products, product, productVariantsInfo]);
+    const siblingIds = productVariantsInfo
+      ? new Set(productVariantsInfo.variants.map(v => v.id))
+      : new Set([product.id]);
+    const currentBase = parseProductVariant(product).baseName.trim().toLowerCase();
+    const currentBrand = (product.brand || '').trim().toLowerCase();
+
+    const eligible = products
+      .filter(p => {
+        if (!p || p.hidden) return false;
+        if (siblingIds.has(p.id)) return false;
+        if ((Number(p.stock) || 0) <= 0) return false;
+        const img = String(p.mainImage || '');
+        if (!img || img.includes('Logo') || img.includes('banner candy bum')) return false;
+        return true;
+      })
+      .map(p => ({ ...p }));
+
+    const grouped = groupProducts(eligible).filter(group => {
+      const gBase = (group.name || '').trim().toLowerCase();
+      const gBrand = (group.brand || '').trim().toLowerCase();
+      return !(gBase === currentBase && gBrand === currentBrand);
+    });
+
+    const scored = grouped.map(group => {
+      const variants = Array.isArray(group.variants) && group.variants.length > 0 ? group.variants : [group];
+      const bestVariant = [...variants].sort((a, b) => {
+        const sa = Number(popularityMap?.[a.id]) || 0;
+        const sb = Number(popularityMap?.[b.id]) || 0;
+        if (sb !== sa) return sb - sa;
+        return (Number(b.stock) || 0) - (Number(a.stock) || 0);
+      })[0] || group.defaultVariant || variants[0] || group;
+
+      const totalScore = variants.reduce((sum, v) => sum + (Number(popularityMap?.[v.id]) || 0), 0);
+      const bestsellerBonus = variants.some(v => v.isBestseller) ? 0.5 : 0;
+      const sameCategory = group.category === product.category ? 1 : 0;
+
+      return {
+        id: bestVariant.id,
+        name: group.name || bestVariant.name,
+        brand: group.brand || bestVariant.brand,
+        price: Number(bestVariant.price) || Number(group.price) || 0,
+        mainImage: bestVariant.mainImage || group.mainImage,
+        sameCategory,
+        score: totalScore + bestsellerBonus,
+        stock: Number(group.totalStock ?? bestVariant.stock) || 0
+      };
+    });
+
+    scored.sort((a, b) => {
+      if (b.sameCategory !== a.sameCategory) return b.sameCategory - a.sameCategory;
+      if (b.score !== a.score) return b.score - a.score;
+      return b.stock - a.stock;
+    });
+
+    return scored.slice(0, 4);
+  }, [products, product, productVariantsInfo, popularityMap]);
 
   const phoneNumber = "573218839425"; // Número oficial
   const isToneType = productVariantsInfo?.isTone !== false;
@@ -619,23 +670,35 @@ export function ProductPage() {
               gap: 'var(--space-6)'
             }}>
               {relatedProducts.map((p) => (
-                <div key={p.id} style={{
-                  backgroundColor: 'white',
-                  borderRadius: 'var(--radius-lg)',
-                  overflow: 'hidden',
-                  boxShadow: 'var(--shadow-sm)',
-                  display: 'flex',
-                  flexDirection: 'column'
-                }}>
-                  <div style={{ height: '200px', backgroundImage: `url('${p.mainImage}')`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
+                <div
+                  key={p.id}
+                  onClick={() => {
+                    trackProductEvent(p.id, 'click');
+                    navigate(`/product/${p.id}`);
+                  }}
+                  style={{
+                    backgroundColor: 'white',
+                    borderRadius: 'var(--radius-lg)',
+                    overflow: 'hidden',
+                    boxShadow: 'var(--shadow-sm)',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    cursor: 'pointer'
+                  }}
+                >
+                  <div style={{ height: '200px', overflow: 'hidden', backgroundColor: '#FFF5F8' }}>
+                    <img
+                      src={p.mainImage}
+                      alt={p.name}
+                      style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                    />
+                  </div>
                   <div style={{ padding: 'var(--space-4)', display: 'flex', flexDirection: 'column', flexGrow: 1 }}>
                     <span style={{ fontSize: 'var(--text-xs)', color: 'var(--text-secondary)', textTransform: 'uppercase' }}>{p.brand}</span>
                     <h3 style={{ fontSize: 'var(--text-base)', margin: 'var(--space-1) 0 var(--space-2)' }}>{p.name}</h3>
                     <div style={{ marginTop: 'auto', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                       <span style={{ fontWeight: '600' }}>{p.price ? `$ ${p.price.toLocaleString('es-CO')}` : '[PRECIO]'}</span>
-                      <Link to={`/product/${p.id}`}>
-                        <Button variant="secondary" size="sm">Ver</Button>
-                      </Link>
+                      <Button variant="secondary" size="sm">Ver</Button>
                     </div>
                   </div>
                 </div>
