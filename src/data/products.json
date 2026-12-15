@@ -21293,5 +21293,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1828",
+    "sku": "LV-1828",
+    "barcode": "610985567001",
+    "name": "Splash x100ml Berry crush",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 20000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "BERRY CRUSH – BODY SPLASH 🍓💖\n\nTu aroma frutal favorito para llevar a todas partes. Berry Crush tiene una fragancia dulce y deliciosa inspirada en la irresistible mezcla de frutos rojos, perfecta para darle a tu día un toque fresco y encantador. 🍒✨\n\nSu tamaño compacto es ideal para llevar en la cartera o la cosmetiquera y refrescarte con tu aroma favorito cuando quieras. 👜💖\n\nAROMA: Berry Crush / Frutos rojos 🍓\nCONTENIDO: 100 ml",
+    "benefits": "🍓 Aroma dulce y frutal a frutos rojos.\n💦 Frescura instantánea.\n👜 Tamaño mini, ideal para llevar contigo.\n✨ Perfecto para reaplicar durante el día.\n💕 ¡Un aroma que te hará sentir irresistible!",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - splash corporal berry crush 100ml.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - splash corporal berry crush 100ml.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
