@@ -21317,5 +21317,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1829",
+    "sku": "LV-1829",
+    "barcode": "610985566660",
+    "name": "Splash nuevo x200ml Coco paradise",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 29000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "🥥 COCO PARADISE – SPLASH CORPORAL 🌴✨\n\nDisfruta una fragancia tropical, dulce y deliciosa con Coco Paradise, un splash corporal diseñado para perfumar y refrescar la piel y el cabello con un aroma inspirado en la irresistible suavidad del coco. 🥥🏖️✨\n\nSu fórmula ligera es ideal para utilizar después del baño o en cualquier momento del día, dejando una sensación fresca y un aroma agradable. Además, su presentación de 200 ml es perfecta para disfrutar de tu fragancia favorita todos los días. 💦🌸\n\nAROMA: Coco Paradise / Coco 🥥\nCONTENIDO: 200 ml / 6.7 fl oz",
+    "benefits": "🥥 Aroma tropical, dulce y delicioso a coco\n✨ Diseñado para perfumar y refrescar piel y cabello\n💦 Fórmula ligera ideal para después del baño o cualquier momento del día\n🌸 Presentación de 200 ml perfecta para uso diario",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - splash nuevo 200ml coco paradise.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - splash nuevo 200ml coco paradise.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
