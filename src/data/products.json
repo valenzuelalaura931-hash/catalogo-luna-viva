@@ -17605,12 +17605,13 @@
     "stock": 4,
     "available": true,
     "isOut": false,
-    "description": "Doypack fijador cosmic de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "Una presentación práctica del Fijador Cosmic Night en sachet. Por su tamaño, permite llenar dos tarros de Cosmic Night. Ayuda a prolongar la duración del maquillaje y mejora su adherencia a la piel. Es ideal para todo tipo de piel y deja un acabado mate.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Trendy/Maquillaje/trendy - doypack fijador cosmic - frente.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Trendy/Maquillaje/trendy - doypack fijador cosmic - frente.webp",
+      "/catalogo-img/Trendy/Maquillaje/trendy - doypack fijador cosmic - perfil.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
