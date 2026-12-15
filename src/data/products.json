@@ -21215,5 +21215,59 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1824",
+    "sku": "LV-1824",
+    "barcode": "736372335838",
+    "name": "Lip gloss adiction tono 02",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 16000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "💋✨ Lip Gloss Addiction de Purpure: brillo irresistible, labios hidratados y efecto húmedo en solo una pasada. Sus tonos impactantes dejan tus labios radiantes, jugosos y con acabado espejo.",
+    "benefits": "🪞 Acabado espejo: brillo de alto impacto.\n💧 Labios hidratados y con efecto húmedo.\n⚡ Una sola pasada: resultado inmediato.",
+    "howToUse": "Aplica directamente sobre los labios desde el centro hacia las comisuras. Úsalo solo o sobre tu labial favorito.",
+    "mainImage": "/catalogo-img/Purpure/labios/purpure - lip gloss adiction - tono 02.avif",
+    "images": [
+      "/catalogo-img/Purpure/labios/purpure - lip gloss adiction - tono 02.avif",
+      "/catalogo-img/Purpure/labios/purpure - lip gloss adiction - tono 03.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "02",
+    "toneImage": "/catalogo-img/Purpure/labios/purpure - lip gloss adiction - tono 02.avif"
+  },
+  {
+    "id": "LV-1825",
+    "sku": "LV-1825",
+    "barcode": "736372335838",
+    "name": "Lip gloss adiction tono 03",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 16000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "💋✨ Lip Gloss Addiction de Purpure: brillo irresistible, labios hidratados y efecto húmedo en solo una pasada. Sus tonos impactantes dejan tus labios radiantes, jugosos y con acabado espejo.",
+    "benefits": "🪞 Acabado espejo: brillo de alto impacto.\n💧 Labios hidratados y con efecto húmedo.\n⚡ Una sola pasada: resultado inmediato.",
+    "howToUse": "Aplica directamente sobre los labios desde el centro hacia las comisuras. Úsalo solo o sobre tu labial favorito.",
+    "mainImage": "/catalogo-img/Purpure/labios/purpure - lip gloss adiction - tono 03.avif",
+    "images": [
+      "/catalogo-img/Purpure/labios/purpure - lip gloss adiction - tono 03.avif",
+      "/catalogo-img/Purpure/labios/purpure - lip gloss adiction - tono 02.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "03",
+    "toneImage": "/catalogo-img/Purpure/labios/purpure - lip gloss adiction - tono 03.avif"
   }
 ]
