@@ -21391,5 +21391,30 @@
     "hidden": false,
     "tone": "02",
     "toneImage": "/catalogo-img/Purpure/labios/purpure - tinta strawb - tono 02.avif"
+  },
+  {
+    "id": "LV-1822",
+    "sku": "LV-1822",
+    "barcode": "677144890288",
+    "name": "Lip combo choco babe",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 26000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "isKit": true,
+    "description": "🍫💋 Consigue unos labios irresistibles con el Lip Combo Choco Babe de Purpure, el dúo perfecto para lograr el efecto Chocolate Kiss. Incluye un lápiz delineador y un lip gloss en un rico tono chocolate, con una tapa en forma de corazón súper linda. Viene en caja, ideal para consentirte o regalar. 🎁\n\nIncluye:\n✏️ Lápiz delineador Choco Babe: define y da forma a tus labios.\n💄 Lip Gloss Choco Babe: brillo en tono chocolate con tapa de corazón.",
+    "benefits": "🍫 Efecto Chocolate Kiss: labios definidos con un acabado jugoso.\n💋 Dúo combinado: el delineador y el gloss están pensados para usarse juntos.\n✨ Brillo irresistible que realza tus labios.\n🎁 Caja de regalo lista para sorprender.",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Purpure/labios/purpure - lip combo choco babe.avif",
+    "images": [
+      "/catalogo-img/Purpure/labios/purpure - lip combo choco babe.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
