@@ -20712,12 +20712,16 @@
     "stock": 5,
     "available": true,
     "isOut": false,
-    "description": "Kit de brochas piel luxe de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "¡Todo lo que necesitas para una piel impecable! El Kit de Piel Luxé reúne las herramientas esenciales para lograr una aplicación uniforme y un maquillaje bien difuminado. Incluye una brocha para base, ideal para distribuir el producto y conseguir una cobertura homogénea; una brocha para corrector, perfecta para trabajar zonas específicas y pequeños detalles; y dos borlas suaves que facilitan la aplicación y los retoques de polvos. Su presentación combina funcionalidad y elegancia, convirtiéndose en el complemento ideal para perfeccionar tu maquillaje y llevar tus herramientas favoritas siempre contigo.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Trendy/Accesorios/trendy - kit brochas piel luxe - producto.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Trendy/Accesorios/trendy - kit brochas piel luxe - producto.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - kit brochas piel luxe - base.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - kit brochas piel luxe - corrector.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - kit brochas piel luxe - borla.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - kit brochas piel luxe - borla textura.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
