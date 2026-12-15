@@ -240,7 +240,7 @@ export function ShopPage() {
   const hasActiveFilters = selectedCategory !== 'Todas' || selectedBrand !== 'Todas' || Boolean(searchQuery);
 
   return (
-    <div style={{ backgroundColor: 'var(--bg-primary)', minHeight: '100vh', padding: 'var(--space-6) 0' }}>
+    <div style={{ backgroundColor: '#FDE8F0', minHeight: '100vh', padding: 'var(--space-6) 0' }}>
       <div className="container">
 
         {/* Categorías (Pills limpias) */}
