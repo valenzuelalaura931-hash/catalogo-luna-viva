@@ -21416,5 +21416,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1830",
+    "sku": "LV-1830",
+    "barcode": "610985567025",
+    "name": "Aceite corporal Berry crush",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 29900,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "BERRY CRUSH – ACEITE CORPORAL 🍓💖\n\n¡Antójate de una piel suave, luminosa y con un aroma irresistible! Berry Crush Body Oil es un aceite corporal con delicioso aroma a frutos rojos que nutre tu piel y la deja con un acabado radiante y una sensación sedosa.\n\nSu textura ligera se desliza fácilmente sobre la piel y su práctico dispensador tipo bomba te permite aplicar la cantidad justa, sin desperdicios. Ideal para consentirte después del baño y lucir una piel que brilla y huele delicioso todo el día. ✨\n\nAROMA: Berry Crush / Frutos rojos\nCONTENIDO: 150 ml",
+    "benefits": "💧 Ayuda a mantener la piel nutrida, hidratada y suave.\n✨ Deja un acabado luminoso y radiante.\n🍒 Aroma dulce y frutal a frutos rojos.\n🧴 Textura ligera, fácil de aplicar y esparcir.\n💕 Perfecto para tu rutina diaria de cuidado corporal.",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - aceite corporal berry crush.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - aceite corporal berry crush.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
