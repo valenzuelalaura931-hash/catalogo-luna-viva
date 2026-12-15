@@ -17886,12 +17886,14 @@
     "stock": 5,
     "available": true,
     "isOut": false,
-    "description": "Iluminador x3 Cloud de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "¡Dale un glowy espectacular a tu piel con este trío de iluminadores!\nConsigue una piel radiante y el brilli brilli perfecto con este set de 3 iluminadores en tonos: rosa tornasol, dorado y plateado.\n- Textura suave y de excelente pigmentación.\n- Acabado luminoso y natural.\n- Empaque compacto, ideal para llevar en tu cartera o cosmetiquera.\n- Se difumina fácilmente, dejando la piel tersa y con efecto glow.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Trendy/Maquillaje/trendy - iluminador x3 cloud - producto.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Trendy/Maquillaje/trendy - iluminador x3 cloud - producto.webp",
+      "/catalogo-img/Trendy/Maquillaje/trendy - iluminador x3 cloud - abierto.webp",
+      "/catalogo-img/Trendy/Maquillaje/trendy - iluminador x3 cloud - swatches.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
