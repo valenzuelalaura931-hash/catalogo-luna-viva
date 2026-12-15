@@ -154,8 +154,14 @@ export function ProductsProvider({ children }) {
               }
             } catch (e) {}
 
-            // Actualizar stock y precio en tiempo real SIN sobrescribir nunca las fotos/descripciones de products.json
-            const updated = prevProducts.map(prod => {
+            // Actualizar stock y precio en tiempo real y ocultar/eliminar los borrados del inventario POS
+            // (solo filtramos si Supabase respondió un catálogo completo para evitar borrados por respuestas parciales)
+            const shouldPruneDeleted = remoteList.length >= 100;
+            const activePrevProducts = shouldPruneDeleted
+              ? prevProducts.filter(prod => remoteMap.has(prod.id))
+              : prevProducts;
+
+            const updated = activePrevProducts.map(prod => {
               const remote = remoteMap.get(prod.id);
               const canon = canonicalMap.get(prod.id);
               const stock = remote ? (Number(remote.stock) || 0) : prod.stock;

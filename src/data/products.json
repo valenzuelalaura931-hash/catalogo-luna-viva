@@ -5092,30 +5092,6 @@
     "toneImage": "/catalogo-img/Sara marin/maquillaje/sara marin - pestanas de tira - ref 116.avif"
   },
   {
-    "id": "LV-1207",
-    "sku": "LV-1207",
-    "barcode": "6968902212157",
-    "name": "Pestañas punto a punto",
-    "brand": "Bloomshell",
-    "category": "Maquillaje",
-    "subcategory": "Maquillaje",
-    "price": 8500,
-    "stock": 1,
-    "available": true,
-    "isOut": false,
-    "description": "Pestañas de tira de la marca Bloomshell. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/catalogo-img/Bloomshell/encrespadores/bloomshell-encrespador de pestañas - bloom amore curl.webp",
-    "images": [
-      "/catalogo-img/Bloomshell/encrespadores/bloomshell-encrespador de pestañas - bloom amore curl.webp"
-    ],
-    "lunaRecommends": true,
-    "isNew": false,
-    "isBestseller": false,
-    "hidden": false
-  },
-  {
     "id": "LV-1208",
     "sku": "LV-1208",
     "barcode": "25949320682",
@@ -15141,30 +15117,6 @@
     "images": [
       "/catalogo-img/Otros/corporal/otros - splash corporal islenita coqueta - frente.webp",
       "/catalogo-img/Otros/corporal/otros - splash corporal islenita coqueta - coco masmelo.webp"
-    ],
-    "lunaRecommends": false,
-    "isNew": false,
-    "isBestseller": false,
-    "hidden": false
-  },
-  {
-    "id": "LV-1589",
-    "sku": "LV-1589",
-    "barcode": "7701136558467",
-    "name": "Pinza aplicador de pestañas",
-    "brand": "Sara marin",
-    "category": "Accesorios de Maquillaje",
-    "subcategory": "Accesorios de Maquillaje",
-    "price": 16500,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
-    "description": "Pinza aplicador de pestañas de la marca Sara marin. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
-    "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
-    "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/beauty blender.webp",
-    "images": [
-      "/img/beauty blender.webp"
     ],
     "lunaRecommends": false,
     "isNew": false,
