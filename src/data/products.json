@@ -21440,5 +21440,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1831",
+    "sku": "LV-1831",
+    "barcode": "610985567018",
+    "name": "Splash nuevo x200ml Berry crush",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 29000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "🍓 BERRY CRUSH – SPLASH CORPORAL 💖✨\n\nDisfruta una fragancia dulce, frutal y deliciosa con Berry Crush, un splash corporal diseñado para perfumar y refrescar la piel y el cabello con un aroma inspirado en la irresistible mezcla de frutos rojos. 🍓🍒✨\n\nSu fórmula ligera es ideal para utilizar después del baño o en cualquier momento del día, dejando una sensación fresca y un aroma agradable. Además, su presentación de 200 ml es perfecta para disfrutar de tu fragancia favorita todos los días. 💦🌸\n\nAROMA: Berry Crush / Frutos rojos 🍓\nCONTENIDO: 200 ml / 6.7 fl oz",
+    "benefits": "🍓 Aroma dulce, frutal y delicioso a frutos rojos\n✨ Diseñado para perfumar y refrescar piel y cabello\n💦 Fórmula ligera ideal para después del baño o cualquier momento del día\n🌸 Presentación de 200 ml perfecta para uso diario",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - splash nuevo 200ml berry crush.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - splash nuevo 200ml berry crush.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
