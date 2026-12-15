@@ -17706,12 +17706,13 @@
     "stock": 3,
     "available": true,
     "isOut": false,
-    "description": "Fijador cosmic night x100ml de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "¡Que tu maquillaje dure tanto como tus planes! El fijador Cosmic ayuda a mantener tu maquillaje intacto por más tiempo, protegiéndolo del calor, la humedad y el desgaste natural del día. Es un spray ligero que se distribuye uniformemente sobre el rostro, ayudando a sellar el maquillaje sin dejar sensación pesada. Además, su acabado mate contribuye a controlar el exceso de brillo para que tu piel luzca fresca y tu maquillaje impecable durante horas. Rápido secado y excelente duración. Un imprescindible para quienes buscan mayor duración y un acabado más pulido en su maquillaje.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Trendy/Maquillaje/trendy - fijador cosmic night - producto.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Trendy/Maquillaje/trendy - fijador cosmic night - producto.webp",
+      "/catalogo-img/Trendy/Maquillaje/trendy - fijador cosmic night - atomizador.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
