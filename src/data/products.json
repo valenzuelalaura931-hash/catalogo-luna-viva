@@ -21341,5 +21341,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1820",
+    "sku": "LV-1820",
+    "barcode": "770850548352",
+    "name": "Mini gloss choco kiss",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 8000,
+    "stock": 5,
+    "available": true,
+    "isOut": false,
+    "description": "🍫💋 Consiente tus labios con el Mini Lip Gloss Choco Kiss de Purpure, un gloss en tamaño mini inspirado en el chocolate que le da a tus labios un brillo jugoso y un look irresistible. ✨\n\nCONTENIDO: 7 ml / 0.24 fl oz",
+    "benefits": "✨ Brillo jugoso para labios radiantes.\n🍫 Inspirado en el chocolate, dulce y coqueto.\n🧴 Práctico tubo fácil de aplicar.\n👜 Tamaño mini, ideal para llevar en tu bolso o cosmetiquera.",
+    "howToUse": "Aplica directamente sobre los labios desde el centro hacia las comisuras. Úsalo solo o sobre tu labial favorito.",
+    "mainImage": "/catalogo-img/Purpure/labios/purpure - mini gloss choco kiss.avif",
+    "images": [
+      "/catalogo-img/Purpure/labios/purpure - mini gloss choco kiss.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
