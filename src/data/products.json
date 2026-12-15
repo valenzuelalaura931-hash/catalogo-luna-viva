@@ -17680,12 +17680,14 @@
     "stock": 2,
     "available": true,
     "isOut": false,
-    "description": "Trio cupcake de la marca Trendy. Producto 100% original garantizado por Luna Viva Boutique Calarcá.",
+    "description": "El combo perfecto que todo maquillaje de piel necesita.\n\nEste kit tiene textura en polvo, la cual se funde perfectamente con tu maquillaje y deja una sensación de terciopelo en el rostro.\nIncluye un contorno de subtono grisáceo, el cual permite esculpir y definir tus facciones.\nEl rubor es un tono durazno que complementa perfecto al contorno.\nEl iluminador viene en tono champaña para dar un pop de brillo hermoso a tu maquillaje.",
     "benefits": "Fórmula de alta fijación y calidad certificada. Ideal para tu rutina diaria de belleza y cuidado.",
     "howToUse": "Aplicar suavemente según necesidad. Conservar en un lugar fresco y protegido de la luz directa.",
-    "mainImage": "/img/Logo luna sin fondo.png",
+    "mainImage": "/catalogo-img/Trendy/Maquillaje/trendy - trio cupcake - producto.webp",
     "images": [
-      "/img/Logo luna sin fondo.png"
+      "/catalogo-img/Trendy/Maquillaje/trendy - trio cupcake - producto.webp",
+      "/catalogo-img/Trendy/Maquillaje/trendy - trio cupcake - abierto.webp",
+      "/catalogo-img/Trendy/Maquillaje/trendy - trio cupcake - swatches.webp"
     ],
     "lunaRecommends": false,
     "isNew": true,
