@@ -21683,5 +21683,35 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1840",
+    "sku": "LV-1840",
+    "barcode": "7709349076044",
+    "name": "Kit de labios princesas",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Kits",
+    "price": 30000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "isKit": true,
+    "description": "👑✨ KIT DE LABIOS PRINCESAS – DISNEY PRINCESAS X TRENDY 💋💖\n\n¡Toda la magia en tus labios!\n\n• Este kit está inspirado en Disney Princesas y reúne todo lo que necesitas para que estén definidos y brillantes.\n• Incluye un lápiz retráctil de textura suave y a prueba de agua. También viene un gloss en tono nude que se desliza fácilmente sobre tus labios, brindando un efecto visual más voluminoso.\n• Su fórmula ligera aporta un brillo hermoso, uniforme y tiene un aroma delicioso.\n• Ideal para llevar en tu bolso y retocar tu maquillaje en cualquier momento del día.",
+    "benefits": "✏️ Incluye lápiz retráctil suave a prueba de agua + gloss líquido tono nude\n💋 Efecto visual más voluminoso con brillo uniforme y aroma delicioso\n🪶 Fórmula ligera y cómoda ideal para retocar durante el día\n👑 Edición especial Disney Princesas",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Trendy/Kits/trendy - kit labios princesas - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Kits/trendy - kit labios princesas - 1.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit labios princesas - 2.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit labios princesas - 3.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit labios princesas - 4.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit labios princesas - 5.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit labios princesas - 6.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
