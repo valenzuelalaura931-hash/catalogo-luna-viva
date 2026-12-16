@@ -21713,5 +21713,63 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1841",
+    "sku": "LV-1841",
+    "barcode": "7709228312928",
+    "name": "Cosmetiquera Plegable tono Morada",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 26000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "👜 COSMETIQUERA PLEGABLE – TRENDY ✨💖\n\nNada se compara con la tranquilidad de tener tu maquillaje ordenado. Esta cosmetiquera plegable te da la mano para guardar todo: contiene 3 bolsillos internos (1 con cremallera, 1 doble y 1 grande con borde de caucho) y dos espacios muy amplios.\n\nSu cremallera diagonal te permite guardarla con mayor facilidad y optimizar el espacio en tu bolso. Solo guarda tus productos y despliégala cuando la necesites. Es el accesorio ideal para organizar todo tu maquillaje y tener tus esenciales a la mano.",
+    "benefits": "👜 3 bolsillos internos (1 con cremallera, 1 doble y 1 grande con borde de caucho) + 2 espacios amplios\n✨ Cremallera diagonal plegable para optimizar espacio en tu bolso\n🎨 Disponible en color Morada y Rosada",
+    "howToUse": "¡Un súper tip: cuida tu Cosmetiquera Plegable almacenándola en un lugar limpio, fresco y libre de contaminación, no cerca de fuentes de calor ni de olor para que te rinda al máximo y te dure muchísimo tiempo!",
+    "mainImage": "/catalogo-img/Trendy/Accesorios/trendy - cosmetiquera plegable - morada 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Accesorios/trendy - cosmetiquera plegable - morada 1.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - cosmetiquera plegable - morada 2.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - cosmetiquera plegable - rosada 1.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - cosmetiquera plegable - rosada 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "Morada",
+    "toneImage": "/catalogo-img/Trendy/Accesorios/trendy - cosmetiquera plegable - morada 1.webp"
+  },
+  {
+    "id": "LV-1842",
+    "sku": "LV-1842",
+    "barcode": "7708908431027",
+    "name": "Cosmetiquera Plegable tono Rosada",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 26000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "👜 COSMETIQUERA PLEGABLE – TRENDY ✨💖\n\nNada se compara con la tranquilidad de tener tu maquillaje ordenado. Esta cosmetiquera plegable te da la mano para guardar todo: contiene 3 bolsillos internos (1 con cremallera, 1 doble y 1 grande con borde de caucho) y dos espacios muy amplios.\n\nSu cremallera diagonal te permite guardarla con mayor facilidad y optimizar el espacio en tu bolso. Solo guarda tus productos y despliégala cuando la necesites. Es el accesorio ideal para organizar todo tu maquillaje y tener tus esenciales a la mano.",
+    "benefits": "👜 3 bolsillos internos (1 con cremallera, 1 doble y 1 grande con borde de caucho) + 2 espacios amplios\n✨ Cremallera diagonal plegable para optimizar espacio en tu bolso\n🎨 Disponible en color Morada y Rosada",
+    "howToUse": "¡Un súper tip: cuida tu Cosmetiquera Plegable almacenándola en un lugar limpio, fresco y libre de contaminación, no cerca de fuentes de calor ni de olor para que te rinda al máximo y te dure muchísimo tiempo!",
+    "mainImage": "/catalogo-img/Trendy/Accesorios/trendy - cosmetiquera plegable - rosada 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Accesorios/trendy - cosmetiquera plegable - rosada 1.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - cosmetiquera plegable - rosada 2.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - cosmetiquera plegable - morada 1.webp",
+      "/catalogo-img/Trendy/Accesorios/trendy - cosmetiquera plegable - morada 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "Rosada",
+    "toneImage": "/catalogo-img/Trendy/Accesorios/trendy - cosmetiquera plegable - rosada 1.webp"
   }
 ]
