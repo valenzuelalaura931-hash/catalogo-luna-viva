@@ -21628,5 +21628,32 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1838",
+    "sku": "LV-1838",
+    "barcode": "7709322768898",
+    "name": "Tinta de labios princesas/Bella",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 20000,
+    "stock": 7,
+    "available": true,
+    "isOut": false,
+    "description": "🌹 TINTA DE LABIOS BELLA – DISNEY PRINCESAS X TRENDY 👑💋\n\nLa tinta de labios inspirada en Disney Princesas que faltaba en tu colección.\n\n• Aporta un tono borgoña rojizo a tus labios que, gracias a su textura ligera, puedes difuminar suavemente y construir su intensidad según el look que desees.\n• Resalta tus labios mientras crea un acabado fresco y duradero, ideal para el día o la noche.\n• Su empaque es hermoso y muy girly, con el tamaño perfecto para llevar en tu cosmetiquera o bolso.",
+    "benefits": "💋 Tono borgoña rojizo de intensidad modulable\n🪶 Textura ligera fácil de difuminar con acabado fresco y duradero\n👑 Edición Disney Princesas Bella con empaque súper girly\n👜 Tamaño práctico ideal para llevar en tu bolso o cosmetiquera",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Trendy/Labios/trendy - tinta labios princesas bella - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Labios/trendy - tinta labios princesas bella - 1.webp",
+      "/catalogo-img/Trendy/Labios/trendy - tinta labios princesas bella - 2.webp",
+      "/catalogo-img/Trendy/Labios/trendy - tinta labios princesas bella - 3.webp",
+      "/catalogo-img/Trendy/Labios/trendy - tinta labios princesas bella - 4.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
