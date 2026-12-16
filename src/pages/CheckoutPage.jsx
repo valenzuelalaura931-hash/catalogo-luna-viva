@@ -8,12 +8,15 @@ import { Link } from 'react-router-dom';
 
 export function CheckoutPage() {
   const { cartItems, cartTotal, clearCart } = useCart();
-  const { currentUser, openAuthModal } = useAuth();
+  const { currentUser, openAuthModal, saveCheckoutCustomer } = useAuth();
+  const [createAccount, setCreateAccount] = useState(false);
   const [formData, setFormData] = useState({
     name: currentUser?.name || '',
     phone: currentUser?.phone || '',
     address: currentUser?.address || '',
     city: currentUser?.city || 'Calarcá',
+    email: currentUser?.email || '',
+    password: '',
     paymentMethod: 'nequi',
     notes: ''
   });
@@ -25,7 +28,8 @@ export function CheckoutPage() {
         name: prev.name || currentUser.name || '',
         phone: prev.phone || currentUser.phone || '',
         address: prev.address || currentUser.address || '',
-        city: prev.city || currentUser.city || 'Calarcá'
+        city: prev.city || currentUser.city || 'Calarcá',
+        email: prev.email || currentUser.email || ''
       }));
     }
   }, [currentUser]);
@@ -44,8 +48,9 @@ export function CheckoutPage() {
     const phoneNumber = "573218839425"; // Número oficial
     let orderDetails = `*NUEVO PEDIDO LUNA VIVA BEAUTY*\n\n`;
     orderDetails += `*Cliente:* ${formData.name}\n`;
-    if (currentUser?.email) {
-      orderDetails += `*Email registrado:* ${currentUser.email}\n`;
+    const customerEmail = currentUser?.email || (createAccount ? formData.email.trim().toLowerCase() : '');
+    if (customerEmail) {
+      orderDetails += `*Email:* ${customerEmail}\n`;
     }
     orderDetails += `*Teléfono:* ${formData.phone}\n`;
     orderDetails += `*Dirección:* ${formData.address}, ${formData.city}\n`;
@@ -65,13 +70,27 @@ export function CheckoutPage() {
     }
 
     const waLink = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(orderDetails)}`;
+
+    // Guardar o actualizar automáticamente a la clienta en Supabase (con o sin contraseña) sin frenar el pedido
+    if (typeof saveCheckoutCustomer === 'function') {
+      saveCheckoutCustomer({
+        name: formData.name,
+        phone: formData.phone,
+        address: formData.address,
+        city: formData.city,
+        email: createAccount ? formData.email : '',
+        password: createAccount ? formData.password : '',
+        createAccount,
+        orderTotal: cartTotal
+      });
+    }
     
     // Registrar compras en el algoritmo de popularidad
     cartItems.forEach(item => {
       if (item?.id) trackProductEvent(item.id, 'purchase');
     });
 
-    // Abrir WhatsApp en otra pestaña
+    // Abrir WhatsApp en otra pestaña inmediatamente (evita bloqueadores de popups)
     window.open(waLink, '_blank');
     
     // Limpiar carrito después de enviar
@@ -244,6 +263,66 @@ export function CheckoutPage() {
                   style={{ padding: '8px 12px', border: '1px solid var(--rosa-suave)', borderRadius: 'var(--radius-md)', minHeight: '80px', fontFamily: 'var(--font-body)' }}
                 />
               </div>
+
+              {!currentUser && (
+                <div style={{
+                  backgroundColor: '#FFF5F8',
+                  border: '1px solid #FEDDE6',
+                  borderRadius: '12px',
+                  padding: '12px 14px',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '10px'
+                }}>
+                  <label style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '10px',
+                    cursor: 'pointer',
+                    fontSize: '13px',
+                    fontWeight: '600',
+                    color: '#3B3537'
+                  }}>
+                    <input
+                      type="checkbox"
+                      checked={createAccount}
+                      onChange={(e) => setCreateAccount(e.target.checked)}
+                      style={{ width: '16px', height: '16px', accentColor: '#8A5B66', cursor: 'pointer' }}
+                    />
+                    <span>Guardar mis datos para futuras compras (crear cuenta opcional)</span>
+                  </label>
+
+                  {createAccount && (
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '10px' }}>
+                      <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                        <label style={{ fontSize: '12px', fontWeight: '500', color: '#555' }}>Correo electrónico</label>
+                        <input
+                          type="email"
+                          name="email"
+                          required={createAccount}
+                          value={formData.email}
+                          onChange={handleChange}
+                          placeholder="tu@correo.com"
+                          style={{ padding: '8px 10px', border: '1px solid #E5D5DC', borderRadius: '8px', fontSize: '13px', backgroundColor: '#FFFFFF' }}
+                        />
+                      </div>
+                      <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                        <label style={{ fontSize: '12px', fontWeight: '500', color: '#555' }}>Contraseña (mín. 4 caracteres)</label>
+                        <input
+                          type="password"
+                          name="password"
+                          required={createAccount}
+                          minLength={4}
+                          value={formData.password}
+                          onChange={handleChange}
+                          placeholder="••••••"
+                          style={{ padding: '8px 10px', border: '1px solid #E5D5DC', borderRadius: '8px', fontSize: '13px', backgroundColor: '#FFFFFF' }}
+                        />
+                      </div>
+                    </div>
+                  )}
+                </div>
+              )}
 
               <Button type="submit" variant="primary" size="lg" style={{ display: 'flex', gap: '8px', backgroundColor: '#25D366', color: 'white', marginTop: 'var(--space-2)' }}>
                 <MessageCircle size={20} /> Procesar en WhatsApp

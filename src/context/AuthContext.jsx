@@ -11,6 +11,12 @@ const ADMIN_PASSWORD = "lqur@123";
 const STORAGE_KEY_CUSTOMER = "luna_viva_customer_session_v1";
 const STORAGE_KEY_ADMIN = "luna_viva_admin_session_v1";
 
+function normalizePhoneDigits(rawPhone) {
+  const digits = String(rawPhone || '').replace(/\D/g, '');
+  if (digits.length === 12 && digits.startsWith('57')) return digits.slice(2);
+  return digits;
+}
+
 export function AuthProvider({ children }) {
   const [currentUser, setCurrentUser] = useState(() => {
     try {
@@ -56,53 +62,75 @@ export function AuthProvider({ children }) {
         throw new Error('Este correo corresponde a la cuenta de Administradora. Inicia sesión en la pestaña "Iniciar Sesión".');
       }
       
-      // 1. Verificar si ya existe una cuenta con este correo
-      const checkRes = await fetch(`${SUPABASE_URL}/accounts?channel=eq.web_customer&select=*`, {
+      // 1. Verificar si ya existe una cuenta o registro previo
+      const cleanPhone = normalizePhoneDigits(phone);
+      let existingAccounts = [];
+      const checkRes = await fetch(`${SUPABASE_URL}/accounts?channel=eq.web_customer&select=id,phone,notes`, {
         headers: {
           apikey: SUPABASE_KEY,
           Authorization: `Bearer ${SUPABASE_KEY}`
         }
       });
-      
+
       if (checkRes.ok) {
-        const existingAccounts = await checkRes.json();
-        const exists = existingAccounts.some(acc => {
+        existingAccounts = await checkRes.json();
+        const emailExists = existingAccounts.some(acc => {
           try {
             const meta = JSON.parse(acc.notes || '{}');
-            return (meta.email || '').toLowerCase() === cleanEmail;
+            return (meta.email || '').toLowerCase() === cleanEmail && Boolean(meta.password);
           } catch (e) {
             return false;
           }
         });
 
-        if (exists) {
+        if (emailExists) {
           throw new Error('Ya existe una cuenta registrada con este correo electrónico.');
         }
       }
 
-      // 2. Crear nuevo registro de cliente en Supabase accounts
-      const newAccountId = `cust_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`;
+      // Si ya existía un registro automático desde checkout sin contraseña con ese celular o correo, actualizarlo en vez de duplicar
+      const guestMatch = existingAccounts.find(acc => {
+        try {
+          const meta = JSON.parse(acc.notes || '{}');
+          if (meta.password) return false;
+          const accPhone = normalizePhoneDigits(acc.phone);
+          const accEmail = (meta.email || '').toLowerCase();
+          return (cleanPhone && accPhone === cleanPhone) || (accEmail && accEmail === cleanEmail);
+        } catch (e) {
+          return false;
+        }
+      });
+
+      const guestMeta = guestMatch ? (() => {
+        try { return JSON.parse(guestMatch.notes || '{}'); } catch (e) { return {}; }
+      })() : {};
+
+      // 2. Crear o actualizar registro de cliente en Supabase accounts
+      const newAccountId = guestMatch?.id || `cust_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`;
       const accountPayload = {
         id: newAccountId,
         customerName: name.trim(),
         phone: (phone || '').trim(),
         channel: 'web_customer',
         notes: JSON.stringify({
+          ...guestMeta,
           email: cleanEmail,
           password: password, // Almacenado para verificación de sesión
           address: (address || '').trim(),
           city: (city || 'Calarcá').trim(),
-          createdAt: new Date().toISOString()
-        })
+          source: 'web',
+          createdAt: guestMeta.createdAt || new Date().toISOString()
+        }),
+        updated_at: new Date().toISOString()
       };
 
-      const insertRes = await fetch(`${SUPABASE_URL}/accounts`, {
+      const insertRes = await fetch(`${SUPABASE_URL}/accounts?on_conflict=id`, {
         method: 'POST',
         headers: {
           apikey: SUPABASE_KEY,
           Authorization: `Bearer ${SUPABASE_KEY}`,
           'Content-Type': 'application/json',
-          'Prefer': 'return=representation'
+          'Prefer': 'resolution=merge-duplicates,return=representation'
         },
         body: JSON.stringify(accountPayload)
       });
@@ -242,6 +270,188 @@ export function AuthProvider({ children }) {
     }
   };
 
+  // Guardar o actualizar datos de clienta al finalizar compra por WhatsApp (silencioso o creando cuenta opcional)
+  const saveCheckoutCustomer = useCallback(async ({
+    name,
+    phone,
+    address,
+    city,
+    email = '',
+    password = '',
+    createAccount = false,
+    orderTotal = 0
+  }) => {
+    try {
+      if (typeof window !== 'undefined' && localStorage.getItem('luna_viva_supabase_blocked_v2') === 'true') {
+        return { success: false, skipped: true };
+      }
+
+      const cleanName = (name || '').trim();
+      const cleanPhoneRaw = (phone || '').trim();
+      const cleanPhone = normalizePhoneDigits(cleanPhoneRaw);
+      const cleanAddress = (address || '').trim();
+      const cleanCity = (city || 'Calarcá').trim();
+      const cleanEmail = (email || '').trim().toLowerCase();
+      const nowIso = new Date().toISOString();
+
+      // Si está logueada como clienta, actualizar su dirección/teléfono y último pedido
+      if (currentUser?.role === 'customer' && currentUser.id) {
+        let prevMeta = {};
+        try {
+          const curRes = await fetch(`${SUPABASE_URL}/accounts?id=eq.${encodeURIComponent(currentUser.id)}&select=id,notes`, {
+            keepalive: true,
+            headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}` }
+          });
+          if (curRes.ok) {
+            const rows = await curRes.json();
+            if (rows?.[0]?.notes) prevMeta = JSON.parse(rows[0].notes) || {};
+          }
+        } catch (e) {}
+
+        const updatedMeta = {
+          ...prevMeta,
+          email: prevMeta.email || currentUser.email || '',
+          address: cleanAddress || prevMeta.address || '',
+          city: cleanCity || prevMeta.city || 'Calarcá',
+          source: prevMeta.source || 'web',
+          lastOrderAt: nowIso,
+          lastOrderTotal: Number(orderTotal) || 0,
+          ordersCount: (Number(prevMeta.ordersCount) || 0) + 1
+        };
+
+        await fetch(`${SUPABASE_URL}/accounts?on_conflict=id`, {
+          method: 'POST',
+          keepalive: true,
+          headers: {
+            apikey: SUPABASE_KEY,
+            Authorization: `Bearer ${SUPABASE_KEY}`,
+            'Content-Type': 'application/json',
+            'Prefer': 'resolution=merge-duplicates,return=minimal'
+          },
+          body: JSON.stringify({
+            id: currentUser.id,
+            customerName: cleanName || currentUser.name,
+            phone: cleanPhoneRaw || currentUser.phone || '',
+            channel: 'web_customer',
+            notes: JSON.stringify(updatedMeta),
+            updated_at: nowIso
+          })
+        });
+
+        const updatedUserObj = {
+          ...currentUser,
+          name: cleanName || currentUser.name,
+          phone: cleanPhoneRaw || currentUser.phone || '',
+          address: cleanAddress || currentUser.address || '',
+          city: cleanCity || currentUser.city || 'Calarcá'
+        };
+        try { localStorage.setItem(STORAGE_KEY_CUSTOMER, JSON.stringify(updatedUserObj)); } catch (e) {}
+        setCurrentUser(updatedUserObj);
+        return { success: true, accountCreated: false };
+      }
+
+      // Si es administradora haciendo una prueba, no contaminar la lista de clientas
+      if (currentUser?.role === 'admin') {
+        return { success: true, skipped: true };
+      }
+
+      // Buscar si ya existe por celular o correo en web_customer
+      let existingMatch = null;
+      let existingMeta = {};
+      try {
+        const listRes = await fetch(`${SUPABASE_URL}/accounts?channel=eq.web_customer&select=id,customerName,phone,notes&limit=500`, {
+          keepalive: true,
+          headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}` }
+        });
+        if (listRes.status === 402) {
+          try { localStorage.setItem('luna_viva_supabase_blocked_v2', 'true'); } catch (e) {}
+          return { success: false };
+        }
+        if (listRes.ok) {
+          const allCusts = await listRes.json();
+          existingMatch = (allCusts || []).find(acc => {
+            try {
+              const m = JSON.parse(acc.notes || '{}');
+              const accPhone = normalizePhoneDigits(acc.phone);
+              const accEmail = (m.email || '').toLowerCase();
+              if (cleanEmail && accEmail && accEmail === cleanEmail) return true;
+              if (cleanPhone && accPhone && accPhone === cleanPhone) return true;
+              return false;
+            } catch (e) {
+              return false;
+            }
+          }) || null;
+          if (existingMatch?.notes) {
+            try { existingMeta = JSON.parse(existingMatch.notes) || {}; } catch (e) { existingMeta = {}; }
+          }
+        }
+      } catch (e) {}
+
+      const canCreatePassword = Boolean(createAccount && cleanEmail && cleanEmail !== ADMIN_EMAIL && password && password.length >= 4 && !existingMeta.password);
+      const targetId = existingMatch?.id || (canCreatePassword
+        ? `cust_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`
+        : (cleanPhone ? `guest_${cleanPhone}` : `guest_${Date.now()}`));
+
+      const nextMeta = {
+        ...existingMeta,
+        address: cleanAddress || existingMeta.address || '',
+        city: cleanCity || existingMeta.city || 'Calarcá',
+        source: existingMeta.password ? (existingMeta.source || 'web') : (canCreatePassword ? 'checkout_account' : 'checkout'),
+        createdAt: existingMeta.createdAt || nowIso,
+        lastOrderAt: nowIso,
+        lastOrderTotal: Number(orderTotal) || 0,
+        ordersCount: (Number(existingMeta.ordersCount) || 0) + 1
+      };
+
+      if (canCreatePassword) {
+        nextMeta.email = cleanEmail;
+        nextMeta.password = password;
+      } else if (cleanEmail && !existingMeta.email) {
+        nextMeta.email = cleanEmail;
+      }
+
+      const saveRes = await fetch(`${SUPABASE_URL}/accounts?on_conflict=id`, {
+        method: 'POST',
+        keepalive: true,
+        headers: {
+          apikey: SUPABASE_KEY,
+          Authorization: `Bearer ${SUPABASE_KEY}`,
+          'Content-Type': 'application/json',
+          'Prefer': 'resolution=merge-duplicates,return=minimal'
+        },
+        body: JSON.stringify({
+          id: targetId,
+          customerName: cleanName || existingMatch?.customerName || 'Clienta Web',
+          phone: cleanPhoneRaw || existingMatch?.phone || '',
+          channel: 'web_customer',
+          notes: JSON.stringify(nextMeta),
+          updated_at: nowIso
+        })
+      });
+
+      if (saveRes.ok && canCreatePassword) {
+        const newUserObj = {
+          id: targetId,
+          name: cleanName,
+          email: cleanEmail,
+          phone: cleanPhoneRaw,
+          address: cleanAddress,
+          city: cleanCity,
+          role: 'customer'
+        };
+        try {
+          localStorage.setItem(STORAGE_KEY_CUSTOMER, JSON.stringify(newUserObj));
+          localStorage.removeItem(STORAGE_KEY_ADMIN);
+        } catch (e) {}
+        setCurrentUser(newUserObj);
+      }
+
+      return { success: saveRes.ok, accountCreated: saveRes.ok && canCreatePassword };
+    } catch (e) {
+      return { success: false };
+    }
+  }, [currentUser]);
+
   // Cerrar sesión
   const logout = useCallback(() => {
     localStorage.removeItem(STORAGE_KEY_CUSTOMER);
@@ -262,6 +472,7 @@ export function AuthProvider({ children }) {
       registerCustomer,
       loginCustomer,
       loginAdmin,
+      saveCheckoutCustomer,
       logout
     }}>
       {children}

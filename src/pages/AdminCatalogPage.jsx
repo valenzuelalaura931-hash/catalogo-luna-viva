@@ -1084,7 +1084,7 @@ export function AdminCatalogPage() {
                   Clientas Registradas en el Catálogo
                 </h2>
                 <p style={{ fontSize: '12.5px', color: '#777', margin: 0 }}>
-                  Usuarios que han creado cuenta en la tienda web ({webCustomers.length} registradas).
+                  Incluye cuentas creadas en la web y clientas guardadas automáticamente al finalizar pedido por WhatsApp ({webCustomers.length} total).
                 </p>
               </div>
               <button
@@ -1146,9 +1146,10 @@ export function AdminCatalogPage() {
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '14px' }}>
                 {filteredCustomers.map(cust => {
                   const meta = safeParseNotes(cust.notes);
+                  const isFromCheckoutOnly = meta.source === 'checkout' || (!meta.password && !meta.email);
                   const waUrl = formatWaLink(
                     cust.phone,
-                    `Hola ${cust.customerName || ''} 💕 Gracias por registrarte en Luna Viva.`
+                    `Hola ${cust.customerName || ''} 💕 Gracias por comprar en Luna Viva.`
                   );
                   return (
                     <div key={cust.id} style={{
@@ -1161,13 +1162,32 @@ export function AdminCatalogPage() {
                       gap: '8px'
                     }}>
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '8px' }}>
-                        <strong style={{ fontSize: '15px', color: '#3B3537' }}>
-                          {cust.customerName || 'Sin nombre'}
-                        </strong>
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap' }}>
+                          <strong style={{ fontSize: '15px', color: '#3B3537' }}>
+                            {cust.customerName || 'Sin nombre'}
+                          </strong>
+                          <span style={{
+                            fontSize: '10.5px',
+                            fontWeight: '700',
+                            padding: '2px 8px',
+                            borderRadius: '999px',
+                            backgroundColor: isFromCheckoutOnly ? '#FEF3C7' : '#ECFDF5',
+                            color: isFromCheckoutOnly ? '#92400E' : '#065F46'
+                          }}>
+                            {isFromCheckoutOnly ? 'Compra WhatsApp' : 'Cuenta Web'}
+                          </span>
+                        </div>
                         <span style={{ fontSize: '11px', color: '#8A5B66', fontWeight: '600', whiteSpace: 'nowrap' }}>
-                          {formatShortDate(meta.createdAt || cust.updated_at || cust.id)}
+                          {formatShortDate(meta.lastOrderAt || meta.createdAt || cust.updated_at || cust.id)}
                         </span>
                       </div>
+
+                      {meta.lastOrderTotal > 0 && (
+                        <div style={{ fontSize: '12px', color: '#065F46', backgroundColor: '#ECFDF5', padding: '5px 10px', borderRadius: '8px', fontWeight: '600' }}>
+                          🛍️ Último pedido: ${Number(meta.lastOrderTotal).toLocaleString('es-CO')}
+                          {meta.ordersCount > 1 ? ` (${meta.ordersCount} pedidos)` : ''}
+                        </div>
+                      )}
 
                       {meta.email && (
                         <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '12.5px', color: '#555' }}>
