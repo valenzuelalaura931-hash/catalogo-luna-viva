@@ -8540,7 +8540,8 @@
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono tropical beach.webp",
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono nakedmind.webp",
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lilo.webp",
-      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp"
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp",
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono oki.avif"
     ],
     "lunaRecommends": true,
     "isNew": false,
@@ -15568,7 +15569,8 @@
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono tropical beach.webp",
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono nakedmind.webp",
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lilo.webp",
-      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp"
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp",
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono oki.avif"
     ],
     "lunaRecommends": false,
     "isNew": false,
@@ -15927,7 +15929,8 @@
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono tropical beach.webp",
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono nakedmind.webp",
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lilo.webp",
-      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp"
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp",
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono oki.avif"
     ],
     "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
     "available": true,
@@ -15959,7 +15962,8 @@
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono tropical beach.webp",
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono nakedmind.webp",
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lilo.webp",
-      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp"
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp",
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono oki.avif"
     ],
     "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
     "available": false,
@@ -15991,7 +15995,8 @@
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono tropical beach.webp",
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono nakedmind.webp",
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lilo.webp",
-      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp"
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp",
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono oki.avif"
     ],
     "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
     "available": false,
@@ -18322,13 +18327,15 @@
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono tropical beach.webp",
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono nakedmind.webp",
       "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lilo.webp",
-      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp"
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp",
+      "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono oki.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Oki"
+    "tone": "Oki",
+    "toneImage": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono oki.avif"
   },
   {
     "id": "LV-1712",
