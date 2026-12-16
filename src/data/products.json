@@ -21539,5 +21539,36 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1835",
+    "sku": "LV-1835",
+    "barcode": "7709260110469",
+    "name": "Kit Navideño Latte",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Kits",
+    "price": 30000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "isKit": true,
+    "description": "☕🎄 KIT NAVIDEÑO LATTE – TRENDY ✨🎁\n\n¡El detalle perfecto para regalar y encantar en esta Navidad! Sorprende con el Kit Navideño Latte Trendy, un kit de maquillaje ideal como regalo y para crear looks cálidos.\n\nIncluye:\n• Paleta de sombras con 5 tonos tierra (3 mates y 2 metálicos)\n• Brillo labial / gloss con péptidos y delicioso aroma a café (10 ml)\n• Labial en barra con shimmer en tono café con aroma a café\n\nSu presentación navideña cuenta con espacio para escribir el nombre de quien regala y quien recibe, convirtiéndolo en un detalle especial para las amantes del maquillaje.",
+    "benefits": "☕ Los 2 productos de labios tienen tonos cafés y delicioso aroma a café\n🎨 Paleta versátil con 5 tonos tierra (3 mates + 2 metálicos) para looks cálidos\n💧 Incluye brillo labial con péptidos + labial shimmer\n🎁 Empaque navideño listo para regalar con espacio De / Para",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Trendy/Kits/trendy - kit navideno latte - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno latte - 1.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno latte - 2.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno latte - 3.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno latte - 4.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno latte - 5.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno latte - 6.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno latte - 7.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
