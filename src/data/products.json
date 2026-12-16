@@ -21488,5 +21488,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1833",
+    "sku": "LV-1833",
+    "barcode": "7709349076037",
+    "name": "Iluminador tornasol princesas/Cenicienta",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 25000,
+    "stock": 8,
+    "available": true,
+    "isOut": false,
+    "description": "✨ ILUMINADOR TORNASOL CENICIENTA – DISNEY PRINCESAS X TRENDY 👑💖\n\n¡Ahora tendrás los looks más brillantes!\n\n• Este iluminador tornasol con destellos rosados está inspirado en Disney Princesas y será tu aliado para tener un maquillaje glowy, luminoso y elegante.\n• Su textura suave y sedosa se integra y difumina fácilmente en tu piel (su brillo es intenso gracias a su partícula gruesa).\n• Ideal para resaltar puntos estratégicos del rostro y darle a tu maquillaje un toque único y moderno.",
+    "benefits": "✨ Iluminador tornasol con destellos rosados de brillo intenso\n💫 Textura suave y sedosa que se difumina fácilmente en la piel\n👑 Inspirado en Cenicienta de Disney Princesas\n🌟 Ideal para iluminar pómulos, arco de cupido, nariz y lagrimal",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Trendy/Rostro/trendy - iluminador tornasol cenicienta - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Rostro/trendy - iluminador tornasol cenicienta - 1.webp",
+      "/catalogo-img/Trendy/Rostro/trendy - iluminador tornasol cenicienta - 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
