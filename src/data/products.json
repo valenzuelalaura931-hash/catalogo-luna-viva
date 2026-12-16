@@ -21513,5 +21513,31 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1834",
+    "sku": "LV-1834",
+    "barcode": "7709217875335",
+    "name": "Rubor e iluminador puppy collection",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 18000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🐾 PALETA RUBOR E ILUMINADOR PUPPY COLLECTION – TRENDY ✨\n\nEl cuarteto que tu rostro necesita. Una paleta con iluminador y tres rubores. ¡Perfecta para definir tu rostro!\n\nSu pigmentación es muy buena, con una textura muy suave y se difumina ligeramente sobre el rostro. Llévala contigo siempre, su tamaño cabe en tu cosmetiquera.\n\nLos rubores en tonalidades salmón lo hacen un producto versátil, se pueden combinar entre sí y te ayudan a lucir un color divino en tus mejillas. El iluminador en tono dorado deja un efecto luminoso sobre el rostro y es el complemento perfecto para el rubor.",
+    "benefits": "🎨 Cuarteto práctico con 3 rubores en tonos salmón + 1 iluminador dorado\n✨ Textura suave de excelente pigmentación y fácil difuminado\n🌸 Tonos combinables entre sí para un color divino y luminoso en mejillas\n👜 Tamaño compacto ideal para llevar en la cosmetiquera",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Trendy/Rostro/trendy - rubor e iluminador puppy collection - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Rostro/trendy - rubor e iluminador puppy collection - 1.webp",
+      "/catalogo-img/Trendy/Rostro/trendy - rubor e iluminador puppy collection - 2.webp",
+      "/catalogo-img/Trendy/Rostro/trendy - rubor e iluminador puppy collection - 3.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
