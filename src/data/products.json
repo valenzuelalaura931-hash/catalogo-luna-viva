@@ -887,7 +887,8 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Miel"
+    "tone": "Miel",
+    "toneImage": "/catalogo-img/Click Hair/capilar/click hair - perfume capilar - miel botella.webp"
   },
   {
     "id": "LV-1036",
@@ -914,7 +915,8 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Miel  y masmelo"
+    "tone": "Miel  y masmelo",
+    "toneImage": "/catalogo-img/Click Hair/capilar/click hair - perfume capilar - miel y masmelo botella.webp"
   },
   {
     "id": "LV-1037",
@@ -4782,7 +4784,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "02"
+    "tone": "02",
+    "toneImage": "/catalogo-img/recuperados/alissha_LV-1194_Brillo_corporal_shine_on_tono_02.webp"
   },
   {
     "id": "LV-1195",
@@ -4808,7 +4811,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "01"
+    "tone": "01",
+    "toneImage": "/catalogo-img/Purpure/corporal/purpure - shimmer burst glitter spray - tono 01.webp"
   },
   {
     "id": "LV-1196",
@@ -5033,7 +5037,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Rosada"
+    "tone": "Rosada",
+    "toneImage": "/catalogo-img/anik/accesorios/cosmetiquera lilo rosada.webp"
   },
   {
     "id": "LV-1205",
@@ -5333,7 +5338,8 @@
     "isBestseller": false,
     "hidden": false,
     "image": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo base soft bloom compact tono 01.webp",
-    "tone": "01"
+    "tone": "01",
+    "toneImage": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo base soft bloom compact tono 01.webp"
   },
   {
     "id": "LV-1218",
@@ -5359,7 +5365,8 @@
     "isBestseller": false,
     "hidden": false,
     "image": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo base soft bloom compact tono 02.webp",
-    "tone": "02"
+    "tone": "02",
+    "toneImage": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo base soft bloom compact tono 02.webp"
   },
   {
     "id": "LV-1219",
@@ -5385,7 +5392,8 @@
     "isBestseller": false,
     "hidden": false,
     "image": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo base soft bloom compact tono 03.webp",
-    "tone": "03"
+    "tone": "03",
+    "toneImage": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo base soft bloom compact tono 03.webp"
   },
   {
     "id": "LV-1220",
@@ -8451,7 +8459,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "01"
+    "tone": "01",
+    "toneImage": "/catalogo-img/recuperados/alissha_LV-1332_Iluminador_tono_01.webp"
   },
   {
     "id": "LV-1333",
@@ -8538,7 +8547,8 @@
     "isBestseller": false,
     "hidden": false,
     "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
-    "tone": "Boreal"
+    "tone": "Boreal",
+    "toneImage": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono boreal.webp"
   },
   {
     "id": "LV-1336",
@@ -8791,7 +8801,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "iris"
+    "tone": "iris",
+    "toneImage": "/catalogo-img/montoc/sombras/montoc - paleta de sombras harmony - iris portada.webp"
   },
   {
     "id": "LV-1345",
@@ -8897,7 +8908,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "01"
+    "tone": "01",
+    "toneImage": "/catalogo-img/Trendy/rubores/trendy - mia blush tono 01 - frente.webp"
   },
   {
     "id": "LV-1349",
@@ -8925,7 +8937,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "02"
+    "tone": "02",
+    "toneImage": "/catalogo-img/Trendy/rubores/trendy - mia blush tono 02 - frente.webp"
   },
   {
     "id": "LV-1350",
@@ -8979,7 +8992,8 @@
     "isBestseller": false,
     "hidden": false,
     "image": "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor velvet crush x3 tono 07 lavanda purple.webp",
-    "tone": "07"
+    "tone": "07",
+    "toneImage": "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor velvet crush x3 tono 07 lavanda purple.webp"
   },
   {
     "id": "LV-1352",
@@ -9067,7 +9081,8 @@
     "isBestseller": false,
     "hidden": false,
     "image": "/catalogo-img/atenea/rubores/atenea - rubor duo - allure - pink crush.webp",
-    "tone": "Pink crush"
+    "tone": "Pink crush",
+    "toneImage": "/catalogo-img/atenea/rubores/atenea - rubor duo - allure - pink crush.webp"
   },
   {
     "id": "LV-1355",
@@ -9097,7 +9112,8 @@
     "isBestseller": false,
     "hidden": false,
     "image": "/catalogo-img/atenea/rubores/atenea - rubor duo - allure - night cherry.webp",
-    "tone": "Night cherry"
+    "tone": "Night cherry",
+    "toneImage": "/catalogo-img/atenea/rubores/atenea - rubor duo - allure - night cherry.webp"
   },
   {
     "id": "LV-1356",
@@ -9127,7 +9143,8 @@
     "isBestseller": false,
     "hidden": false,
     "image": "/catalogo-img/atenea/rubores/atenea - rubor duo - allure - orange weekend.webp",
-    "tone": "Orange weekend"
+    "tone": "Orange weekend",
+    "toneImage": "/catalogo-img/atenea/rubores/atenea - rubor duo - allure - orange weekend.webp"
   },
   {
     "id": "LV-1357",
@@ -9154,7 +9171,8 @@
     "isBestseller": false,
     "hidden": false,
     "image": "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor velvet crush x3 tono 03 warm terracota.webp",
-    "tone": "03"
+    "tone": "03",
+    "toneImage": "/catalogo-img/Bloomshell/Rubores/bloomshell - rubor velvet crush x3 tono 03 warm terracota.webp"
   },
   {
     "id": "LV-1358",
@@ -9372,7 +9390,8 @@
     "isBestseller": false,
     "hidden": false,
     "image": "/catalogo-img/atenea/rubores/atenea - rubor dorado sublime - portada abierta.webp",
-    "tone": "Radiant rose"
+    "tone": "Radiant rose",
+    "toneImage": "/catalogo-img/atenea/rubores/atenea - rubor dorado sublime - radiant rose.webp"
   },
   {
     "id": "LV-1366",
@@ -10805,7 +10824,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "03"
+    "tone": "03",
+    "toneImage": "/catalogo-img/Trendy/Labios/trendy - brillo aura - tono 03.webp"
   },
   {
     "id": "LV-1420",
@@ -11200,7 +11220,8 @@
     "isNew": false,
     "isBestseller": false,
     "hidden": false,
-    "tone": "wine"
+    "tone": "wine",
+    "toneImage": "/catalogo-img/Girly/labios/girly - lip balm - wine.webp"
   },
   {
     "id": "LV-1435",
@@ -11300,7 +11321,8 @@
     "lunaRecommends": false,
     "isNew": false,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "toneImage": "/catalogo-img/Trendy/Labios/trendy - voluminizador boutique - tono 02.webp"
   },
   {
     "id": "LV-1439",
@@ -11909,7 +11931,8 @@
     "isBestseller": false,
     "hidden": false,
     "image": "/catalogo-img/atenea/labios/atenea - delineador de labios - lapiz pale pink.webp",
-    "tone": "Pale pink"
+    "tone": "Pale pink",
+    "toneImage": "/catalogo-img/atenea/labios/atenea - delineador de labios - lapiz pale pink.webp"
   },
   {
     "id": "LV-1462",
@@ -13365,7 +13388,8 @@
     "isBestseller": false,
     "hidden": false,
     "image": "/catalogo-img/atenea/rubores/atenea - rubor dorado sublime - portada abierta.webp",
-    "tone": "Smooth pink"
+    "tone": "Smooth pink",
+    "toneImage": "/catalogo-img/atenea/rubores/atenea - rubor dorado sublime - smooth pink.webp"
   },
   {
     "id": "LV-1521",
@@ -13473,7 +13497,8 @@
     "isNew": false,
     "isBestseller": true,
     "hidden": false,
-    "tone": "01 white"
+    "tone": "01 white",
+    "toneImage": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo suelto - translucent mate mini malla tono 01 white.webp"
   },
   {
     "id": "LV-1525",
@@ -13499,7 +13524,8 @@
     "isNew": false,
     "isBestseller": true,
     "hidden": false,
-    "tone": "03 natural"
+    "tone": "03 natural",
+    "toneImage": "/catalogo-img/Bloomshell/polvos/bloomshell - polvo suelto - translucent mate mini malla tono 03 natural.webp"
   },
   {
     "id": "LV-1526",
@@ -15549,7 +15575,8 @@
     "isBestseller": false,
     "hidden": false,
     "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
-    "tone": "Nakedmind"
+    "tone": "Nakedmind",
+    "toneImage": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono nakedmind.webp"
   },
   {
     "id": "LV-1606",
@@ -15905,7 +15932,8 @@
     "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
     "available": true,
     "isOut": false,
-    "tone": "Lanai"
+    "tone": "Lanai",
+    "toneImage": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lanai.webp"
   },
   {
     "id": "LV-1630",
@@ -15936,7 +15964,8 @@
     "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
     "available": false,
     "isOut": true,
-    "tone": "Tropical beach"
+    "tone": "Tropical beach",
+    "toneImage": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono tropical beach.webp"
   },
   {
     "id": "LV-1629",
@@ -15967,7 +15996,8 @@
     "image": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - abierta.webp",
     "available": false,
     "isOut": true,
-    "tone": "Lilo"
+    "tone": "Lilo",
+    "toneImage": "/catalogo-img/atenea/sombras/atenea - sombras cremosas individuales - tono lilo.webp"
   },
   {
     "id": "LV-1646",
@@ -16076,7 +16106,8 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "02"
+    "tone": "02",
+    "toneImage": "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios bloom aqua kiss - tono 02 la jefa.webp"
   },
   {
     "id": "LV-1677",
@@ -16792,7 +16823,8 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "03"
+    "tone": "03",
+    "toneImage": "/catalogo-img/Bloomshell/lapices/bloomshell - lapiz de cejas bloom definer - tono 03 caja.webp"
   },
   {
     "id": "LV-1641",
@@ -16845,7 +16877,8 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "01"
+    "tone": "01",
+    "toneImage": "/catalogo-img/Bloomshell/labios/bloomshell - tinta de labios bloom aqua kiss - tono 01 la diva.webp"
   },
   {
     "id": "LV-1624",
@@ -17056,7 +17089,8 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Tosted coconut"
+    "tone": "Tosted coconut",
+    "toneImage": "/catalogo-img/atenea/bronzers/atenea - contorno en barra - textura tosted coconut.webp"
   },
   {
     "id": "LV-1633",
@@ -17256,7 +17290,8 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "Terranova"
+    "tone": "Terranova",
+    "toneImage": "/catalogo-img/atenea/bronzers/atenea - contorno en barra - textura terranova.webp"
   },
   {
     "id": "LV-1627",
@@ -17855,7 +17890,8 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false,
-    "tone": "05"
+    "tone": "05",
+    "toneImage": "/catalogo-img/Trendy/Labios/trendy - brillo aura - tono 05.webp"
   },
   {
     "id": "LV-1694",
