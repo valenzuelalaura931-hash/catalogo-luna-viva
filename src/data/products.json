@@ -21655,5 +21655,33 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1839",
+    "sku": "LV-1839",
+    "barcode": "7709322768836",
+    "name": "Kit de labios princesas/Rapunzel",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Kits",
+    "price": 30000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "isKit": true,
+    "description": "👑💜 KIT DE LABIOS RAPUNZEL – DISNEY PRINCESAS X TRENDY 💋✨\n\nSi amas los labios definidos y con color, este será tu nuevo lip combo favorito.\n\n• Este kit incluye un lápiz retráctil a prueba de agua y un labial en barra de textura cremosa con acabado semimate; se deslizan fácilmente, brindando una aplicación uniforme.\n• Ambos tienen tonalidades nude; el lápiz de labios es de un color un poco más oscuro para crear un efecto visual de más volumen.\n• Su fórmula es perfecta para mantener los labios suaves, mientras aporta un acabado elegante y de excelente duración, ideal para crear desde looks elegantes hasta looks glam.",
+    "benefits": "✏️ Incluye lápiz retráctil a prueba de agua + labial en barra cremoso semimate\n💋 Tonos nude combinados para lograr efecto visual de mayor volumen\n✨ Mantiene los labios suaves con excelente duración y aplicación uniforme\n👑 Edición Disney Princesas Rapunzel",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Trendy/Kits/trendy - kit labios princesas rapunzel - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Kits/trendy - kit labios princesas rapunzel - 1.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit labios princesas rapunzel - 2.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit labios princesas rapunzel - 3.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit labios princesas rapunzel - 4.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
