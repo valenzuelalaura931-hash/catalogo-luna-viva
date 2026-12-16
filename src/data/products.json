@@ -21771,5 +21771,29 @@
     "hidden": false,
     "tone": "Rosada",
     "toneImage": "/catalogo-img/Trendy/Accesorios/trendy - cosmetiquera plegable - rosada 1.webp"
+  },
+  {
+    "id": "LV-1843",
+    "sku": "LV-1843",
+    "barcode": "245164597392",
+    "name": "Libro de 240 pestañas Efecto Anime",
+    "brand": "Pestañas",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 38000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "✨ LIBRO DE 240 PESTAÑAS EFECTO ANIME – PUNTO A PUNTO 💖👁️\n\nConsigue una mirada de muñeca abierta, expresiva y súper en tendencia con el Libro de 240 Pestañas Punto a Punto Efecto Anime. Sus mechones estilizados tipo spike (picos definidos) crean el icónico efecto manga/anime con un acabado ligero y profesional.\n\nSu práctico formato tipo libro reúne 240 grupos en distintos largos (10 mm, 12 mm, 14 mm y 16 mm) para que personalices tu diseño ojo de gato, muñeca o mirada natural desde casa y te rinda para muchísimas puestas.",
+    "benefits": "🌸 240 pestañas punto a punto estilo anime con picos definidos que realzan la mirada\n📏 Incluye largos combinables (10, 12, 14 y 16 mm) para diseños personalizados\n🪶 Fibras suaves, livianas y cómodas que se integran fácilmente con tus pestañas\n📖 Práctico estuche tipo libro súper rendidor y fácil de guardar",
+    "howToUse": "1. Toma suavemente cada grupo por la base con ayuda de una pinza para pestañas.\n2. Aplica una pequeña cantidad de pegante para pestañas punto a punto en la base y espera unos segundos.\n3. Ubica los largos más cortos (10–12 mm) cerca del lagrimal y los más largos (14–16 mm) hacia la parte externa para lograr el efecto anime.",
+    "mainImage": "/catalogo-img/Pestanas/ojos/pestanas - libro 240 efecto anime.jpg",
+    "images": [
+      "/catalogo-img/Pestanas/ojos/pestanas - libro 240 efecto anime.jpg"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
