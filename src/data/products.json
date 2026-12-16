@@ -21571,5 +21571,37 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1836",
+    "sku": "LV-1836",
+    "barcode": "7709344329114",
+    "name": "Kit Navideño Bombon",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Kits",
+    "price": 30000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "isKit": true,
+    "description": "🍒🎄 KIT NAVIDEÑO BOMBÓN – TRENDY ✨🎁\n\n¡Un toque dulce para celebrar la temporada! Regala color y belleza esta Navidad con el Kit Navideño Bombón Trendy.\n\nIncluye:\n• Paleta de sombras con 5 tonos vino y rojizos (3 mates y 2 metálicos) para crear looks cálidos y sofisticados\n• Brillo labial / gloss con péptidos y dulce aroma a cereza (10 ml)\n• Labial en barra con shimmer en tono rojizo con aroma a cereza\n\nSu presentación navideña incluye espacio para escribir el nombre de quien regala y quien recibe.",
+    "benefits": "🍒 Los 2 productos de labios tienen tonos rojizos y dulce aroma a cereza\n🎨 Paleta con 5 tonos vino y rojizos (3 mates + 2 metálicos)\n💧 Incluye brillo labial con péptidos + labial shimmer\n🎁 Empaque navideño listo para regalar con espacio De / Para",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Trendy/Kits/trendy - kit navideno bombon - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno bombon - 1.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno bombon - 2.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno bombon - 3.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno bombon - 4.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno bombon - 5.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno bombon - 6.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno bombon - 7.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno bombon - 8.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
