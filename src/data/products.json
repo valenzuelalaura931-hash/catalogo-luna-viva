@@ -21603,5 +21603,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1837",
+    "sku": "LV-1837",
+    "barcode": "7708994449456",
+    "name": "Polvos compactos andromeda",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 20000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🪐 POLVOS COMPACTOS ANDRÓMEDA – TRENDY ✨\n\n¡El básico ideal para sellar y dar un acabado natural! Los Polvos compactos Andrómeda Trendy son un básico de maquillaje facial con empaque metálico y espejo integrado para llevar a todas partes.\n\nSu fórmula micropulverizada tiene una textura aterciopelada y cobertura ligera que ayuda a sellar el maquillaje, suavizar visualmente la piel y conseguir un acabado natural. El tono banana se adapta a diferentes tonos de piel y es ideal para el uso diario. Además, incluyen un pomo aplicador para facilitar los retoques en cualquier momento.",
+    "benefits": "✨ Fórmula micropulverizada de textura aterciopelada y cobertura ligera\n🍌 Tono banana versátil adaptable a diferentes tonos de piel\n🪞 Empaque metálico elegante con espejo integrado + pomo aplicador incluido\n🌿 Sella el maquillaje, suaviza visualmente la piel y deja acabado natural",
+    "howToUse": "",
+    "mainImage": "/catalogo-img/Trendy/Rostro/trendy - polvos compactos andromeda - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Rostro/trendy - polvos compactos andromeda - 1.webp",
+      "/catalogo-img/Trendy/Rostro/trendy - polvos compactos andromeda - 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
