@@ -9,6 +9,13 @@ const banners = [
     alt: 'Luna Viva Beauty - El lugar donde tu belleza resplandece',
     cta: { label: 'Ver más' },
   },
+  {
+    src: '/img/banner-click-hair-leche-desktop.jpg',
+    mobileSrc: '/img/banner-click-hair-leche-mobile.jpg',
+    alt: 'Click Hair Nueva Línea Leche & Proteínas - Rescate Intensivo',
+    to: '/product/LV-1844',
+    cta: null,
+  },
 ];
 
 export function Hero() {
@@ -34,6 +41,12 @@ export function Hero() {
 
   const currentBanner = banners[current];
 
+  const handleBannerClick = () => {
+    if (currentBanner.to) {
+      navigate(currentBanner.to);
+    }
+  };
+
   return (
     <section style={{ position: 'relative', width: '100%', overflow: 'hidden' }}>
       {/* Image container using grid to stack without forced aspect ratios */}
@@ -45,10 +58,25 @@ export function Hero() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.8, ease: 'easeInOut' }}
+            onClick={currentBanner.to ? handleBannerClick : undefined}
+            onKeyDown={
+              currentBanner.to
+                ? (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      handleBannerClick();
+                    }
+                  }
+                : undefined
+            }
+            role={currentBanner.to ? 'button' : undefined}
+            tabIndex={currentBanner.to ? 0 : undefined}
+            aria-label={currentBanner.to ? `${currentBanner.alt} - Compra ahora` : undefined}
             style={{
               gridArea: '1 / 1 / 2 / 2',
               position: 'relative',
-              width: '100%'
+              width: '100%',
+              cursor: currentBanner.to ? 'pointer' : 'default',
             }}
           >
             <picture style={{ display: 'block', width: '100%' }}>
@@ -58,12 +86,7 @@ export function Hero() {
               <img
                 src={currentBanner.src}
                 alt={currentBanner.alt}
-                style={{
-                  width: '100%',
-                  height: 'auto',
-                  display: 'block',
-                  imageRendering: 'high-quality'
-                }}
+                className="hero-banner-img"
               />
             </picture>
 
@@ -93,14 +116,17 @@ export function Hero() {
           transform: 'translateX(-50%)',
           display: 'flex',
           gap: '10px',
-          zIndex: 10
+          zIndex: 14
         }}>
           {banners.map((banner, idx) => (
             <button
               key={idx}
               type="button"
               aria-label={`Ver banner ${idx + 1}: ${banner.alt}`}
-              onClick={() => setCurrent(idx)}
+              onClick={(e) => {
+                e.stopPropagation();
+                setCurrent(idx);
+              }}
               style={{
                 width: current === idx ? '28px' : '10px',
                 height: '10px',
@@ -117,6 +143,15 @@ export function Hero() {
       )}
 
       <style>{`
+        .hero-banner-img {
+          width: 100%;
+          height: auto;
+          aspect-ratio: 2.62 / 1;
+          object-fit: cover;
+          object-position: center;
+          display: block;
+          image-rendering: high-quality;
+        }
         .hero-cta-wrapper {
           position: absolute;
           top: 84.8%;
@@ -139,6 +174,9 @@ export function Hero() {
           transition: background-color 0.2s ease, box-shadow 0.2s ease;
         }
         @media (max-width: 768px) {
+          .hero-banner-img {
+            aspect-ratio: 819 / 1024;
+          }
           .hero-cta-wrapper {
             top: 45.8%;
             left: 50%;
