@@ -135,13 +135,12 @@ export function Header() {
   }, [groupedVisibleProducts, searchQuery]);
 
   const renderDesktopNav = (headerPrefix = 'main') => (
-    <nav className="desktop-only" style={{
-      gap: '16px',
+    <nav className="desktop-only desktop-nav-bar" style={{
+      gap: '13px',
       fontWeight: '500',
       display: 'flex',
       alignItems: 'center',
-      position: 'relative',
-      whiteSpace: 'nowrap'
+      position: 'relative'
     }}>
       {CATALOG_MENU_TREE.map(item => {
         const hasChildren = Array.isArray(item.children) && item.children.length > 0;
@@ -150,7 +149,7 @@ export function Header() {
 
         if (!hasChildren) {
           return (
-            <Link key={item.id} to={item.to} className="desktop-nav-link">
+            <Link key={item.id} to={item.to} className="desktop-nav-link" style={{ whiteSpace: 'nowrap' }}>
               {item.desktopLabel || item.label}
             </Link>
           );
@@ -167,11 +166,11 @@ export function Header() {
               to={item.to}
               onClick={() => setOpenDesktopMenuId(null)}
               className={`desktop-nav-link ${isOpen ? 'desktop-nav-link-active' : ''}`}
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', padding: '8px 0' }}
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '3px', padding: '8px 0', whiteSpace: 'nowrap' }}
             >
               <span>{item.desktopLabel || item.label}</span>
               <ChevronDown
-                size={13}
+                size={12}
                 style={{
                   transition: 'transform 0.2s ease',
                   transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)'
@@ -189,45 +188,51 @@ export function Header() {
                   style={{
                     position: 'absolute',
                     top: '100%',
-                    left: '0',
+                    left: item.isMega ? (headerPrefix === 'sticky' ? '-220px' : '-40px') : '0',
                     backgroundColor: '#FFFFFF',
                     borderRadius: '14px',
                     boxShadow: '0 14px 36px rgba(59, 53, 55, 0.14)',
                     border: '1px solid #FEDDE6',
-                    padding: item.isMega ? '20px 22px 14px' : '12px 14px',
+                    padding: item.isMega ? '22px 24px 16px' : '12px 14px',
                     zIndex: 150,
-                    minWidth: item.isMega ? '640px' : '240px',
-                    maxWidth: 'calc(100vw - 40px)'
+                    width: item.isMega ? '760px' : '250px',
+                    maxWidth: 'calc(100vw - 32px)',
+                    whiteSpace: 'normal',
+                    textAlign: 'left',
+                    boxSizing: 'border-box'
                   }}
                 >
                   {item.isMega ? (
                     <>
                       <div style={{
                         display: 'grid',
-                        gridTemplateColumns: 'repeat(4, minmax(130px, 1fr))',
-                        gap: '18px'
+                        gridTemplateColumns: 'repeat(4, minmax(0, 1fr))',
+                        gap: '22px',
+                        alignItems: 'start'
                       }}>
                         {item.children.filter(c => !c.isViewAll).map(group => (
-                          <div key={group.id}>
+                          <div key={group.id} style={{ minWidth: 0 }}>
                             <Link
                               to={group.to}
                               onClick={() => setOpenDesktopMenuId(null)}
                               style={{
                                 display: 'block',
-                                fontSize: '13px',
+                                fontSize: '12px',
                                 fontWeight: '700',
                                 color: '#8A5B66',
                                 textTransform: 'uppercase',
                                 letterSpacing: '0.04em',
+                                lineHeight: '1.35',
                                 paddingBottom: '8px',
                                 marginBottom: '8px',
                                 borderBottom: '1px solid #F7E8EE',
-                                textDecoration: 'none'
+                                textDecoration: 'none',
+                                whiteSpace: 'normal'
                               }}
                             >
                               {group.label}
                             </Link>
-                            <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                            <div style={{ display: 'flex', flexDirection: 'column', gap: '3px' }}>
                               {(group.children || []).map(leaf => (
                                 <Link
                                   key={leaf.id}
@@ -235,12 +240,16 @@ export function Header() {
                                   onClick={() => setOpenDesktopMenuId(null)}
                                   className="desktop-dropdown-item"
                                   style={{
+                                    display: 'block',
                                     fontSize: '13px',
+                                    lineHeight: '1.35',
                                     color: leaf.isViewAll ? '#8A5B66' : '#3B3537',
                                     fontWeight: leaf.isViewAll ? '700' : '400',
-                                    padding: '5px 8px',
+                                    padding: '6px 8px',
                                     borderRadius: '8px',
-                                    textDecoration: 'none'
+                                    textDecoration: 'none',
+                                    whiteSpace: 'normal',
+                                    wordBreak: 'break-word'
                                   }}
                                 >
                                   {leaf.label}
@@ -279,12 +288,15 @@ export function Header() {
                           onClick={() => setOpenDesktopMenuId(null)}
                           className="desktop-dropdown-item"
                           style={{
+                            display: 'block',
                             fontSize: '13.5px',
+                            lineHeight: '1.35',
                             color: child.isViewAll ? '#8A5B66' : '#3B3537',
                             fontWeight: child.isViewAll ? '700' : '500',
                             padding: '8px 10px',
                             borderRadius: '8px',
                             textDecoration: 'none',
+                            whiteSpace: 'normal',
                             borderTop: child.isViewAll ? '1px solid #F7E8EE' : 'none',
                             marginTop: child.isViewAll ? '4px' : 0
                           }}
@@ -1045,9 +1057,18 @@ export function Header() {
           color: #767676;
           transition: color 0.2s ease-in-out;
           text-transform: uppercase;
-          letter-spacing: 0.05em;
-          font-size: 12.5px;
+          letter-spacing: 0.04em;
+          font-size: 12px;
           text-decoration: none;
+        }
+        @media (max-width: 1180px) {
+          .desktop-nav-bar {
+            gap: 10px !important;
+          }
+          .desktop-nav-link {
+            font-size: 11px !important;
+            letter-spacing: 0.03em !important;
+          }
         }
         .desktop-nav-link:hover,
         .desktop-nav-link-active {
