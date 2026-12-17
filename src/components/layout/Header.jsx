@@ -135,22 +135,29 @@ export function Header() {
   }, [groupedVisibleProducts, searchQuery]);
 
   const renderDesktopNav = (headerPrefix = 'main') => (
-    <nav className="desktop-only desktop-nav-bar" style={{
-      gap: '13px',
+    <nav className={`desktop-only desktop-nav-bar ${headerPrefix === 'main' ? 'desktop-nav-bar-main' : ''}`} style={{
+      gap: headerPrefix === 'main' ? '30px' : '20px',
       fontWeight: '500',
       display: 'flex',
       alignItems: 'center',
+      justifyContent: 'center',
       position: 'relative'
     }}>
       {CATALOG_MENU_TREE.map(item => {
         const hasChildren = Array.isArray(item.children) && item.children.length > 0;
         const activeKey = `${headerPrefix}-${item.id}`;
         const isOpen = openDesktopMenuId === activeKey;
+        const linkLabel = headerPrefix === 'main' ? item.label : (item.desktopLabel || item.label);
 
         if (!hasChildren) {
           return (
-            <Link key={item.id} to={item.to} className="desktop-nav-link" style={{ whiteSpace: 'nowrap' }}>
-              {item.desktopLabel || item.label}
+            <Link
+              key={item.id}
+              to={item.to}
+              className={`desktop-nav-link ${headerPrefix === 'main' ? 'desktop-nav-link-main' : ''}`}
+              style={{ whiteSpace: 'nowrap', padding: '6px 0' }}
+            >
+              {linkLabel}
             </Link>
           );
         }
@@ -165,12 +172,12 @@ export function Header() {
             <Link
               to={item.to}
               onClick={() => setOpenDesktopMenuId(null)}
-              className={`desktop-nav-link ${isOpen ? 'desktop-nav-link-active' : ''}`}
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '3px', padding: '8px 0', whiteSpace: 'nowrap' }}
+              className={`desktop-nav-link ${headerPrefix === 'main' ? 'desktop-nav-link-main' : ''} ${isOpen ? 'desktop-nav-link-active' : ''}`}
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', padding: '6px 0', whiteSpace: 'nowrap' }}
             >
-              <span>{item.desktopLabel || item.label}</span>
+              <span>{linkLabel}</span>
               <ChevronDown
-                size={12}
+                size={13}
                 style={{
                   transition: 'transform 0.2s ease',
                   transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)'
@@ -188,7 +195,7 @@ export function Header() {
                   style={{
                     position: 'absolute',
                     top: '100%',
-                    left: item.isMega ? (headerPrefix === 'sticky' ? '-220px' : '-40px') : '0',
+                    left: item.isMega ? '-220px' : '0',
                     backgroundColor: '#FFFFFF',
                     borderRadius: '14px',
                     boxShadow: '0 14px 36px rgba(59, 53, 55, 0.14)',
@@ -315,40 +322,65 @@ export function Header() {
     </nav>
   );
 
-  const renderRightIcons = () => (
-    <div className="header-right-icons" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+  const renderSearchWidget = (align = 'right') => {
+    const isLeft = align === 'left';
+    const inputEl = (
+      <AnimatePresence>
+        {isSearchOpen && (
+          <motion.form
+            initial={{ width: 0, opacity: 0 }}
+            animate={{ width: isLeft ? 210 : 175, opacity: 1 }}
+            exit={{ width: 0, opacity: 0 }}
+            transition={{ duration: 0.25 }}
+            onSubmit={handleSearch}
+            style={{
+              overflow: 'hidden',
+              marginLeft: isLeft ? '8px' : 0,
+              marginRight: isLeft ? 0 : '6px',
+              maxWidth: '42vw'
+            }}
+          >
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Buscar producto o marca..."
+              autoFocus
+              style={{
+                width: '100%',
+                padding: '6px 12px',
+                borderRadius: 'var(--radius-full)',
+                border: '1px solid #EFC4D2',
+                backgroundColor: 'rgba(255,255,255,0.92)',
+                outline: 'none',
+                fontSize: '12.5px',
+                color: '#3B3537'
+              }}
+            />
+          </motion.form>
+        )}
+      </AnimatePresence>
+    );
+
+    const iconBtn = (
+      <div onClick={() => setIsSearchOpen(!isSearchOpen)} className="header-icon-btn" style={{ cursor: 'pointer' }} title="Buscar">
+        <img src="/img/buscador.png" alt="Buscar" className="header-search-icon" />
+      </div>
+    );
+
+    return (
       <div style={{ display: 'flex', alignItems: 'center', position: 'relative' }}>
-        <AnimatePresence>
-          {isSearchOpen && (
-            <motion.form
-              initial={{ width: 0, opacity: 0 }}
-              animate={{ width: 175, opacity: 1 }}
-              exit={{ width: 0, opacity: 0 }}
-              transition={{ duration: 0.25 }}
-              onSubmit={handleSearch}
-              style={{ overflow: 'hidden', marginRight: '6px', maxWidth: '42vw' }}
-            >
-              <input
-                type="text"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Buscar..."
-                autoFocus
-                style={{
-                  width: '100%',
-                  padding: '5px 10px',
-                  borderRadius: 'var(--radius-full)',
-                  border: '1px solid #ddd',
-                  outline: 'none',
-                  fontSize: '12px'
-                }}
-              />
-            </motion.form>
-          )}
-        </AnimatePresence>
-        <div onClick={() => setIsSearchOpen(!isSearchOpen)} className="header-icon-btn" style={{ cursor: 'pointer' }}>
-          <img src="/img/buscador.png" alt="Buscar" className="header-search-icon" />
-        </div>
+        {isLeft ? (
+          <>
+            {iconBtn}
+            {inputEl}
+          </>
+        ) : (
+          <>
+            {inputEl}
+            {iconBtn}
+          </>
+        )}
 
         {/* Search Dropdown Results */}
         <AnimatePresence>
@@ -360,15 +392,16 @@ export function Header() {
               style={{
                 position: 'absolute',
                 top: 'calc(100% + 12px)',
-                right: 0,
-                width: '320px',
+                ...(isLeft ? { left: 0 } : { right: 0 }),
+                width: '340px',
                 maxWidth: 'calc(100vw - 32px)',
                 backgroundColor: 'white',
-                boxShadow: '0 4px 20px rgba(0,0,0,0.15)',
-                borderRadius: '8px',
+                boxShadow: '0 10px 30px rgba(59,53,55,0.16)',
+                border: '1px solid #FEDDE6',
+                borderRadius: '12px',
                 maxHeight: '400px',
                 overflowY: 'auto',
-                zIndex: 99
+                zIndex: 160
               }}
             >
               <div style={{ padding: '0 16px' }}>
@@ -464,6 +497,12 @@ export function Header() {
           )}
         </AnimatePresence>
       </div>
+    );
+  };
+
+  const renderRightIcons = (includeSearch = true) => (
+    <div className="header-right-icons" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+      {includeSearch && renderSearchWidget('right')}
 
       {/* Cart Button */}
       <div
@@ -679,44 +718,50 @@ export function Header() {
 
   return (
     <>
-      {/* ===== MAIN HEADER (Relative, default layout) ===== */}
+      {/* ===== MAIN HEADER (2 filas elegantes en escritorio, 1 fila compacta en móvil) ===== */}
       <header className="main-header" style={{
-        height: '90px',
-        backgroundColor: 'white',
+        background: 'linear-gradient(180deg, #FEE6EE 0%, #FFF2F6 62%, #FFF7FA 100%)',
+        borderBottom: '1px solid #F6D8E3',
         position: 'relative',
         zIndex: 90
       }}>
-        <div className="container" style={{
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          height: '100%'
-        }}>
-          {/* Mobile: Hamburger Button */}
-          <div className="mobile-only header-icon-btn" onClick={() => setIsMobileMenuOpen(true)} style={{ cursor: 'pointer', flex: '0 0 auto' }}>
-            <Menu size={24} color="#3B3537" />
+        <div className="container main-header-inner">
+          {/* Fila 1: Izquierda (Menú en móvil / Buscador en escritorio) | Centro (Logo) | Derecha (Bolsa y Usuario) */}
+          <div className="main-header-top-row">
+            {/* Mobile: Hamburger Button */}
+            <div className="mobile-only header-icon-btn" onClick={() => setIsMobileMenuOpen(true)} style={{ cursor: 'pointer', flex: '0 0 auto' }}>
+              <Menu size={24} color="#3B3537" />
+            </div>
+
+            {/* Desktop: Search on Left */}
+            <div className="desktop-only" style={{ flex: '1 1 0%', alignItems: 'center', justifyContent: 'flex-start' }}>
+              {renderSearchWidget('left')}
+            </div>
+
+            {/* Logo (Center) */}
+            <div style={{ flex: '0 0 auto', padding: '0 16px', display: 'flex', justifyContent: 'center' }}>
+              <Link to="/" style={{ display: 'flex', alignItems: 'center' }}>
+                <img
+                  src="/img/Logo luna sin fondo.png"
+                  alt="Luna Viva Beauty Logo"
+                  className="header-logo"
+                  style={{ objectFit: 'contain' }}
+                />
+              </Link>
+            </div>
+
+            {/* Right: En escritorio bolsa + cuenta; en móvil buscador + bolsa + cuenta */}
+            <div className="desktop-only" style={{ flex: '1 1 0%', justifyContent: 'flex-end' }}>
+              {renderRightIcons(false)}
+            </div>
+            <div className="mobile-only" style={{ flex: '0 0 auto', justifyContent: 'flex-end' }}>
+              {renderRightIcons(true)}
+            </div>
           </div>
 
-          {/* Desktop: Nav Links (Left) */}
-          <div className="desktop-only" style={{ flex: '1 1 0%' }}>
+          {/* Fila 2 (Solo Escritorio): Menú centrado */}
+          <div className="desktop-only main-header-nav-row">
             {renderDesktopNav('main')}
-          </div>
-
-          {/* Logo (Center) */}
-          <div style={{ flex: '0 0 auto', padding: '0 16px', display: 'flex', justifyContent: 'center' }}>
-            <Link to="/" style={{ display: 'flex', alignItems: 'center' }}>
-              <img
-                src="/img/Logo luna sin fondo.png"
-                alt="Luna Viva Beauty Logo"
-                className="header-logo"
-                style={{ objectFit: 'contain' }}
-              />
-            </Link>
-          </div>
-
-          {/* Icons (Right) */}
-          <div style={{ flex: '1 1 0%', display: 'flex', justifyContent: 'flex-end' }}>
-            {renderRightIcons()}
           </div>
         </div>
       </header>
@@ -1053,21 +1098,52 @@ export function Header() {
       </AnimatePresence>
 
       <style>{`
+        .main-header-inner {
+          display: flex;
+          flex-direction: column;
+          padding-top: 10px;
+          padding-bottom: 6px;
+        }
+        .main-header-top-row {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          width: 100%;
+          min-height: 68px;
+        }
+        .main-header-nav-row {
+          width: 100%;
+          justify-content: center;
+          padding: 4px 0 4px;
+        }
         .desktop-nav-link {
-          color: #767676;
+          color: #5C4950;
           transition: color 0.2s ease-in-out;
           text-transform: uppercase;
           letter-spacing: 0.04em;
           font-size: 12px;
           text-decoration: none;
         }
+        .desktop-nav-link-main {
+          text-transform: none !important;
+          letter-spacing: 0.015em !important;
+          font-size: 14px !important;
+          color: #3B3537 !important;
+          font-weight: 500;
+        }
         @media (max-width: 1180px) {
           .desktop-nav-bar {
-            gap: 10px !important;
+            gap: 12px !important;
+          }
+          .desktop-nav-bar-main {
+            gap: 20px !important;
           }
           .desktop-nav-link {
             font-size: 11px !important;
             letter-spacing: 0.03em !important;
+          }
+          .desktop-nav-link-main {
+            font-size: 13px !important;
           }
         }
         .desktop-nav-link:hover,
@@ -1120,6 +1196,16 @@ export function Header() {
         @media (max-width: 768px) {
           .main-header {
             height: 62px !important;
+          }
+          .main-header-inner {
+            height: 100%;
+            justify-content: center;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+          }
+          .main-header-top-row {
+            min-height: 0 !important;
+            height: 100%;
           }
           .sticky-header {
             height: 62px !important;
