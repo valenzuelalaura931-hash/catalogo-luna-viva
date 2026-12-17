@@ -1,11 +1,12 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useRef, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { ShoppingBag, Search, Menu, X, User, LogOut, ShieldCheck, Sparkles } from 'lucide-react';
+import { ShoppingBag, Search, Menu, X, User, LogOut, ShieldCheck, Sparkles, Plus, Minus, ChevronDown } from 'lucide-react';
 import { useCart } from '../../context/CartContext';
 import { useProducts } from '../../context/ProductsContext';
 import { useAuth } from '../../context/AuthContext';
 import { matchProductSearch } from '../../utils/searchUtils';
 import { groupProducts } from '../../utils/productGrouping';
+import { CATALOG_MENU_TREE } from '../../utils/catalogMenu';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export function Header() {
@@ -15,9 +16,37 @@ export function Header() {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [expandedMobileNodes, setExpandedMobileNodes] = useState({});
+  const [openDesktopMenuId, setOpenDesktopMenuId] = useState(null);
   const [isUserMenuOpen, setIsUserMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const closeDesktopTimerRef = useRef(null);
   const navigate = useNavigate();
+
+  useEffect(() => {
+    return () => {
+      if (closeDesktopTimerRef.current) clearTimeout(closeDesktopTimerRef.current);
+    };
+  }, []);
+
+  const handleDesktopMenuEnter = (menuId) => {
+    if (closeDesktopTimerRef.current) clearTimeout(closeDesktopTimerRef.current);
+    setOpenDesktopMenuId(menuId);
+  };
+
+  const handleDesktopMenuLeave = () => {
+    if (closeDesktopTimerRef.current) clearTimeout(closeDesktopTimerRef.current);
+    closeDesktopTimerRef.current = setTimeout(() => {
+      setOpenDesktopMenuId(null);
+    }, 140);
+  };
+
+  const toggleMobileNode = (nodeId) => {
+    setExpandedMobileNodes(prev => ({
+      ...prev,
+      [nodeId]: !prev[nodeId]
+    }));
+  };
 
   React.useEffect(() => {
     const handleScroll = () => {
@@ -38,6 +67,7 @@ export function Header() {
 
   const handleNavClick = (path) => {
     setIsMobileMenuOpen(false);
+    setOpenDesktopMenuId(null);
     navigate(path);
   };
 
@@ -46,19 +76,19 @@ export function Header() {
     transition: 'color var(--duration-fast)',
     textTransform: 'uppercase',
     letterSpacing: '0.05em',
-    fontSize: '13px'
+    fontSize: '12px'
   };
 
   const mobileNavLinkStyle = {
     color: '#3B3537',
-    textTransform: 'uppercase',
-    letterSpacing: '0.08em',
     fontSize: '15px',
     fontWeight: '500',
-    padding: '12px 0',
-    borderBottom: '1px solid #f5f5f5',
+    padding: '13px 16px',
+    borderBottom: '1px solid #F3ECEF',
     width: '100%',
-    textAlign: 'left',
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'space-between',
     cursor: 'pointer'
   };
 
@@ -104,19 +134,172 @@ export function Header() {
     return { searchResults: matched.slice(0, 6), totalSearchMatches: matched.length };
   }, [groupedVisibleProducts, searchQuery]);
 
-  const renderDesktopNav = () => (
+  const renderDesktopNav = (headerPrefix = 'main') => (
     <nav className="desktop-only" style={{
-      gap: 'var(--space-6)',
+      gap: '16px',
       fontWeight: '500',
       display: 'flex',
-      alignItems: 'center'
+      alignItems: 'center',
+      position: 'relative',
+      whiteSpace: 'nowrap'
     }}>
-      <Link to="/" className="desktop-nav-link">INICIO</Link>
-      <Link to="/shop?category=Kits" className="desktop-nav-link">KITS</Link>
-      <Link to="/shop?category=Accesorios" className="desktop-nav-link">ACCESORIOS</Link>
-      <Link to="/shop?category=Capilar" className="desktop-nav-link">CABELLO</Link>
-      <Link to="/shop?category=Skincare" className="desktop-nav-link">SKINCARE</Link>
-      <Link to="/shop?category=Maquillaje" className="desktop-nav-link">MAQUILLAJE</Link>
+      {CATALOG_MENU_TREE.map(item => {
+        const hasChildren = Array.isArray(item.children) && item.children.length > 0;
+        const activeKey = `${headerPrefix}-${item.id}`;
+        const isOpen = openDesktopMenuId === activeKey;
+
+        if (!hasChildren) {
+          return (
+            <Link key={item.id} to={item.to} className="desktop-nav-link">
+              {item.desktopLabel || item.label}
+            </Link>
+          );
+        }
+
+        return (
+          <div
+            key={item.id}
+            style={{ position: 'relative', display: 'flex', alignItems: 'center' }}
+            onMouseEnter={() => handleDesktopMenuEnter(activeKey)}
+            onMouseLeave={handleDesktopMenuLeave}
+          >
+            <Link
+              to={item.to}
+              onClick={() => setOpenDesktopMenuId(null)}
+              className={`desktop-nav-link ${isOpen ? 'desktop-nav-link-active' : ''}`}
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', padding: '8px 0' }}
+            >
+              <span>{item.desktopLabel || item.label}</span>
+              <ChevronDown
+                size={13}
+                style={{
+                  transition: 'transform 0.2s ease',
+                  transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)'
+                }}
+              />
+            </Link>
+
+            <AnimatePresence>
+              {isOpen && (
+                <motion.div
+                  initial={{ opacity: 0, y: 6 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: 6 }}
+                  transition={{ duration: 0.16 }}
+                  style={{
+                    position: 'absolute',
+                    top: '100%',
+                    left: '0',
+                    backgroundColor: '#FFFFFF',
+                    borderRadius: '14px',
+                    boxShadow: '0 14px 36px rgba(59, 53, 55, 0.14)',
+                    border: '1px solid #FEDDE6',
+                    padding: item.isMega ? '20px 22px 14px' : '12px 14px',
+                    zIndex: 150,
+                    minWidth: item.isMega ? '640px' : '240px',
+                    maxWidth: 'calc(100vw - 40px)'
+                  }}
+                >
+                  {item.isMega ? (
+                    <>
+                      <div style={{
+                        display: 'grid',
+                        gridTemplateColumns: 'repeat(4, minmax(130px, 1fr))',
+                        gap: '18px'
+                      }}>
+                        {item.children.filter(c => !c.isViewAll).map(group => (
+                          <div key={group.id}>
+                            <Link
+                              to={group.to}
+                              onClick={() => setOpenDesktopMenuId(null)}
+                              style={{
+                                display: 'block',
+                                fontSize: '13px',
+                                fontWeight: '700',
+                                color: '#8A5B66',
+                                textTransform: 'uppercase',
+                                letterSpacing: '0.04em',
+                                paddingBottom: '8px',
+                                marginBottom: '8px',
+                                borderBottom: '1px solid #F7E8EE',
+                                textDecoration: 'none'
+                              }}
+                            >
+                              {group.label}
+                            </Link>
+                            <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                              {(group.children || []).map(leaf => (
+                                <Link
+                                  key={leaf.id}
+                                  to={leaf.to}
+                                  onClick={() => setOpenDesktopMenuId(null)}
+                                  className="desktop-dropdown-item"
+                                  style={{
+                                    fontSize: '13px',
+                                    color: leaf.isViewAll ? '#8A5B66' : '#3B3537',
+                                    fontWeight: leaf.isViewAll ? '700' : '400',
+                                    padding: '5px 8px',
+                                    borderRadius: '8px',
+                                    textDecoration: 'none'
+                                  }}
+                                >
+                                  {leaf.label}
+                                </Link>
+                              ))}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                      <div style={{
+                        marginTop: '14px',
+                        paddingTop: '10px',
+                        borderTop: '1px solid #F7E8EE',
+                        textAlign: 'right'
+                      }}>
+                        <Link
+                          to={item.to}
+                          onClick={() => setOpenDesktopMenuId(null)}
+                          style={{
+                            fontSize: '12.5px',
+                            fontWeight: '700',
+                            color: '#8A5B66',
+                            textDecoration: 'none'
+                          }}
+                        >
+                          Ver todo {item.label} →
+                        </Link>
+                      </div>
+                    </>
+                  ) : (
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '3px' }}>
+                      {item.children.map(child => (
+                        <Link
+                          key={child.id}
+                          to={child.to}
+                          onClick={() => setOpenDesktopMenuId(null)}
+                          className="desktop-dropdown-item"
+                          style={{
+                            fontSize: '13.5px',
+                            color: child.isViewAll ? '#8A5B66' : '#3B3537',
+                            fontWeight: child.isViewAll ? '700' : '500',
+                            padding: '8px 10px',
+                            borderRadius: '8px',
+                            textDecoration: 'none',
+                            borderTop: child.isViewAll ? '1px solid #F7E8EE' : 'none',
+                            marginTop: child.isViewAll ? '4px' : 0
+                          }}
+                        >
+                          {child.isViewAll ? `Ver todo ${item.label}` : child.label}
+                        </Link>
+                      ))}
+                    </div>
+                  )}
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </div>
+        );
+      })}
     </nav>
   );
 
@@ -503,12 +686,12 @@ export function Header() {
           </div>
 
           {/* Desktop: Nav Links (Left) */}
-          <div className="desktop-only" style={{ flex: 1 }}>
-            {renderDesktopNav()}
+          <div className="desktop-only" style={{ flex: '1 1 0%' }}>
+            {renderDesktopNav('main')}
           </div>
 
           {/* Logo (Center) */}
-          <div style={{ flex: 1, display: 'flex', justifyContent: 'center' }}>
+          <div style={{ flex: '0 0 auto', padding: '0 16px', display: 'flex', justifyContent: 'center' }}>
             <Link to="/" style={{ display: 'flex', alignItems: 'center' }}>
               <img
                 src="/img/Logo luna sin fondo.png"
@@ -520,7 +703,7 @@ export function Header() {
           </div>
 
           {/* Icons (Right) */}
-          <div style={{ flex: '0 0 auto', display: 'flex', justifyContent: 'flex-end' }}>
+          <div style={{ flex: '1 1 0%', display: 'flex', justifyContent: 'flex-end' }}>
             {renderRightIcons()}
           </div>
         </div>
@@ -564,7 +747,7 @@ export function Header() {
 
           {/* Desktop: Nav Links (Center) */}
           <div className="desktop-only" style={{ flex: 2, display: 'flex', justifyContent: 'center' }}>
-            {renderDesktopNav()}
+            {renderDesktopNav('sticky')}
           </div>
 
           {/* Icons (Right) */}
@@ -594,46 +777,174 @@ export function Header() {
               initial={{ x: '-100%' }}
               animate={{ x: 0 }}
               exit={{ x: '-100%' }}
-              transition={{ type: 'tween', duration: 0.3 }}
+              transition={{ type: 'tween', duration: 0.28 }}
               style={{
                 position: 'fixed',
                 top: 0,
                 left: 0,
                 bottom: 0,
-                width: '280px',
-                maxWidth: '80vw',
+                width: '310px',
+                maxWidth: '86vw',
                 backgroundColor: 'white',
                 zIndex: 201,
                 display: 'flex',
-                flexDirection: 'column',
-                padding: '24px'
+                flexDirection: 'column'
               }}
             >
-              {/* Close button */}
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '32px' }}>
+              {/* Barra superior estilo boutique (MENÚ + botón cerrar) */}
+              <div style={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                backgroundColor: '#FFF5F8',
+                borderBottom: '2px solid #EFC4D2',
+                padding: '12px 16px'
+              }}>
                 <img
                   src="/img/Logo luna sin fondo.png"
                   alt="Luna Viva"
-                  style={{ height: '40px' }}
+                  style={{ height: '32px', width: '32px', objectFit: 'contain' }}
                 />
-                <button onClick={() => setIsMobileMenuOpen(false)} style={{ display: 'flex' }}>
-                  <X size={24} color="#3B3537" />
+                <span style={{
+                  fontSize: '13px',
+                  fontWeight: '700',
+                  letterSpacing: '0.12em',
+                  color: '#3B3537'
+                }}>
+                  MENÚ
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  aria-label="Cerrar menú"
+                  style={{
+                    width: '32px',
+                    height: '32px',
+                    borderRadius: '8px',
+                    backgroundColor: '#8A5B66',
+                    color: '#FFFFFF',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    cursor: 'pointer'
+                  }}
+                >
+                  <X size={18} />
                 </button>
               </div>
 
-              {/* Nav Links */}
-              <nav style={{ display: 'flex', flexDirection: 'column' }}>
-                <div onClick={() => handleNavClick('/')} style={mobileNavLinkStyle}>INICIO</div>
-                <div onClick={() => handleNavClick('/shop?category=Kits')} style={mobileNavLinkStyle}>KITS</div>
-                <div onClick={() => handleNavClick('/shop?category=Accesorios')} style={mobileNavLinkStyle}>ACCESORIOS</div>
-                <div onClick={() => handleNavClick('/shop?category=Capilar')} style={mobileNavLinkStyle}>CABELLO</div>
-                <div onClick={() => handleNavClick('/shop?category=Skincare')} style={mobileNavLinkStyle}>SKINCARE</div>
-                <div onClick={() => handleNavClick('/shop?category=Maquillaje')} style={mobileNavLinkStyle}>MAQUILLAJE</div>
-                <div onClick={() => handleNavClick('/shop')} style={{ ...mobileNavLinkStyle, borderBottom: 'none', color: '#EAA3C7', fontWeight: '600' }}>VER TODO</div>
+              {/* Árbol desplegable multinivel (+/-) */}
+              <nav style={{
+                display: 'flex',
+                flexDirection: 'column',
+                flex: 1,
+                overflowY: 'auto',
+                WebkitOverflowScrolling: 'touch'
+              }}>
+                {CATALOG_MENU_TREE.map(item => {
+                  const hasChildren = Array.isArray(item.children) && item.children.length > 0;
+                  const isExpanded = Boolean(expandedMobileNodes[item.id]);
+
+                  if (!hasChildren) {
+                    return (
+                      <div key={item.id} onClick={() => handleNavClick(item.to)} style={mobileNavLinkStyle}>
+                        <span>{item.label}</span>
+                      </div>
+                    );
+                  }
+
+                  return (
+                    <div key={item.id}>
+                      <div
+                        onClick={() => toggleMobileNode(item.id)}
+                        style={{
+                          ...mobileNavLinkStyle,
+                          backgroundColor: isExpanded ? '#FFF8FA' : '#FFFFFF',
+                          fontWeight: isExpanded ? '600' : '500'
+                        }}
+                      >
+                        <span>{item.label}</span>
+                        {isExpanded ? <Minus size={16} color="#8A5B66" /> : <Plus size={16} color="#8A5B66" />}
+                      </div>
+
+                      {isExpanded && (
+                        <div style={{ backgroundColor: '#FFFDFE' }}>
+                          {item.children.map(child => {
+                            const hasGrandChildren = Array.isArray(child.children) && child.children.length > 0;
+                            const isChildExpanded = Boolean(expandedMobileNodes[child.id]);
+
+                            if (!hasGrandChildren) {
+                              return (
+                                <div
+                                  key={child.id}
+                                  onClick={() => handleNavClick(child.to)}
+                                  style={{
+                                    ...mobileNavLinkStyle,
+                                    paddingLeft: '30px',
+                                    fontSize: '14.5px',
+                                    color: child.isViewAll ? '#8A5B66' : '#3B3537',
+                                    fontWeight: child.isViewAll ? '600' : '400'
+                                  }}
+                                >
+                                  <span>{child.label}</span>
+                                </div>
+                              );
+                            }
+
+                            return (
+                              <div key={child.id}>
+                                <div
+                                  onClick={() => toggleMobileNode(child.id)}
+                                  style={{
+                                    ...mobileNavLinkStyle,
+                                    paddingLeft: '30px',
+                                    fontSize: '14.5px',
+                                    backgroundColor: isChildExpanded ? '#FAF2F5' : '#FFFDFE',
+                                    fontWeight: isChildExpanded ? '600' : '500'
+                                  }}
+                                >
+                                  <span>{child.label}</span>
+                                  {isChildExpanded ? <Minus size={15} color="#8A5B66" /> : <Plus size={15} color="#8A5B66" />}
+                                </div>
+
+                                {isChildExpanded && (
+                                  <div style={{ backgroundColor: '#FFFFFF' }}>
+                                    {child.children.map(leaf => (
+                                      <div
+                                        key={leaf.id}
+                                        onClick={() => handleNavClick(leaf.to)}
+                                        style={{
+                                          ...mobileNavLinkStyle,
+                                          paddingLeft: '48px',
+                                          fontSize: '14px',
+                                          color: leaf.isViewAll ? '#8A5B66' : '#4A4346',
+                                          fontWeight: leaf.isViewAll ? '600' : '400'
+                                        }}
+                                      >
+                                        <span>{leaf.label}</span>
+                                      </div>
+                                    ))}
+                                  </div>
+                                )}
+                              </div>
+                            );
+                          })}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
+
+                <div
+                  onClick={() => handleNavClick('/shop')}
+                  style={{ ...mobileNavLinkStyle, color: '#8A5B66', fontWeight: '600' }}
+                >
+                  <span>Ver todo el catálogo</span>
+                </div>
               </nav>
 
               {/* Bottom links & Auth */}
-              <div style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: '12px', paddingTop: '20px', borderTop: '1px solid #f5f5f5' }}>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', padding: '14px 16px 18px', borderTop: '1px solid #F3ECEF', backgroundColor: '#FFFFFF' }}>
                 {currentUser ? (
                   <div style={{ backgroundColor: '#FAF5F7', padding: '12px', borderRadius: '10px', marginBottom: '4px' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '8px' }}>
@@ -735,11 +1046,19 @@ export function Header() {
           transition: color 0.2s ease-in-out;
           text-transform: uppercase;
           letter-spacing: 0.05em;
-          font-size: 13px;
+          font-size: 12.5px;
           text-decoration: none;
         }
-        .desktop-nav-link:hover {
-          color: #EAA3C7;
+        .desktop-nav-link:hover,
+        .desktop-nav-link-active {
+          color: #8A5B66 !important;
+        }
+        .desktop-dropdown-item {
+          transition: background-color 0.15s ease, color 0.15s ease;
+        }
+        .desktop-dropdown-item:hover {
+          background-color: #FFF5F8;
+          color: #8A5B66 !important;
         }
         .header-icon-btn {
           width: 38px;

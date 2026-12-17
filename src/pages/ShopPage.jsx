@@ -8,6 +8,7 @@ import { FilterSidebar } from '../components/shop/FilterSidebar';
 import { Button } from '../components/ui/Button';
 import { SlidersHorizontal, X } from 'lucide-react';
 import { groupProducts } from '../utils/productGrouping';
+import { getSubcategoryLabel, isAccessorySubKey, matchesSubcategory } from '../utils/catalogMenu';
 
 export function ShopPage() {
   const { products } = useProducts();
@@ -16,6 +17,7 @@ export function ShopPage() {
   // Función para obtener filtros iniciales de la URL o recuperarlos de sessionStorage
   const getInitialFilters = () => {
     const urlCat = searchParams.get('category');
+    const urlSub = searchParams.get('sub');
     const urlBrand = searchParams.get('brand');
     const urlSearch = searchParams.get('search');
     const urlLimit = searchParams.get('limit');
@@ -25,12 +27,13 @@ export function ShopPage() {
       saved = JSON.parse(sessionStorage.getItem('lv_shop_filters') || 'null');
     } catch (e) {}
 
-    const hasUrlParams = urlCat !== null || urlBrand !== null || urlSearch !== null || urlLimit !== null;
+    const hasUrlParams = urlCat !== null || urlSub !== null || urlBrand !== null || urlSearch !== null || urlLimit !== null;
 
     if (hasUrlParams) {
       return {
-        category: urlSearch ? (urlCat || 'Todas') : (urlCat || 'Todas'),
-        brand: urlSearch ? (urlBrand || 'Todas') : (urlBrand || 'Todas'),
+        category: urlCat || 'Todas',
+        sub: urlSub || '',
+        brand: urlBrand || 'Todas',
         search: urlSearch || '',
         limit: urlLimit ? parseInt(urlLimit, 10) : 24
       };
@@ -39,17 +42,19 @@ export function ShopPage() {
     if (saved) {
       return {
         category: saved.category || 'Todas',
+        sub: saved.sub || '',
         brand: saved.brand || 'Todas',
         search: saved.search || '',
         limit: saved.limit || 24
       };
     }
 
-    return { category: 'Todas', brand: 'Todas', search: '', limit: 24 };
+    return { category: 'Todas', sub: '', brand: 'Todas', search: '', limit: 24 };
   };
 
   const initial = useMemo(getInitialFilters, []);
   const [selectedCategory, setSelectedCategory] = useState(initial.category);
+  const [selectedSub, setSelectedSub] = useState(initial.sub);
   const [selectedBrand, setSelectedBrand] = useState(initial.brand);
   const [searchQuery, setSearchQuery] = useState(initial.search);
   const [visibleLimit, setVisibleLimit] = useState(initial.limit);
@@ -59,6 +64,7 @@ export function ShopPage() {
   // Sincronizar si cambian los parámetros en la URL (ej: clics en header nav o buscador)
   useEffect(() => {
     const urlCat = searchParams.get('category');
+    const urlSub = searchParams.get('sub');
     const urlBrand = searchParams.get('brand');
     const urlSearch = searchParams.get('search');
     const urlLimit = searchParams.get('limit');
@@ -67,16 +73,23 @@ export function ShopPage() {
       if (urlSearch !== searchQuery) {
         setSearchQuery(urlSearch);
       }
-      // Cuando viene una búsqueda, si no se especificó categoría o marca en la URL, mostrar de todas las categorías
       if (urlCat === null && selectedCategory !== 'Todas') {
         setSelectedCategory('Todas');
+      }
+      if (urlSub === null && selectedSub) {
+        setSelectedSub('');
       }
       if (urlBrand === null && selectedBrand !== 'Todas') {
         setSelectedBrand('Todas');
       }
     } else {
-      if (urlCat !== null && urlCat !== selectedCategory) {
-        setSelectedCategory(urlCat);
+      const nextCat = urlCat !== null ? urlCat : 'Todas';
+      if (nextCat !== selectedCategory) {
+        setSelectedCategory(nextCat);
+      }
+      const nextSub = urlSub || '';
+      if (nextSub !== selectedSub) {
+        setSelectedSub(nextSub);
       }
       if (urlBrand !== null && urlBrand !== selectedBrand) {
         setSelectedBrand(urlBrand);
@@ -89,23 +102,26 @@ export function ShopPage() {
   }, [searchParams]);
 
   // Actualizador centralizado de filtros que sincroniza URL y sessionStorage
-  const updateFilters = (newCat, newBrand, newSearch, newLimit) => {
+  const updateFilters = (newCat, newBrand, newSearch, newLimit, newSub) => {
     const nextCat = newCat !== undefined ? newCat : selectedCategory;
+    const nextSub = newSub !== undefined ? newSub : selectedSub;
     const nextBrand = newBrand !== undefined ? newBrand : selectedBrand;
     const nextSearch = newSearch !== undefined ? newSearch : searchQuery;
     const nextLimit = newLimit !== undefined ? newLimit : visibleLimit;
 
     setSelectedCategory(nextCat);
+    setSelectedSub(nextSub);
     setSelectedBrand(nextBrand);
     setSearchQuery(nextSearch);
     if (newLimit !== undefined) {
       setVisibleLimit(nextLimit);
-    } else if (newCat !== undefined || newBrand !== undefined || newSearch !== undefined) {
+    } else if (newCat !== undefined || newSub !== undefined || newBrand !== undefined || newSearch !== undefined) {
       setVisibleLimit(24);
     }
 
     const params = new URLSearchParams();
     if (nextCat && nextCat !== 'Todas') params.set('category', nextCat);
+    if (nextSub) params.set('sub', nextSub);
     if (nextBrand && nextBrand !== 'Todas') params.set('brand', nextBrand);
     if (nextSearch && nextSearch.trim()) params.set('search', nextSearch.trim());
     if (nextLimit && nextLimit > 24) params.set('limit', nextLimit.toString());
@@ -115,6 +131,7 @@ export function ShopPage() {
     try {
       sessionStorage.setItem('lv_shop_filters', JSON.stringify({
         category: nextCat,
+        sub: nextSub,
         brand: nextBrand,
         search: nextSearch,
         limit: nextLimit
@@ -124,7 +141,7 @@ export function ShopPage() {
   };
 
   const handleCategoryChange = (cat) => {
-    updateFilters(cat, undefined, undefined);
+    updateFilters(cat, undefined, undefined, undefined, '');
   };
 
   const handleBrandChange = (brand) => {
@@ -136,7 +153,7 @@ export function ShopPage() {
       sessionStorage.removeItem('lv_shop_filters');
       sessionStorage.removeItem('lv_shop_filters_query');
     } catch (e) {}
-    updateFilters('Todas', 'Todas', '', 24);
+    updateFilters('Todas', 'Todas', '', 24, '');
   };
 
   // Productos visibles al público (excluyendo los ocultos)
@@ -168,16 +185,19 @@ export function ShopPage() {
 
     const list = [];
     groupedProducts.forEach(group => {
-      const matchesCategory = selectedCategory === 'Todas' ||
-        (selectedCategory === 'Kits' && isGroupKit(group)) ||
-        group.category === selectedCategory ||
-        (selectedCategory === 'Accesorios' && (group.category === 'Accesorios de Maquillaje' || group.category === 'Accesorios')) ||
-        (selectedCategory === 'Accesorios de Maquillaje' && (group.category === 'Accesorios' || group.category === 'Accesorios de Maquillaje')) ||
-        (selectedCategory === 'Cabello' && group.category === 'Capilar');
+      const matchesCategory = isAccessorySubKey(selectedSub)
+        ? (group.category === 'Accesorios' || group.category === 'Accesorios de Maquillaje' || group.category === 'Maquillaje')
+        : (selectedCategory === 'Todas' ||
+          (selectedCategory === 'Kits' && isGroupKit(group)) ||
+          group.category === selectedCategory ||
+          (selectedCategory === 'Accesorios' && (group.category === 'Accesorios de Maquillaje' || group.category === 'Accesorios')) ||
+          (selectedCategory === 'Accesorios de Maquillaje' && (group.category === 'Accesorios' || group.category === 'Accesorios de Maquillaje')) ||
+          (selectedCategory === 'Cabello' && group.category === 'Capilar'));
+      const matchesSub = matchesSubcategory(group, selectedSub);
       const matchesBrand = selectedBrand === 'Todas' || group.brand === selectedBrand;
 
       const searchRes = matchProductSearch(group, searchQuery);
-      if (matchesCategory && matchesBrand && searchRes.matches) {
+      if (matchesCategory && matchesSub && matchesBrand && searchRes.matches) {
         list.push({ group, score: searchRes.score });
       }
     });
@@ -195,7 +215,7 @@ export function ShopPage() {
       if (aOut && !bOut) return 1;
       return 0;
     }).map(item => item.group);
-  }, [groupedProducts, selectedCategory, selectedBrand, searchQuery]);
+  }, [groupedProducts, selectedCategory, selectedSub, selectedBrand, searchQuery]);
 
   const visibleProducts = filteredProducts.slice(0, visibleLimit);
 
@@ -237,7 +257,7 @@ export function ShopPage() {
     };
   }, []);
 
-  const hasActiveFilters = selectedCategory !== 'Todas' || selectedBrand !== 'Todas' || Boolean(searchQuery);
+  const hasActiveFilters = selectedCategory !== 'Todas' || Boolean(selectedSub) || selectedBrand !== 'Todas' || Boolean(searchQuery);
 
   return (
     <div style={{ backgroundColor: '#FDE8F0', minHeight: '100vh', padding: 'var(--space-6) 0' }}>
@@ -258,7 +278,9 @@ export function ShopPage() {
             margin: '0 0 var(--space-5) 0',
             fontFamily: 'serif'
           }}>
-            {selectedCategory === 'Todas' ? 'TODOS LOS PRODUCTOS' : selectedCategory.toUpperCase()}
+            {selectedSub
+              ? getSubcategoryLabel(selectedSub).toUpperCase()
+              : (selectedCategory === 'Todas' ? 'TODOS LOS PRODUCTOS' : selectedCategory.toUpperCase())}
           </h2>
 
         {/* Barra de Búsqueda Inteligente Integrada en Catálogo */}
@@ -465,6 +487,30 @@ export function ShopPage() {
                       onClick={() => handleCategoryChange('Todas')}
                       style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#888', fontSize: '12px', padding: 0 }}
                       title="Quitar filtro de categoría"
+                    >
+                      ✕
+                    </button>
+                  </span>
+                )}
+
+                {selectedSub && (
+                  <span style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '6px',
+                    backgroundColor: '#FFFFFF',
+                    padding: '4px 10px',
+                    borderRadius: '16px',
+                    fontSize: '12px',
+                    border: '1px solid #E5E0E2',
+                    color: '#333'
+                  }}>
+                    Tipo: <strong>{getSubcategoryLabel(selectedSub)}</strong>
+                    <button
+                      type="button"
+                      onClick={() => updateFilters(undefined, undefined, undefined, undefined, '')}
+                      style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#888', fontSize: '12px', padding: 0 }}
+                      title="Quitar filtro de subcategoría"
                     >
                       ✕
                     </button>
