@@ -21864,5 +21864,31 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1846",
+    "sku": "LV-1846",
+    "barcode": "770376058481",
+    "name": "Kit capilar Profesional / Georgina",
+    "brand": "Milagros",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 218899,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "✨ KIT CAPILAR MILAGROS PROFESSIONAL / GEORGINA 💜👑\n\nMilagros Professional presenta tres fórmulas desarrolladas con Bio-Bond Peptide Complex, tecnología biomimética que actúa en la fibra capilar reconstruyendo desde el interior lo que los procesos químicos y el calor destruyeron.\n\nIdeal para cabellos extremadamente dañados, decolorados, teñidos, porosos o debilitados por procesos químicos y exposición frecuente al calor.",
+    "benefits": "🧴 Shampoo Professional Reparación Intensiva: Limpia en profundidad mientras ayuda a reparar la fibra capilar dañada y prepara el cabello para el tratamiento.\n💧 Acondicionador Professional: Desenreda, hidrata, suaviza y ayuda a sellar la cutícula.\n💜 Mascarilla Professional: Tratamiento intensivo que ayuda a reparar los enlaces capilares, fortalecer la fibra y mejorar su resistencia.\n🧬 Bio-Bond Peptide Complex: Tecnología biomimética reparadora desde el interior.",
+    "howToUse": "1. Lava tu cabello con el Shampoo Professional Reparación Intensiva masajeando suavemente y enjuaga.\n2. Aplica la Mascarilla Professional de medios a puntas como tratamiento intensivo para reparar los enlaces y fortalecer la fibra; deja actuar unos minutos y enjuaga.\n3. Finaliza con el Acondicionador Professional para desenredar, hidratar, suavizar y sellar la cutícula.",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - kit capilar profesional - georgina.webp",
+    "images": [
+      "/catalogo-img/Milagros/capilar/milagros - kit capilar profesional - georgina.webp",
+      "/catalogo-img/Milagros/capilar/milagros - kit capilar profesional - aro luz.webp",
+      "/catalogo-img/Milagros/capilar/milagros - kit capilar profesional - estudio trio.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
