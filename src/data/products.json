@@ -21838,5 +21838,31 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1844",
+    "sku": "LV-1844",
+    "barcode": "770503296162",
+    "name": "Kit rescate total leche y proteinas",
+    "brand": "Click Hair",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 215900,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "✨ KIT RESCATE TOTAL · LECHE Y PROTEÍNAS – CLICK HAIR 🥛💖\n\nSi tu cabello está muy dañado, quebradizo o poroso, este kit tiene todo lo que necesitas para empezar a recuperarlo desde el primer lavado. El Kit Rescate Total · Leche y Proteínas de Click Hair reúne los productos de la rutina completa de reparación intensiva: shampoo, acondicionador, mascarilla + booster de proteínas.\n\nUna rutina capilar de nivel profesional, con tecnología coreana, desarrollada para rescatar el cabello en emergencia y devolverle fuerza, suavidad y vida.",
+    "benefits": "🧴 Shampoo de Leche y Proteínas 300 ml: Limpia suavemente mientras activa la reparación desde la raíz.\n💧 Acondicionador de Leche y Proteínas 300 ml: Hidrata, suaviza y prepara la fibra para el tratamiento intensivo.\n🥛 Mascarilla de Leche y Proteínas: Reconstruye y recupera la fibra capilar desde el interior.\n✨ Booster de Proteínas: Al mezclarse con la mascarilla, intensifica la reparación con una dosis extra de proteínas y transforma la fórmula en una cremosa textura rosada.",
+    "howToUse": "1. Lava el cabello con el Shampoo de Leche y Proteínas masajeando suavemente y enjuaga.\n2. Mezcla el Booster de Proteínas con la Mascarilla hasta obtener su textura rosada cremosa, aplica de medios a puntas y deja actuar de 15 a 45 minutos antes de enjuagar.\n3. Finaliza aplicando el Acondicionador de medios a puntas para hidratar, suavizar y sellar la cutícula.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - kit rescate total - leche y proteinas booster splash.webp",
+    "images": [
+      "/catalogo-img/Click Hair/capilar/click hair - kit rescate total - leche y proteinas booster splash.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - kit rescate total - leche y proteinas podios.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - kit rescate total - leche y proteinas trio estudio.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
