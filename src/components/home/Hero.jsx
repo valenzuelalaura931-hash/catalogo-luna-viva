@@ -26,7 +26,7 @@ export function Hero() {
     if (banners.length <= 1) return;
     const timer = setInterval(() => {
       setCurrent((prev) => (prev + 1) % banners.length);
-    }, 5000);
+    }, 8000);
     return () => clearInterval(timer);
   }, []);
 
