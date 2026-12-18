@@ -59,6 +59,11 @@ export function Header() {
   const handleSearch = (e) => {
     e.preventDefault();
     if (searchQuery.trim()) {
+      try {
+        sessionStorage.removeItem('lv_shop_scroll');
+        sessionStorage.removeItem('lv_shop_last_card');
+        sessionStorage.removeItem('lv_home_scroll');
+      } catch (err) {}
       navigate(`/shop?search=${encodeURIComponent(searchQuery.trim())}`);
       setIsSearchOpen(false);
       setSearchQuery('');
@@ -68,6 +73,11 @@ export function Header() {
   const handleNavClick = (path) => {
     setIsMobileMenuOpen(false);
     setOpenDesktopMenuId(null);
+    try {
+      sessionStorage.removeItem('lv_shop_scroll');
+      sessionStorage.removeItem('lv_shop_last_card');
+      sessionStorage.removeItem('lv_home_scroll');
+    } catch (err) {}
     navigate(path);
   };
 

@@ -7,8 +7,8 @@ export function PageLoader() {
   const [isLoading, setIsLoading] = useState(false);
 
   useEffect(() => {
-    // No mostrar pantalla de carga al cambiar entre tonos/aromas de un producto
-    if (state?.fromToneClick) {
+    // No mostrar pantalla de carga al cambiar entre tonos o regresar al listado conservando scroll
+    if (state?.fromToneClick || state?.restoreScroll) {
       setIsLoading(false);
       return;
     }

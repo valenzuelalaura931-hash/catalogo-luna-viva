@@ -17,12 +17,12 @@ export function ProductPage() {
   const handleGoBack = (e) => {
     if (e) e.preventDefault();
     if (location.state?.from) {
-      navigate(location.state.from);
+      navigate(location.state.from, { state: { restoreScroll: true } });
     } else if (window.history.length > 2) {
       navigate(-1);
     } else {
       const savedQuery = sessionStorage.getItem('lv_shop_filters_query');
-      navigate(savedQuery ? `/shop?${savedQuery}` : '/shop');
+      navigate(savedQuery ? `/shop?${savedQuery}` : '/shop', { state: { restoreScroll: true } });
     }
   };
   const [activeTab, setActiveTab] = useState('description');

@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation, useNavigationType } from 'react-router-dom';
 import { useEffect } from 'react';
 import { Header } from './components/layout/Header';
 import { Footer } from './components/layout/Footer';
@@ -26,19 +26,49 @@ import { AuthModal } from './components/auth/AuthModal';
 
 function ScrollToTop() {
   const { pathname, state } = useLocation();
-  
+  const navType = useNavigationType();
+
+  useEffect(() => {
+    if ('scrollRestoration' in window.history) {
+      window.history.scrollRestoration = 'manual';
+    }
+  }, []);
+
   useEffect(() => {
     // No saltar hacia arriba al cambiar entre tonos/aromas del mismo producto
     if (state?.fromToneClick) {
       return;
     }
-    // Si regresamos a /shop y hay una posición de scroll guardada, no forzar (0, 0)
-    if (pathname === '/shop' && sessionStorage.getItem('lv_shop_scroll')) {
+    // En /shop, ShopPage restaura su propia posición si hay scroll guardado o regreso
+    if (pathname === '/shop' && (sessionStorage.getItem('lv_shop_scroll') || state?.restoreScroll || navType === 'POP')) {
       return;
     }
+    // En Inicio (/), restaurar scroll si el usuario regresó desde un producto destacado
+    if (pathname === '/') {
+      const homeScroll = sessionStorage.getItem('lv_home_scroll');
+      if (homeScroll && (state?.restoreScroll || navType === 'POP')) {
+        const y = parseInt(homeScroll, 10);
+        if (!isNaN(y) && y > 0) {
+          const r1 = requestAnimationFrame(() => window.scrollTo({ top: y, behavior: 'instant' }));
+          const t1 = setTimeout(() => window.scrollTo({ top: y, behavior: 'instant' }), 80);
+          const t2 = setTimeout(() => {
+            window.scrollTo({ top: y, behavior: 'instant' });
+            sessionStorage.removeItem('lv_home_scroll');
+          }, 350);
+          return () => {
+            cancelAnimationFrame(r1);
+            clearTimeout(t1);
+            clearTimeout(t2);
+          };
+        }
+      }
+      if (navType !== 'POP') {
+        try { sessionStorage.removeItem('lv_home_scroll'); } catch (e) {}
+      }
+    }
     window.scrollTo(0, 0);
-  }, [pathname, state]);
-  
+  }, [pathname, state, navType]);
+
   return null;
 }
 

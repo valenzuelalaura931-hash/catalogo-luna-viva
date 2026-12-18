@@ -7,13 +7,21 @@ import { trackProductEvent } from '../../utils/popularity';
 
 export function ProductCard({ product }) {
   const location = useLocation();
+  const skipEnterAnim = typeof window !== 'undefined' && Boolean(sessionStorage.getItem('lv_shop_scroll'));
 
   const handleProductClick = () => {
     try {
       const targetId = selectedVariant?.id || product?.id;
       if (targetId) trackProductEvent(targetId, 'click');
-      if (window.scrollY > 0) {
-        sessionStorage.setItem('lv_shop_scroll', window.scrollY.toString());
+      const y = Math.max(
+        window.scrollY || 0,
+        window.pageYOffset || 0,
+        document.documentElement?.scrollTop || 0,
+        document.body?.scrollTop || 0
+      );
+      if (y > 0) {
+        sessionStorage.setItem('lv_shop_scroll', String(Math.round(y)));
+        sessionStorage.setItem('lv_shop_last_card', String(product.groupKey || targetId || ''));
       }
     } catch (e) { }
   };
@@ -115,11 +123,13 @@ export function ProductCard({ product }) {
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 15 }}
+      data-group-key={product.groupKey || product.id}
+      data-product-id={currentId}
+      initial={skipEnterAnim ? false : { opacity: 0, y: 15 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       whileHover={{ y: -5 }}
-      transition={{ duration: 0.4 }}
+      transition={{ duration: skipEnterAnim ? 0 : 0.4 }}
       style={{
         backgroundColor: 'white',
         borderRadius: 'var(--radius-lg)',

@@ -60,6 +60,7 @@ export function ShopPage() {
   const [visibleLimit, setVisibleLimit] = useState(initial.limit);
   const [showMobileFilters, setShowMobileFilters] = useState(false);
   const scrollRestoredRef = useRef(false);
+  const isRestoringScrollRef = useRef(false);
 
   // Sincronizar si cambian los parámetros en la URL (ej: clics en header nav o buscador)
   useEffect(() => {
@@ -117,6 +118,10 @@ export function ShopPage() {
       setVisibleLimit(nextLimit);
     } else if (newCat !== undefined || newSub !== undefined || newBrand !== undefined || newSearch !== undefined) {
       setVisibleLimit(24);
+      try {
+        sessionStorage.removeItem('lv_shop_scroll');
+        sessionStorage.removeItem('lv_shop_last_card');
+      } catch (e) {}
     }
 
     const params = new URLSearchParams();
@@ -152,6 +157,8 @@ export function ShopPage() {
     try {
       sessionStorage.removeItem('lv_shop_filters');
       sessionStorage.removeItem('lv_shop_filters_query');
+      sessionStorage.removeItem('lv_shop_scroll');
+      sessionStorage.removeItem('lv_shop_last_card');
     } catch (e) {}
     updateFilters('Todas', 'Todas', '', 24, '');
   };
@@ -219,41 +226,92 @@ export function ShopPage() {
 
   const visibleProducts = filteredProducts.slice(0, visibleLimit);
 
-  // Restauración de scroll al regresar a la tienda
+  // Restauración precisa de scroll al regresar desde un producto (mantiene posición y card tocado)
   useEffect(() => {
     const savedScroll = sessionStorage.getItem('lv_shop_scroll');
-    if (savedScroll && !scrollRestoredRef.current) {
-      const scrollY = parseInt(savedScroll, 10);
-      if (!isNaN(scrollY) && scrollY > 0) {
-        scrollRestoredRef.current = true;
-        const t1 = setTimeout(() => {
-          window.scrollTo({ top: scrollY, behavior: 'instant' });
-        }, 50);
-        const t2 = setTimeout(() => {
-          window.scrollTo({ top: scrollY, behavior: 'instant' });
-          sessionStorage.removeItem('lv_shop_scroll');
-        }, 220);
-        return () => {
-          clearTimeout(t1);
-          clearTimeout(t2);
-        };
-      }
+    const lastCardKey = sessionStorage.getItem('lv_shop_last_card');
+    if (!savedScroll || scrollRestoredRef.current) return;
+
+    const scrollY = parseInt(savedScroll, 10);
+    if (isNaN(scrollY) || scrollY <= 0) {
+      scrollRestoredRef.current = true;
+      try {
+        sessionStorage.removeItem('lv_shop_scroll');
+        sessionStorage.removeItem('lv_shop_last_card');
+      } catch (e) {}
+      return;
     }
+
+    isRestoringScrollRef.current = true;
+
+    const applyScroll = () => {
+      try {
+        const docHeight = Math.max(
+          document.documentElement?.scrollHeight || 0,
+          document.body?.scrollHeight || 0
+        );
+        // Si el card guardado ya existe en DOM y la página varió su altura, asegurar que quede a la vista
+        if (lastCardKey && docHeight > 0) {
+          const cardEl = document.querySelector(`[data-group-key="${CSS.escape(lastCardKey)}"]`);
+          if (cardEl && docHeight + 40 < scrollY) {
+            const rect = cardEl.getBoundingClientRect();
+            const currentY = window.scrollY || document.documentElement.scrollTop || 0;
+            const targetTop = Math.max(0, currentY + rect.top - Math.round(window.innerHeight * 0.35));
+            window.scrollTo({ top: targetTop, behavior: 'instant' });
+            return;
+          }
+        }
+        window.scrollTo({ top: scrollY, behavior: 'instant' });
+        if (document.documentElement) {
+          document.documentElement.scrollTop = scrollY;
+        }
+      } catch (e) {}
+    };
+
+    const rafId = requestAnimationFrame(applyScroll);
+    const t1 = setTimeout(applyScroll, 60);
+    const t2 = setTimeout(applyScroll, 200);
+    const t3 = setTimeout(applyScroll, 450);
+    const t4 = setTimeout(() => {
+      applyScroll();
+      scrollRestoredRef.current = true;
+      isRestoringScrollRef.current = false;
+      try {
+        sessionStorage.removeItem('lv_shop_scroll');
+        sessionStorage.removeItem('lv_shop_last_card');
+      } catch (e) {}
+    }, 680);
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      clearTimeout(t1);
+      clearTimeout(t2);
+      clearTimeout(t3);
+      clearTimeout(t4);
+      isRestoringScrollRef.current = false;
+    };
   }, [visibleProducts.length]);
 
-  // Guardar posición al salir
+  // Guardar posición continuamente mientras el usuario navega dentro de /shop (sin sobreescribir en cleanup al salir)
   useEffect(() => {
     const saveCurrentScroll = () => {
-      if (window.scrollY > 0) {
+      if (isRestoringScrollRef.current) return;
+      if (window.location.pathname !== '/shop') return;
+      const y = Math.max(
+        window.scrollY || 0,
+        window.pageYOffset || 0,
+        document.documentElement?.scrollTop || 0,
+        document.body?.scrollTop || 0
+      );
+      if (y > 0) {
         try {
-          sessionStorage.setItem('lv_shop_scroll', window.scrollY.toString());
+          sessionStorage.setItem('lv_shop_scroll', String(Math.round(y)));
         } catch (e) {}
       }
     };
     window.addEventListener('scroll', saveCurrentScroll, { passive: true });
     return () => {
       window.removeEventListener('scroll', saveCurrentScroll);
-      saveCurrentScroll();
     };
   }, []);
 

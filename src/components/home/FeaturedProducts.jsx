@@ -56,7 +56,13 @@ export function FeaturedProducts() {
 
   const handleOpenProduct = (productId) => {
     trackProductEvent(productId, 'click');
-    navigate(`/product/${productId}`);
+    try {
+      const y = Math.max(window.scrollY || 0, document.documentElement?.scrollTop || 0);
+      if (y > 0) {
+        sessionStorage.setItem('lv_home_scroll', String(Math.round(y)));
+      }
+    } catch (e) {}
+    navigate(`/product/${productId}`, { state: { from: '/' } });
   };
 
   return (
