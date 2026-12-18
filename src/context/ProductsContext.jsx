@@ -109,8 +109,36 @@ function applyCustomOverrides(baseList) {
   return baseList;
 }
 
+function recalculateKitStocks(list) {
+  if (!Array.isArray(list) || list.length === 0) return list;
+  const byId = new Map();
+  list.forEach(p => {
+    if (p?.id) byId.set(p.id, p);
+  });
+
+  return list.map(p => {
+    if (!p?.isKit || !Array.isArray(p.kitItems) || p.kitItems.length === 0) {
+      return p;
+    }
+    let minUnits = Infinity;
+    for (const item of p.kitItems) {
+      const comp = byId.get(item?.productId);
+      const compStock = comp ? Math.max(0, Number(comp.stock) || 0) : 0;
+      const reqQty = Math.max(1, Number(item?.qty) || 1);
+      minUnits = Math.min(minUnits, Math.floor(compStock / reqQty));
+    }
+    const realStock = Number.isFinite(minUnits) ? Math.max(0, minUnits) : Math.max(0, Number(p.stock) || 0);
+    return {
+      ...p,
+      stock: realStock,
+      available: realStock > 0,
+      isOut: realStock <= 0
+    };
+  });
+}
+
 export function ProductsProvider({ children }) {
-  const [products, setProducts] = useState(() => applyCustomOverrides(initialProductsData));
+  const [products, setProducts] = useState(() => recalculateKitStocks(applyCustomOverrides(initialProductsData)));
 
   const [loading, setLoading] = useState(false);
   const [lastSync, setLastSync] = useState(null);
@@ -288,6 +316,7 @@ export function ProductsProvider({ children }) {
                 isOut: stock <= 0,
                 hidden: isHidden,
                 isKit: Boolean(canon?.isKit ?? meta?.isKit ?? prod.isKit ?? false),
+                kitItems: canon?.kitItems || meta?.kitItems || prod.kitItems || null,
                 mainImage: resolvedMainImage,
                 images: resolvedImages,
                 description: resolvedDesc,
@@ -331,6 +360,7 @@ export function ProductsProvider({ children }) {
                   isOut: stock <= 0,
                   hidden: isHidden,
                   isKit: Boolean(canon?.isKit || meta.isKit || /\bkit\b/i.test(r.name || '')),
+                  kitItems: canon?.kitItems || meta.kitItems || null,
                   description: canon?.description || meta.description || meta.userNote || `${r.name} de la marca ${r.brand}. Producto 100% original en Luna Viva Boutique.`,
                   benefits: canon?.benefits || 'Fórmula certificada de alta fijación y calidad.',
                   howToUse: canon?.howToUse || 'Aplicar según tu rutina de belleza.',
@@ -375,13 +405,15 @@ export function ProductsProvider({ children }) {
             // Las fotos de cada producto y sus variantes se preservan exactamente como fueron editadas o cargadas
             // sin sobrescrituras destructivas entre tonos.
 
+            const finalProducts = recalculateKitStocks(updated);
+
             try {
               if (typeof window !== 'undefined' && window.localStorage) {
-                localStorage.setItem('luna_viva_live_products_v5', JSON.stringify(updated));
+                localStorage.setItem('luna_viva_live_products_v5', JSON.stringify(finalProducts));
               }
             } catch (e) { }
 
-            return updated;
+            return finalProducts;
           });
 
           setLastSync(new Date());
