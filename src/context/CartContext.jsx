@@ -1,5 +1,6 @@
 import React, { createContext, useState, useEffect, useContext, useRef } from 'react';
 import { useAuth } from './AuthContext';
+import { useProducts } from './ProductsContext';
 
 const CartContext = createContext();
 
@@ -24,9 +25,20 @@ function getOrCreateCartSessionId() {
 
 export function CartProvider({ children }) {
   const { currentUser } = useAuth();
+  const { products } = useProducts();
   const [cartItems, setCartItems] = useState([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [hasLoadedCart, setHasLoadedCart] = useState(false);
+  const [cartStockNotice, setCartStockNotice] = useState('');
+
+  const getLiveStock = (productOrId, fallbackStock = 0) => {
+    const id = typeof productOrId === 'object' ? productOrId?.id : productOrId;
+    const live = products?.find(p => p.id === id);
+    if (live && live.stock !== undefined && live.stock !== null) {
+      return Math.max(0, Number(live.stock) || 0);
+    }
+    return Math.max(0, Number(fallbackStock) || 0);
+  };
 
   const hasMutatedRef = useRef(false);
   const lastCustomerIdRef = useRef(null);
@@ -159,40 +171,131 @@ export function CartProvider({ children }) {
     };
   }, [cartItems, hasLoadedCart, currentUser]);
 
-  const addToCart = (product, quantity = 1) => {
-    hasMutatedRef.current = true;
+  // Reconciliar carrito contra stock en vivo de Supabase (evita compras por encima del stock actual)
+  useEffect(() => {
+    if (!hasLoadedCart || !Array.isArray(products) || products.length === 0) return;
     setCartItems(prevItems => {
-      const existingItem = prevItems.find(item => item.id === product.id);
-      if (existingItem) {
+      let changed = false;
+      let noticeMsg = '';
+      const next = prevItems.map(item => {
+        const live = products.find(p => p.id === item.id);
+        if (!live) return item;
+        const maxStock = Math.max(0, Number(live.stock) || 0);
+        const qty = Number(item.quantity) || 1;
+        if (maxStock > 0 && qty > maxStock) {
+          changed = true;
+          noticeMsg = maxStock === 1
+            ? `Debido a la disponibilidad, ${item.name} se ajustó a 1 artículo en tu carrito.`
+            : `Debido a la disponibilidad, ${item.name} se ajustó a ${maxStock} artículos en tu carrito.`;
+          return { ...item, quantity: maxStock, stock: maxStock };
+        }
+        if (Number(item.stock) !== maxStock) {
+          changed = true;
+          return { ...item, stock: maxStock };
+        }
+        return item;
+      });
+      if (noticeMsg) setCartStockNotice(noticeMsg);
+      return changed ? next : prevItems;
+    });
+  }, [products, hasLoadedCart]);
+
+  const addToCart = (product, quantity = 1) => {
+    const reqQty = Math.max(1, Number(quantity) || 1);
+    const maxStock = getLiveStock(product, product?.stock);
+
+    if (maxStock <= 0) {
+      const msg = 'Este producto se encuentra agotado en este momento.';
+      setCartStockNotice(msg);
+      return { ok: false, added: 0, maxStock: 0, limited: true, message: msg };
+    }
+
+    const existingItem = cartItems.find(item => item.id === product.id);
+    const currentQty = existingItem ? (Number(existingItem.quantity) || 0) : 0;
+    const remaining = Math.max(0, maxStock - currentQty);
+
+    if (remaining <= 0) {
+      const msg = maxStock === 1
+        ? 'Debido a la disponibilidad, solo hay 1 artículo disponible y ya lo tienes en tu carrito.'
+        : `Debido a la disponibilidad, solo hay ${maxStock} artículos disponibles y ya los tienes en tu carrito.`;
+      setCartStockNotice(msg);
+      return { ok: false, added: 0, maxStock, limited: true, message: msg };
+    }
+
+    const actualAdd = Math.min(reqQty, remaining);
+    const limited = actualAdd < reqQty;
+    const noticeMsg = limited
+      ? (actualAdd === 1
+          ? 'Debido a la disponibilidad, solo se añadió 1 artículo al carrito.'
+          : `Debido a la disponibilidad, solo se añadieron ${actualAdd} artículos al carrito.`)
+      : '';
+
+    hasMutatedRef.current = true;
+    setCartStockNotice(noticeMsg);
+    setCartItems(prevItems => {
+      const existing = prevItems.find(item => item.id === product.id);
+      if (existing) {
+        const cur = Number(existing.quantity) || 0;
+        const nextQty = Math.min(maxStock, cur + actualAdd);
         return prevItems.map(item =>
-          item.id === product.id ? { ...item, quantity: item.quantity + quantity } : item
+          item.id === product.id ? { ...item, quantity: nextQty, stock: maxStock } : item
         );
       }
-      return [...prevItems, { ...product, quantity }];
+      return [...prevItems, { ...product, quantity: actualAdd, stock: maxStock }];
     });
     setIsCartOpen(true); // Abrir el carrito automáticamente al añadir
+
+    return { ok: true, added: actualAdd, maxStock, limited, message: noticeMsg };
   };
 
   const removeFromCart = (productId) => {
     hasMutatedRef.current = true;
+    setCartStockNotice('');
     setCartItems(prevItems => prevItems.filter(item => item.id !== productId));
   };
 
   const updateQuantity = (productId, quantity) => {
-    hasMutatedRef.current = true;
     if (quantity <= 0) {
       removeFromCart(productId);
-      return;
+      return { ok: true, quantity: 0, limited: false, message: '' };
     }
+
+    const currentItem = cartItems.find(item => item.id === productId);
+    const maxStock = getLiveStock(productId, currentItem?.stock);
+
+    if (maxStock <= 0) {
+      const msg = 'Este producto se encuentra agotado en este momento.';
+      setCartStockNotice(msg);
+      return { ok: false, quantity: currentItem?.quantity || 0, maxStock: 0, limited: true, message: msg };
+    }
+
+    if (quantity > maxStock) {
+      const msg = maxStock === 1
+        ? 'Debido a la disponibilidad, solo hay 1 artículo disponible.'
+        : `Debido a la disponibilidad, solo hay ${maxStock} artículos disponibles.`;
+      setCartStockNotice(msg);
+      hasMutatedRef.current = true;
+      setCartItems(prevItems =>
+        prevItems.map(item =>
+          item.id === productId ? { ...item, quantity: maxStock, stock: maxStock } : item
+        )
+      );
+      return { ok: false, quantity: maxStock, maxStock, limited: true, message: msg };
+    }
+
+    hasMutatedRef.current = true;
+    setCartStockNotice('');
     setCartItems(prevItems =>
       prevItems.map(item =>
-        item.id === productId ? { ...item, quantity } : item
+        item.id === productId ? { ...item, quantity, stock: maxStock } : item
       )
     );
+    return { ok: true, quantity, maxStock, limited: false, message: '' };
   };
 
   const clearCart = () => {
     hasMutatedRef.current = true;
+    setCartStockNotice('');
     setCartItems([]);
   };
 
@@ -213,6 +316,9 @@ export function CartProvider({ children }) {
       removeFromCart,
       updateQuantity,
       clearCart,
+      cartStockNotice,
+      setCartStockNotice,
+      getLiveStock,
       cartTotal,
       totalItems
     }}>

@@ -6,9 +6,12 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
 
 export function CartDrawer() {
-  const { cartItems, isCartOpen, setIsCartOpen, updateQuantity, removeFromCart, cartTotal, totalItems, clearCart } = useCart();
+  const { cartItems, isCartOpen, setIsCartOpen, updateQuantity, removeFromCart, cartTotal, totalItems, clearCart, cartStockNotice, setCartStockNotice, getLiveStock } = useCart();
 
-  const handleClose = () => setIsCartOpen(false);
+  const handleClose = () => {
+    setCartStockNotice('');
+    setIsCartOpen(false);
+  };
 
   return (
     <AnimatePresence>
@@ -135,23 +138,50 @@ export function CartDrawer() {
                               -
                             </button>
                             <span style={{ fontSize: '14px', color: '#777', minWidth: '12px', textAlign: 'center' }}>{item.quantity}</span>
-                            <button 
-                              onClick={() => updateQuantity(item.id, item.quantity + 1)} 
-                              style={{ 
-                                width: '22px', height: '22px', 
-                                backgroundColor: '#E687B8', color: 'white', 
-                                borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center',
-                                fontWeight: 'bold'
-                              }}
-                            >
-                              +
-                            </button>
+                            {(() => {
+                              const liveStock = getLiveStock(item.id, item.stock);
+                              const atMax = liveStock > 0 ? item.quantity >= liveStock : true;
+                              return (
+                                <button
+                                  onClick={() => updateQuantity(item.id, item.quantity + 1)}
+                                  title={atMax ? `Máximo disponible: ${liveStock}` : 'Agregar uno más'}
+                                  style={{
+                                    width: '22px', height: '22px',
+                                    backgroundColor: '#E687B8', color: 'white',
+                                    borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center',
+                                    fontWeight: 'bold',
+                                    opacity: atMax ? 0.45 : 1,
+                                    cursor: atMax ? 'not-allowed' : 'pointer'
+                                  }}
+                                >
+                                  +
+                                </button>
+                              );
+                            })()}
                           </div>
 
                           <span style={{ fontWeight: '500', fontSize: '15px', color: '#666' }}>
                             {item.price ? `$${(item.price * item.quantity).toLocaleString('es-CO')}` : '[$0]'}
                           </span>
                         </div>
+                        {(() => {
+                          const liveStock = getLiveStock(item.id, item.stock);
+                          if (liveStock <= 0) {
+                            return (
+                              <span style={{ fontSize: '11px', color: '#E11D48', fontWeight: '600', marginTop: '4px' }}>
+                                Producto agotado — retíralo para continuar
+                              </span>
+                            );
+                          }
+                          if (item.quantity >= liveStock) {
+                            return (
+                              <span style={{ fontSize: '11px', color: '#8D6A5A', fontWeight: '500', marginTop: '4px' }}>
+                                {liveStock === 1 ? 'Última unidad disponible' : `Máx. disponible: ${liveStock}`}
+                              </span>
+                            );
+                          }
+                          return null;
+                        })()}
                       </div>
                     </div>
                   ))}
@@ -180,9 +210,42 @@ export function CartDrawer() {
                 </span>
               </div>
               
-              <p style={{ color: '#888', fontSize: '13px', marginBottom: '20px' }}>
+              <p style={{ color: '#888', fontSize: '13px', marginBottom: cartStockNotice ? '12px' : '20px' }}>
                 Para conocer el costo de envío, proceda al pago.
               </p>
+
+              {cartStockNotice && (
+                <div style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  marginBottom: '14px',
+                  backgroundColor: '#FFF5F6',
+                  border: '1px solid #FECDD3',
+                  borderRadius: '8px',
+                  padding: '8px 10px'
+                }}>
+                  <span style={{
+                    width: '18px',
+                    height: '18px',
+                    borderRadius: '50%',
+                    backgroundColor: '#EF4444',
+                    color: '#FFFFFF',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    fontSize: '12px',
+                    fontWeight: '800',
+                    flexShrink: 0,
+                    lineHeight: 1
+                  }}>
+                    !
+                  </span>
+                  <span style={{ color: '#8D6A5A', fontSize: '12.5px', fontWeight: '600', lineHeight: 1.35 }}>
+                    {cartStockNotice}
+                  </span>
+                </div>
+              )}
 
               <div style={{ display: 'flex', gap: '12px' }}>
                 <button onClick={handleClose} style={{ 

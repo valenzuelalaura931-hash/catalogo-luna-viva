@@ -26,6 +26,7 @@ export function ProductPage() {
     }
   };
   const [activeTab, setActiveTab] = useState('description');
+  const [stockNotice, setStockNotice] = useState('');
   const { addToCart } = useCart();
   const { products, popularityMap } = useProducts();
   const { isAdmin, openAuthModal } = useAuth();
@@ -34,6 +35,7 @@ export function ProductPage() {
 
   // Registrar vista/clic al abrir el producto (deduplicado por sesión)
   useEffect(() => {
+    setStockNotice('');
     if (product?.id && !(product.hidden && !isAdmin)) {
       trackProductEvent(product.id, 'click');
     }
@@ -615,6 +617,41 @@ export function ProductPage() {
               )}
             </div>
 
+            {/* Aviso de disponibilidad cuando alcanza el límite de stock */}
+            {stockNotice && (
+              <div style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: '8px',
+                marginBottom: '12px'
+              }}>
+                <span style={{
+                  width: '18px',
+                  height: '18px',
+                  borderRadius: '50%',
+                  backgroundColor: '#EF4444',
+                  color: '#FFFFFF',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  fontSize: '12px',
+                  fontWeight: '800',
+                  flexShrink: 0,
+                  lineHeight: 1
+                }}>
+                  !
+                </span>
+                <span style={{
+                  color: '#8D6A5A',
+                  fontSize: '13.5px',
+                  fontWeight: '600',
+                  lineHeight: 1.35
+                }}>
+                  {stockNotice}
+                </span>
+              </div>
+            )}
+
             {/* CTAs */}
             <div className="product-ctas" style={{ display: 'flex', gap: 'var(--space-4)', flexWrap: 'wrap' }}>
               <Button
@@ -623,8 +660,15 @@ export function ProductPage() {
                 disabled={product.stock <= 0}
                 onClick={() => {
                   if (product.stock > 0) {
-                    trackProductEvent(product.id, 'cart_add');
-                    addToCart(product);
+                    const res = addToCart(product, 1);
+                    if (res?.ok) {
+                      trackProductEvent(product.id, 'cart_add');
+                    }
+                    if (res?.limited && res?.message) {
+                      setStockNotice(res.message);
+                    } else {
+                      setStockNotice('');
+                    }
                   }
                 }}
                 style={{

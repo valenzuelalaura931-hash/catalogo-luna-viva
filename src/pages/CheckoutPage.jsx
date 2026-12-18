@@ -7,9 +7,10 @@ import { ArrowLeft, MessageCircle, User, CheckCircle2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 export function CheckoutPage() {
-  const { cartItems, cartTotal, clearCart } = useCart();
+  const { cartItems, cartTotal, clearCart, updateQuantity, removeFromCart, getLiveStock } = useCart();
   const { currentUser, openAuthModal, saveCheckoutCustomer } = useAuth();
   const [createAccount, setCreateAccount] = useState(false);
+  const [checkoutStockWarning, setCheckoutStockWarning] = useState('');
   const [formData, setFormData] = useState({
     name: currentUser?.name || '',
     phone: currentUser?.phone || '',
@@ -43,6 +44,36 @@ export function CheckoutPage() {
 
   const handleCheckoutSubmit = (e) => {
     e.preventDefault();
+
+    // Verificar en vivo que ningún producto supere su disponibilidad real antes de enviar por WhatsApp
+    const outItems = [];
+    const overItems = [];
+    cartItems.forEach((item) => {
+      const liveStock = getLiveStock(item.id, item.stock);
+      if (liveStock <= 0) {
+        outItems.push(item);
+      } else if (item.quantity > liveStock) {
+        overItems.push({ item, liveStock });
+      }
+    });
+
+    if (outItems.length > 0 || overItems.length > 0) {
+      outItems.forEach((item) => removeFromCart(item.id));
+      overItems.forEach(({ item, liveStock }) => updateQuantity(item.id, liveStock));
+      if (overItems.length > 0 && outItems.length === 0) {
+        const first = overItems[0];
+        setCheckoutStockWarning(
+          first.liveStock === 1
+            ? `Debido a la disponibilidad, solo queda 1 unidad de ${first.item.name} y ajustamos tu pedido.`
+            : `Debido a la disponibilidad, solo hay ${first.liveStock} artículos de ${first.item.name} y ajustamos tu pedido.`
+        );
+      } else {
+        setCheckoutStockWarning('Debido a la disponibilidad, retiramos los productos agotados de tu pedido.');
+      }
+      return;
+    }
+
+    setCheckoutStockWarning('');
     
     // Crear el mensaje formateado para enviar por WhatsApp
     const phoneNumber = "573218839425"; // Número oficial
@@ -321,6 +352,36 @@ export function CheckoutPage() {
                       </div>
                     </div>
                   )}
+                </div>
+              )}
+
+              {checkoutStockWarning && (
+                <div style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  marginTop: '4px',
+                  marginBottom: '6px'
+                }}>
+                  <span style={{
+                    width: '18px',
+                    height: '18px',
+                    borderRadius: '50%',
+                    backgroundColor: '#EF4444',
+                    color: '#FFFFFF',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    fontSize: '12px',
+                    fontWeight: '800',
+                    flexShrink: 0,
+                    lineHeight: 1
+                  }}>
+                    !
+                  </span>
+                  <span style={{ color: '#8D6A5A', fontSize: '13.5px', fontWeight: '600', lineHeight: 1.35 }}>
+                    {checkoutStockWarning}
+                  </span>
                 </div>
               )}
 
