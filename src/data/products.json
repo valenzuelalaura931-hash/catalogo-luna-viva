@@ -21890,5 +21890,31 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1845",
+    "sku": "LV-1845",
+    "barcode": "7709241700511",
+    "name": "Parches de acne transparentes",
+    "brand": "Trendy",
+    "category": "Skincare",
+    "subcategory": "Skincare",
+    "price": 15000,
+    "stock": 13,
+    "available": true,
+    "isOut": false,
+    "description": "✨ PARCHES DE ACNÉ TRANSPARENTES (HAPPY CLEAN MASK) – TRENDY 💖🩹\n\nEstos stickers son la solución perfecta para esos molestos granitos y te ayudan a reducirlos rápidamente. Se venden por sobre con 60 stickers cuya efectividad los convierte en un best seller.\n\nSus componentes actúan como un formador de película que sella el granito, protegiéndolo del ambiente externo y manteniendo los ingredientes en contacto con la piel. Funciona como un mini apósito que absorbe la humedad y secreciones para que salga naturalmente sin dañar la piel ni dejar marcas, disminuyendo la inflamación de barritos.",
+    "benefits": "🩹 Sobre con 60 stickers (3 sachets de 20 unidades cada uno)\n🛡️ Formador de película que sella y protege el granito del ambiente externo\n💧 Funciona como mini apósito que absorbe humedad y secreciones sin dañar la piel ni dejar marcas\n✨ Disminuye la inflamación de barritos rápidamente\n👁️ Apariencia semi transparente opaca",
+    "howToUse": "1. Aplica sobre la piel limpia y seca, sin maquillaje ni cremas debajo.\n2. Coloca el parche directamente sobre el granito.\n3. Úsalos por la noche con la cara lavada para dejar actuar la película protectora mientras duermes.",
+    "mainImage": "/catalogo-img/Trendy/Skincare/trendy - parches de acne transparentes - empaque 60 stickers.webp",
+    "images": [
+      "/catalogo-img/Trendy/Skincare/trendy - parches de acne transparentes - empaque 60 stickers.webp",
+      "/catalogo-img/Trendy/Skincare/trendy - parches de acne transparentes - lamina mano.webp",
+      "/catalogo-img/Trendy/Skincare/trendy - parches de acne transparentes - sachet stickers.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": true,
+    "hidden": false
   }
 ]
