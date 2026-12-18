@@ -26,8 +26,9 @@ export function ProductPage() {
     }
   };
   const [activeTab, setActiveTab] = useState('description');
+  const [selectedQty, setSelectedQty] = useState(1);
   const [stockNotice, setStockNotice] = useState('');
-  const { addToCart } = useCart();
+  const { addToCart, cartItems, getLiveStock } = useCart();
   const { products, popularityMap } = useProducts();
   const { isAdmin, openAuthModal } = useAuth();
 
@@ -36,6 +37,7 @@ export function ProductPage() {
   // Registrar vista/clic al abrir el producto (deduplicado por sesión)
   useEffect(() => {
     setStockNotice('');
+    setSelectedQty(1);
     if (product?.id && !(product.hidden && !isAdmin)) {
       trackProductEvent(product.id, 'click');
     }
@@ -235,9 +237,10 @@ export function ProductPage() {
   const isToneType = productVariantsInfo?.isTone !== false;
   const toneLabel = isToneType ? 'Tono' : 'Variante';
   const toneSuffix = currentToneName ? ` (${toneLabel}: ${currentToneName})` : '';
+  const qtySuffix = selectedQty > 1 ? ` x${selectedQty}` : '';
   const waMessage = product.stock <= 0
     ? encodeURIComponent(`¡Hola Luna Viva! Me gustaría consultar cuándo vuelve a estar disponible: ${cleanBaseTitle}${toneSuffix} (SKU: ${product.sku})`)
-    : encodeURIComponent(`¡Hola Luna Viva! Me gustaría comprar el producto: ${cleanBaseTitle}${toneSuffix} (SKU: ${product.sku})`);
+    : encodeURIComponent(`¡Hola Luna Viva! Me gustaría comprar el producto: ${cleanBaseTitle}${toneSuffix}${qtySuffix} (SKU: ${product.sku})`);
 
   return (
     <div style={{ backgroundColor: 'var(--bg-primary)', minHeight: '100vh', padding: 'var(--space-10) 0' }}>
@@ -617,6 +620,123 @@ export function ProductPage() {
               )}
             </div>
 
+            {/* Selector de Cantidad (solo si hay stock) */}
+            {product.stock > 0 && (() => {
+              const liveStock = getLiveStock(product.id, product.stock);
+              const existingInCart = cartItems.find(item => item.id === product.id);
+              const inCartQty = existingInCart ? (Number(existingInCart.quantity) || 0) : 0;
+              const atQtyCap = selectedQty >= liveStock;
+
+              const handleDecreaseQty = () => {
+                setStockNotice('');
+                setSelectedQty(prev => Math.max(1, prev - 1));
+              };
+
+              const handleIncreaseQty = () => {
+                if (selectedQty + 1 > liveStock) {
+                  setStockNotice(
+                    liveStock === 1
+                      ? 'Debido a la disponibilidad, solo hay 1 artículo disponible.'
+                      : `Debido a la disponibilidad, solo hay ${liveStock} artículos disponibles.`
+                  );
+                  return;
+                }
+                if (inCartQty + selectedQty + 1 > liveStock) {
+                  const canAdd = Math.max(0, liveStock - inCartQty);
+                  setStockNotice(
+                    canAdd === 0
+                      ? (liveStock === 1
+                          ? 'Debido a la disponibilidad, solo hay 1 artículo disponible y ya lo tienes en tu carrito.'
+                          : `Debido a la disponibilidad, solo hay ${liveStock} artículos disponibles y ya los tienes en tu carrito.`)
+                      : (canAdd === 1
+                          ? 'Debido a la disponibilidad, solo puedes agregar 1 artículo más.'
+                          : `Debido a la disponibilidad, solo puedes agregar ${canAdd} artículos más.`)
+                  );
+                } else {
+                  setStockNotice('');
+                }
+                setSelectedQty(prev => Math.min(liveStock, prev + 1));
+              };
+
+              return (
+                <div style={{ marginBottom: '16px' }}>
+                  <span style={{
+                    display: 'block',
+                    fontSize: '13px',
+                    fontWeight: '700',
+                    color: '#9C7B74',
+                    marginBottom: '6px'
+                  }}>
+                    Cantidad
+                  </span>
+                  <div style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between',
+                    width: '136px',
+                    height: '44px',
+                    padding: '0 6px',
+                    borderRadius: '9999px',
+                    border: '1.5px solid #BFA19A',
+                    backgroundColor: '#FFFFFF'
+                  }}>
+                    <button
+                      type="button"
+                      onClick={handleDecreaseQty}
+                      aria-label="Disminuir cantidad"
+                      style={{
+                        width: '34px',
+                        height: '34px',
+                        borderRadius: '50%',
+                        border: 'none',
+                        backgroundColor: 'transparent',
+                        color: selectedQty <= 1 ? '#CBB6B0' : '#8D6A5A',
+                        fontSize: '18px',
+                        fontWeight: '500',
+                        cursor: selectedQty <= 1 ? 'default' : 'pointer',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center'
+                      }}
+                    >
+                      −
+                    </button>
+                    <span style={{
+                      fontSize: '15px',
+                      fontWeight: '500',
+                      color: '#8D6A5A',
+                      minWidth: '24px',
+                      textAlign: 'center',
+                      userSelect: 'none'
+                    }}>
+                      {selectedQty}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={handleIncreaseQty}
+                      aria-label="Aumentar cantidad"
+                      style={{
+                        width: '34px',
+                        height: '34px',
+                        borderRadius: '50%',
+                        border: 'none',
+                        backgroundColor: 'transparent',
+                        color: atQtyCap ? '#CBB6B0' : '#8D6A5A',
+                        fontSize: '18px',
+                        fontWeight: '500',
+                        cursor: atQtyCap ? 'not-allowed' : 'pointer',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center'
+                      }}
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+              );
+            })()}
+
             {/* Aviso de disponibilidad cuando alcanza el límite de stock */}
             {stockNotice && (
               <div style={{
@@ -660,7 +780,7 @@ export function ProductPage() {
                 disabled={product.stock <= 0}
                 onClick={() => {
                   if (product.stock > 0) {
-                    const res = addToCart(product, 1);
+                    const res = addToCart(product, selectedQty);
                     if (res?.ok) {
                       trackProductEvent(product.id, 'cart_add');
                     }
