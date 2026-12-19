@@ -544,82 +544,6 @@ export function ProductPage() {
               </div>
             )}
 
-            {/* Descripción del Producto */}
-            <div style={{ marginBottom: 'var(--space-6)' }}>
-              <div style={{ borderBottom: '1px solid var(--rosa-suave)', marginBottom: 'var(--space-3)', paddingBottom: 'var(--space-2)' }}>
-                <span
-                  style={{
-                    borderBottom: '2px solid var(--accent)',
-                    fontWeight: '600',
-                    color: 'var(--text-primary)',
-                    fontSize: 'var(--text-sm)',
-                    paddingBottom: 'var(--space-2)',
-                    display: 'inline-block'
-                  }}
-                >
-                  Descripción
-                </span>
-              </div>
-
-              <div style={{ position: 'relative' }}>
-                <div
-                  ref={descRef}
-                  style={{
-                    fontSize: 'var(--text-sm)',
-                    color: 'var(--text-primary)',
-                    opacity: 0.9,
-                    lineHeight: 1.65,
-                    whiteSpace: 'pre-line',
-                    maxHeight: (!isDescExpanded && isDescOverflowing) ? '5.15em' : 'none',
-                    overflow: 'hidden'
-                  }}
-                >
-                  <p style={{ margin: 0 }}>{displayDescription}</p>
-                </div>
-
-                {!isDescExpanded && isDescOverflowing && (
-                  <div
-                    aria-hidden="true"
-                    style={{
-                      position: 'absolute',
-                      left: 0,
-                      right: 0,
-                      bottom: 0,
-                      height: '2.7em',
-                      background: 'linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.8) 60%, #ffffff 100%)',
-                      pointerEvents: 'none'
-                    }}
-                  />
-                )}
-              </div>
-
-              {isDescOverflowing && (
-                <button
-                  type="button"
-                  onClick={() => setIsDescExpanded(prev => !prev)}
-                  style={{
-                    marginTop: '6px',
-                    padding: 0,
-                    background: 'none',
-                    border: 'none',
-                    color: '#C86D8E',
-                    fontWeight: '600',
-                    fontSize: '13px',
-                    cursor: 'pointer',
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '4px'
-                  }}
-                >
-                  {isDescExpanded ? (
-                    <>Leer menos <ChevronUp size={15} /></>
-                  ) : (
-                    <>Leer más <ChevronDown size={15} /></>
-                  )}
-                </button>
-              )}
-            </div>
-
             {/* Selector de Cantidad (solo si hay stock) */}
             {product.stock > 0 && (() => {
               const liveStock = getLiveStock(product.id, product.stock);
@@ -773,7 +697,7 @@ export function ProductPage() {
             )}
 
             {/* CTAs */}
-            <div className="product-ctas" style={{ display: 'flex', gap: 'var(--space-4)', flexWrap: 'wrap' }}>
+            <div className="product-ctas" style={{ display: 'flex', gap: 'var(--space-4)', flexWrap: 'wrap', marginBottom: 'var(--space-6)' }}>
               <Button
                 variant="outline"
                 size="lg"
@@ -816,6 +740,82 @@ export function ProductPage() {
                     <MessageCircle size={20} /> Comprar por WhatsApp
                   </Button>
                 </a>
+              )}
+            </div>
+
+            {/* Descripción del Producto */}
+            <div style={{ marginBottom: 'var(--space-4)' }}>
+              <div style={{ borderBottom: '1px solid var(--rosa-suave)', marginBottom: 'var(--space-3)', paddingBottom: 'var(--space-2)' }}>
+                <span
+                  style={{
+                    borderBottom: '2px solid var(--accent)',
+                    fontWeight: '600',
+                    color: 'var(--text-primary)',
+                    fontSize: 'var(--text-sm)',
+                    paddingBottom: 'var(--space-2)',
+                    display: 'inline-block'
+                  }}
+                >
+                  Descripción
+                </span>
+              </div>
+
+              <div style={{ position: 'relative' }}>
+                <div
+                  ref={descRef}
+                  style={{
+                    fontSize: 'var(--text-sm)',
+                    color: 'var(--text-primary)',
+                    opacity: 0.9,
+                    lineHeight: 1.65,
+                    whiteSpace: 'pre-line',
+                    maxHeight: (!isDescExpanded && isDescOverflowing) ? '5.15em' : 'none',
+                    overflow: 'hidden'
+                  }}
+                >
+                  <p style={{ margin: 0 }}>{displayDescription}</p>
+                </div>
+
+                {!isDescExpanded && isDescOverflowing && (
+                  <div
+                    aria-hidden="true"
+                    style={{
+                      position: 'absolute',
+                      left: 0,
+                      right: 0,
+                      bottom: 0,
+                      height: '2.7em',
+                      background: 'linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.8) 60%, #ffffff 100%)',
+                      pointerEvents: 'none'
+                    }}
+                  />
+                )}
+              </div>
+
+              {isDescOverflowing && (
+                <button
+                  type="button"
+                  onClick={() => setIsDescExpanded(prev => !prev)}
+                  style={{
+                    marginTop: '6px',
+                    padding: 0,
+                    background: 'none',
+                    border: 'none',
+                    color: '#C86D8E',
+                    fontWeight: '600',
+                    fontSize: '13px',
+                    cursor: 'pointer',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '4px'
+                  }}
+                >
+                  {isDescExpanded ? (
+                    <>Leer menos <ChevronUp size={15} /></>
+                  ) : (
+                    <>Leer más <ChevronDown size={15} /></>
+                  )}
+                </button>
               )}
             </div>
 
