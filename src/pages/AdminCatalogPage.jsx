@@ -28,8 +28,8 @@ import {
   Clock
 } from 'lucide-react';
 
-const SUPABASE_URL = "https://zjwvqwjcmskbavphmvqh.supabase.co/rest/v1";
-const SUPABASE_KEY = "sb_publishable_jJiN-s_KiE4k-AdHO03ZAw_smfxh7p1";
+const SUPABASE_URL = "https://pflxpwdpbrkzffmzjvxu.supabase.co/rest/v1";
+const SUPABASE_KEY = "sb_publishable_Lywvh935jLFkXbx1QGNSUw_du5ewL5k";
 
 function safeParseNotes(notes) {
   if (!notes || typeof notes !== 'string') return {};

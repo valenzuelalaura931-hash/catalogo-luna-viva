@@ -4,8 +4,8 @@ import { fetchTopPopularity, getLocalPopularityMap } from '../utils/popularity';
 
 const ProductsContext = createContext();
 
-const SUPABASE_URL = "https://zjwvqwjcmskbavphmvqh.supabase.co/rest/v1";
-const SUPABASE_KEY = "sb_publishable_jJiN-s_KiE4k-AdHO03ZAw_smfxh7p1";
+const SUPABASE_URL = "https://pflxpwdpbrkzffmzjvxu.supabase.co/rest/v1";
+const SUPABASE_KEY = "sb_publishable_Lywvh935jLFkXbx1QGNSUw_du5ewL5k";
 
 // Clave para guardar únicamente los campos editados por la administradora (ultra liviano, nunca supera cuota de localStorage)
 const STORAGE_KEY_OVERRIDES = "luna_viva_custom_overrides_v1";

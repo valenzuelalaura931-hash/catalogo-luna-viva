@@ -2,8 +2,8 @@ import React, { createContext, useContext, useState, useEffect, useCallback } fr
 
 const AuthContext = createContext();
 
-const SUPABASE_URL = "https://zjwvqwjcmskbavphmvqh.supabase.co/rest/v1";
-const SUPABASE_KEY = "sb_publishable_jJiN-s_KiE4k-AdHO03ZAw_smfxh7p1";
+const SUPABASE_URL = "https://pflxpwdpbrkzffmzjvxu.supabase.co/rest/v1";
+const SUPABASE_KEY = "sb_publishable_Lywvh935jLFkXbx1QGNSUw_du5ewL5k";
 
 const ADMIN_PIN = "5924";
 const ADMIN_EMAIL = "lunaviva423@gmail.com";

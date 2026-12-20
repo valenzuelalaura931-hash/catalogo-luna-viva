@@ -1,5 +1,5 @@
-const SUPABASE_URL = "https://zjwvqwjcmskbavphmvqh.supabase.co/rest/v1";
-const SUPABASE_KEY = "sb_publishable_jJiN-s_KiE4k-AdHO03ZAw_smfxh7p1";
+const SUPABASE_URL = "https://pflxpwdpbrkzffmzjvxu.supabase.co/rest/v1";
+const SUPABASE_KEY = "sb_publishable_Lywvh935jLFkXbx1QGNSUw_du5ewL5k";
 
 const LOCAL_POPULARITY_KEY = "lv_popularity_scores_v1";
 const SESSION_CLICKS_KEY = "lv_tracked_clicks_v1";
