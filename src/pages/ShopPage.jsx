@@ -187,7 +187,7 @@ export function ShopPage() {
     const isGroupKit = (g) => Boolean(
       g?.isKit ||
       (Array.isArray(g?.variants) && g.variants.some(v => v?.isKit)) ||
-      /\bkit\b/i.test(g?.name || '')
+      /\b(kit|combo)\b/i.test(g?.name || '')
     );
 
     const list = [];
