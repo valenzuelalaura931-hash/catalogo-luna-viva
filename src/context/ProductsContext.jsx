@@ -10,9 +10,9 @@ const SUPABASE_KEY = "sb_publishable_jJiN-s_KiE4k-AdHO03ZAw_smfxh7p1";
 // Clave para guardar únicamente los campos editados por la administradora (ultra liviano, nunca supera cuota de localStorage)
 const STORAGE_KEY_OVERRIDES = "luna_viva_custom_overrides_v1";
 // Fecha del build oficial: los overrides locales anteriores a esta fecha quedan reemplazados por el JSON oficial
-const CATALOG_BUILD_DATE = "2026-12-14T20:30:00Z";
+const CATALOG_BUILD_DATE = "2026-12-20T03:00:00Z";
 // Fecha desde la cual sincronizamos cambios de tonos/metadatos editados en el POS
-const NOTES_SYNC_SINCE = "2026-12-15T01:00:00Z";
+const NOTES_SYNC_SINCE = "2026-12-20T03:00:00Z";
 
 function normalizeToneCompare(str) {
   return String(str || '')
@@ -145,6 +145,8 @@ export function ProductsProvider({ children }) {
   const [popularityMap, setPopularityMap] = useState(() => getLocalPopularityMap());
   const remoteNotesCacheRef = useRef(new Map());
   const syncedUpdatedAtRef = useRef(new Map());
+  const maxRemoteUpdatedAtRef = useRef('');
+  const lastFetchAtRef = useRef(0);
 
   // Lista de cambios pendientes guardados localmente para sincronizar cuando Supabase esté disponible
   const [pendingSync, setPendingSync] = useState(() => {
@@ -175,10 +177,21 @@ export function ProductsProvider({ children }) {
       return;
     }
 
+    const now = Date.now();
+    if (isSilent && now - lastFetchAtRef.current < 45000) {
+      return;
+    }
+    lastFetchAtRef.current = now;
+
     if (!isSilent) setLoading(true);
     try {
-      // Consulta liviana: solo stock, precio y metadatos básicos (ahorra >90% de egress y nunca pisa fotos/descripciones)
-      const res = await fetch(`${SUPABASE_URL}/products?select=id,barcode,name,brand,category,price,stock,updated_at&limit=2000`, {
+      // Consulta inicial liviana; refrescos en segundo plano piden únicamente delta (updated_at > último recibido)
+      const isDelta = Boolean(isSilent && maxRemoteUpdatedAtRef.current);
+      const queryUrl = isDelta
+        ? `${SUPABASE_URL}/products?select=id,barcode,name,brand,category,price,stock,updated_at&updated_at=gt.${encodeURIComponent(maxRemoteUpdatedAtRef.current)}&limit=500`
+        : `${SUPABASE_URL}/products?select=id,barcode,name,brand,category,price,stock,updated_at&limit=2000`;
+
+      const res = await fetch(queryUrl, {
         headers: {
           apikey: SUPABASE_KEY,
           Authorization: `Bearer ${SUPABASE_KEY}`
@@ -196,6 +209,11 @@ export function ProductsProvider({ children }) {
         try { localStorage.setItem('luna_viva_supabase_blocked_v2', 'false'); } catch (e) {}
         const remoteList = await res.json();
         if (Array.isArray(remoteList) && remoteList.length > 0) {
+          remoteList.forEach(r => {
+            if (r?.updated_at && (!maxRemoteUpdatedAtRef.current || r.updated_at > maxRemoteUpdatedAtRef.current)) {
+              maxRemoteUpdatedAtRef.current = r.updated_at;
+            }
+          });
           const remoteMap = new Map();
           remoteList.forEach(p => remoteMap.set(p.id, p));
 
@@ -451,27 +469,27 @@ export function ProductsProvider({ children }) {
     };
     window.addEventListener('lv-popularity-updated', onPopularityUpdated);
 
-    // Consulta periódica cada 45 segundos para reflejar ventas y salidas en tiempo real cuidando cuota
+    // Consulta incremental periódica cada 90 segundos para mantener stock y precios en tiempo real cuidando cuota
     const interval = setInterval(() => {
       if (typeof document !== 'undefined' && document.visibilityState === 'visible') {
         fetchRealtimeProducts(true);
       }
-    }, 45000);
+    }, 90000);
 
     const onFocus = () => {
       if (document.visibilityState === 'visible') {
         fetchRealtimeProducts(true);
-        refreshPopularity();
       }
     };
+    const onOnline = () => fetchRealtimeProducts(false);
     window.addEventListener('focus', onFocus);
-    window.addEventListener('online', onFocus);
+    window.addEventListener('online', onOnline);
 
     return () => {
       clearInterval(interval);
       window.removeEventListener('lv-popularity-updated', onPopularityUpdated);
       window.removeEventListener('focus', onFocus);
-      window.removeEventListener('online', onFocus);
+      window.removeEventListener('online', onOnline);
     };
   }, [fetchRealtimeProducts, refreshPopularity]);
 
