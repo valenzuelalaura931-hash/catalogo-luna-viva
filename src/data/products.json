@@ -22060,5 +22060,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1854",
+    "sku": "LV-1854",
+    "barcode": "610985566646",
+    "name": "Kit candy bum x3 en caja",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Kits",
+    "price": 49000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "CANDY BUM – KIT CORPORAL CAJA MINI X3 🍬💕✨\n\n¡El regalo más dulce! 🎁 Consiente tu piel (o la de alguien especial) con el Kit Corporal Caja Mini Candy de Purpure, un set de 3 productos en tamaño mini con el delicioso aroma a bombón de la línea Candy Bum. 🍭\n\nTodo viene en una adorable caja de regalo con asa, lista para entregar o para llevar contigo. 👜💖\n\nESTE KIT INCLUYE:\n💦 Mini Splash corporal: perfuma y refresca tu piel con un aroma dulce y divertido.\n🧴 Mini Mantequilla corporal: hidrata y deja tu piel suave, sedosa y deliciosamente perfumada.\n🫧 Gel antibacterial con llavero: en envase en forma de corazón, para tener las manos limpias en cualquier lugar.\n\nAROMA: Candy Bum / Bombón 🍬\nCONTENIDO: 3 productos (mini splash, mini mantequilla y gel antibacterial)",
+    "benefits": "🍭 Delicioso aroma dulce a bombón en los 3 productos.\n👜 Tamaños mini, ideales para llevar en la cartera o la cosmetiquera.\n🎁 Presentación en caja, perfecta para regalar en cumpleaños, amor y amistad o Navidad.\n💕 ¡Una rutina completa con tu aroma favorito!",
+    "howToUse": "Aplica el Mini Splash sobre la piel después del baño o durante el día para perfumar y refrescar. Usa la Mini Mantequilla sobre la piel limpia para hidratar y suavizar, y lleva el Gel antibacterial contigo para limpiar tus manos en cualquier momento.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - kit candy bum x3 en caja.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - kit candy bum x3 en caja.avif",
+      "/catalogo-img/Purpure/corporal/purpure - kit candy bum x3 en caja - 2.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
