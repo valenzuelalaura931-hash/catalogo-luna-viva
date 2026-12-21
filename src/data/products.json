@@ -21916,5 +21916,29 @@
     "isNew": true,
     "isBestseller": true,
     "hidden": false
+  },
+  {
+    "id": "LV-1848",
+    "sku": "LV-1848",
+    "barcode": "610985567391",
+    "name": "Splash x100ml sweet lychee",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 20000.0,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "SWEET LYCHEE – SPLASH CORPORAL 💖✨\n\nDéjate envolver por el lado más dulce y fresco del lichi con Sweet Lychee Splash Corporal. Una fragancia dulce, fresca y envolvente que perfuma y refresca la piel y el cabello, con una fórmula con vitaminas que te acompaña durante el día. 🍓\n\nPerfecto para usar después del baño o reaplicar cada vez que quieras revivir su irresistible aroma a lychee.\n\nAROMA: Sweet Lychee / Lichi dulce\nCONTENIDO: 100 ml / 3.3 fl. oz.",
+    "benefits": "🫧 Delicioso aroma dulce y envolvente a lychee.\n✨ Refresca y perfuma la piel y el cabello.\n💊 Fórmula con vitaminas.\n💦 Ideal para reaplicar durante el día.\n👜 Presentación mini perfecta para llevar contigo.",
+    "howToUse": "Aplica directamente sobre el cuerpo y el cabello a una distancia aproximada de 15 cm después del baño o en cualquier momento del día.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - splash corporal sweet lychee 100ml.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - splash corporal sweet lychee 100ml.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
