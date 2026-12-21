@@ -22172,5 +22172,29 @@
     "hidden": false,
     "tone": "Queen",
     "toneImage": "/catalogo-img/Purpure/corporal/purpure - shimmer babe x80ml - tono queen.avif"
+  },
+  {
+    "id": "LV-1855",
+    "sku": "LV-1855",
+    "barcode": "677144890295",
+    "name": "Lip combo expresso babe",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 26000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "☕💋 Despierta tu look con el Lip Combo Espresso Babe de Purpure, el dúo perfecto para lograr el efecto Espresso Kiss. Incluye un lápiz delineador y un lip gloss en un cálido tono café, con una tapa en forma de corazón súper linda. Viene en caja, ideal para consentirte o regalar. 🎁\n\nIncluye:\n✏️ Lápiz delineador Espresso Babe: define y da forma a tus labios.\n💄 Lip Gloss Espresso Babe: brillo en tono café con tapa de corazón.\n\nContenido: lápiz delineador 1.3 g + lip gloss 2.5 g\nTono: café espresso",
+    "benefits": "☕ Efecto Espresso Kiss: labios definidos con un acabado jugoso.\n💋 Dúo combinado: el delineador y el gloss están pensados para usarse juntos.\n✨ Brillo irresistible que realza tus labios.\n🎁 Caja de regalo lista para sorprender.",
+    "howToUse": "Delinea el contorno de tus labios con el lápiz y rellena ligeramente si lo deseas. Luego aplica el lip gloss en el centro de los labios y difumina hacia las comisuras.",
+    "mainImage": "/catalogo-img/Purpure/labios/purpure - lip combo expresso babe.avif",
+    "images": [
+      "/catalogo-img/Purpure/labios/purpure - lip combo expresso babe.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
