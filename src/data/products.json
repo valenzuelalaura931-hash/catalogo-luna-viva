@@ -22036,5 +22036,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1853",
+    "sku": "LV-1853",
+    "barcode": "610985566882",
+    "name": "Crema facial de centella asiatica",
+    "brand": "Purpure",
+    "category": "Skincare",
+    "subcategory": "Skincare",
+    "price": 32000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "CREMA FACIAL – CENTELLA ASIÁTICA, PDRN & ÁCIDO HIALURÓNICO 🌿💖\n\nCalma, hidratación y cuidado para tu rostro todos los días. La Crema Facial Purpure está formulada con Centella Asiática, PDRN y Ácido Hialurónico, una combinación pensada para hidratar, calmar y revitalizar tu piel, dejándola suave, fresca y con un aspecto saludable. ✨\n\nSu textura cremosa se aplica fácilmente y es ideal para incluirla en tu rutina de cuidado facial de mañana y noche. Complementa perfectamente con el Contorno de Ojos Centella de la misma línea. 🌸\n\nCOMPONENTES DESTACADOS: Centella Asiática, PDRN & Ácido Hialurónico\nCONTENIDO: 50 ml / 1.69 fl oz",
+    "benefits": "🌿 Centella Asiática: ayuda a calmar y reconfortar la piel.\n✨ PDRN: ayuda a revitalizar y cuidar la piel.\n💧 Ácido Hialurónico: aporta hidratación y ayuda a que la piel luzca más suave y fresca.\n🧴 Textura cremosa y fácil de aplicar.\n💕 Perfecta para tu rutina diaria de skincare.",
+    "howToUse": "Aplica una cantidad adecuada sobre el rostro limpio y seco con suaves masajes ascendentes hasta su completa absorción. Úsala en tu rutina de mañana y noche.",
+    "mainImage": "/catalogo-img/Purpure/Skincare/purpure - crema facial centella asiatica.avif",
+    "images": [
+      "/catalogo-img/Purpure/Skincare/purpure - crema facial centella asiatica.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
