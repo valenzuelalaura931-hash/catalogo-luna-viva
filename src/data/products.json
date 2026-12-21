@@ -21964,5 +21964,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1851",
+    "sku": "LV-1851",
+    "barcode": "610985566677",
+    "name": "Gel de ducha Coco paradise",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 29900.0,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "COCO PARADISE – GEL DE DUCHA 🥥🌴\n\nLleva tu rutina de baño al paraíso con el Gel de Ducha Coco Paradise de Purpure, con un delicioso aroma tropical a coco que convierte cada ducha en una escapada a la playa. 🏖️✨\n\nAroma: Coco Paradise / Coco 🥥\nContenido: 300 ml / 10.15 fl oz",
+    "benefits": "🫧 Limpieza suave: deja una agradable sensación de limpieza y frescura en tu piel.\n💧 Piel suave: ayuda a mantener la piel suave y agradable al tacto.\n🥥 Aroma irresistible a coco tropical que te acompaña después del baño.",
+    "howToUse": "Aplica sobre la piel húmeda durante el baño con suaves masajes o con ayuda de una esponja hasta hacer espuma, luego enjuaga con abundante agua.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - gel de ducha coco paradise 300ml.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - gel de ducha coco paradise 300ml.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
