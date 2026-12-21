@@ -22012,5 +22012,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1852",
+    "sku": "LV-1852",
+    "barcode": "610985566936",
+    "name": "Contorno de ojos de centella",
+    "brand": "Purpure",
+    "category": "Skincare",
+    "subcategory": "Skincare",
+    "price": 28000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "CONTORNO DE OJOS – CENTELLA ASIÁTICA 💖👀\n\nDale a tu mirada el cuidado que se merece. El Contorno de Ojos Purpure está formulado con Centella Asiática, Ácido Hialurónico y PDRN, una combinación pensada para hidratar, calmar y consentir la delicada piel del contorno de los ojos. ✨\n\nSu práctico tubo con punta permite aplicar la cantidad justa directamente en la zona, y su textura suave se absorbe fácilmente, por lo que puedes usarlo en tu rutina de mañana y de noche, incluso antes del maquillaje. 🌸\n\nCOMPONENTES DESTACADOS: Centella Asiática, Ácido Hialurónico & PDRN\nCONTENIDO: 15 ml / 0.51 fl oz",
+    "benefits": "🌿 Centella Asiática: ayuda a calmar y reconfortar la piel.\n💧 Ácido Hialurónico: aporta hidratación y ayuda a que la piel luzca más suave y fresca.\n✨ PDRN: ayuda a revitalizar y cuidar la piel del contorno de ojos.\n👀 Ideal para lucir una mirada más fresca y descansada.\n🧴 Tubo práctico e higiénico, fácil de llevar.",
+    "howToUse": "Aplica una pequeña cantidad directamente en el contorno de los ojos usando el práctico tubo con punta y difumina suavemente con toques ligeros hasta que se absorba. Úsalo en tu rutina de mañana y noche, incluso antes del maquillaje.",
+    "mainImage": "/catalogo-img/Purpure/Skincare/purpure - contorno de ojos centella asiatica.avif",
+    "images": [
+      "/catalogo-img/Purpure/Skincare/purpure - contorno de ojos centella asiatica.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
