@@ -21940,5 +21940,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1850",
+    "sku": "LV-1850",
+    "barcode": "7709525924688",
+    "name": "Mantequilla mini x50g Coconut shine",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 12500.0,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "MINI COCONUT SHINE – MANTEQUILLA CORPORAL 🥥✨\n\nHidratación intensiva en tamaño mini. Mini Mantequilla Coconut Shine es una crema nutritiva que aporta a tu piel frescura natural y un brillo delicado, con un aroma tropical a coco.\n\nEs libre de parabenos y libre de silicona, y su tamaño es perfecto para llevar contigo. 👜\n\nAROMA: Coco tropical\nCONTENIDO: 50 g",
+    "benefits": "💧 Se absorbe fácil y rápido, sin sensación grasosa.\n🧴 Ayuda a mantener la piel humectada y suave.\n✨ Sus destellos iluminan tu piel con un brillo sutil y hermoso.\n💕 Perfecta para usar después de la depilación.",
+    "howToUse": "Aplica sobre la piel limpia y seca con suaves masajes hasta su absorción. Ideal para hidratar a diario o después de la depilación.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - mantequilla mini 50g coconut shine.jpg",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - mantequilla mini 50g coconut shine.jpg"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
