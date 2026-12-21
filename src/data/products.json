@@ -22196,5 +22196,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1861",
+    "sku": "LV-1861",
+    "barcode": "793969056712",
+    "name": "Tinta serum cherry",
+    "brand": "Purpure",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 10000,
+    "stock": 5,
+    "available": true,
+    "isOut": false,
+    "description": "Serum Cherry Tint 🍒 – Tinta líquida con textura serum para labios suaves y radiantes.\n\nSerum Cherry Tint de PURPURE es una tinta de labios con textura líquida y ligera tipo sérum, que se desliza con suavidad y deja un acabado sutil, natural y jugoso. A diferencia de las tintas tradicionales, su fórmula hidratante se funde con tus labios para un efecto suave, fresco y moderno.\n\nPerfecta para lograr un look de labios cherry irresistible 🍒✨",
+    "benefits": "💋 Tinta con textura serum\n💧 Hidratante y ligera\n🍒 Acabado suave y natural\n🫶 Cruelty Free\n💄 Ideal para uso diario",
+    "howToUse": "Aplica directamente sobre los labios limpios desde el centro hacia afuera. Puedes difuminar con ligeros toques para un efecto natural o aplicar una segunda capa para mayor intensidad.",
+    "mainImage": "/catalogo-img/Purpure/labios/purpure - tinta serum cherry - frente.webp",
+    "images": [
+      "/catalogo-img/Purpure/labios/purpure - tinta serum cherry - frente.webp",
+      "/catalogo-img/Purpure/labios/purpure - tinta serum cherry - aplicador.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
