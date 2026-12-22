@@ -297,10 +297,10 @@ export function ProductsProvider({ children }) {
               const resolvedTone = hasRemoteMeta
                 ? String(meta?.tone || '').trim()
                 : String(prod.tone || '').trim();
-              const baseName = canon?.name || remote?.name || prod.name;
+              const baseName = localOvr?.name || remote?.name || (remote ? (canon?.name || prod.name) : prod.name);
               const resolvedName = resolvedTone
                 ? applyToneToProductName(baseName, resolvedTone)
-                : (hasRemoteMeta && !canon?.name ? (remote?.name || baseName) : baseName);
+                : baseName;
 
               const metaImages = Array.isArray(meta?.images) && meta.images.length > 0
                 ? meta.images
@@ -326,7 +326,7 @@ export function ProductsProvider({ children }) {
                 ...prod,
                 name: resolvedName,
                 tone: resolvedTone,
-                brand: canon?.brand || remote?.brand || prod.brand,
+                brand: localOvr?.brand || remote?.brand || prod.brand || canon?.brand,
                 category: canon?.category || remote?.category || prod.category,
                 price: price,
                 stock: stock,
