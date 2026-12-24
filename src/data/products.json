@@ -22646,5 +22646,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1896",
+    "sku": "LV-1896",
+    "barcode": "7709284661367",
+    "name": "Brocha doble para polvos e iluminador",
+    "brand": "Trendy",
+    "category": "Accesorios de Maquillaje",
+    "subcategory": "Accesorios de Maquillaje",
+    "price": 22000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "✨🖌️ BROCHA GOLDEN DOBLE PARA POLVOS E ILUMINADOR – TRENDY 💖\n\nCompleta tu rutina con la Brocha Golden Doble para Polvos de Trendy, diseñada para trabajar productos en polvo con distintos niveles de precisión.\n\n• Extremo amplio y suelto: ideal para aplicar y sellar polvos sueltos, compactos o rubor en todo el rostro.\n• Extremo cónico de precisión: perfecto para iluminador, sellado bajo los ojos o detalles específicos.",
+    "benefits": "🖌️ Diseño doble 2 en 1 para polvos e iluminador en una sola brocha.\n🪶 Cerdas ultra suaves que difuminan el producto sin dejar parches.\n🎯 Combina cobertura amplia con precisión en un solo mango dorado.",
+    "howToUse": "Usa el extremo grande para sellar el rostro con polvos sueltos o compactos, y el extremo más pequeño y cónico para aplicar iluminador o sellar zonas puntuales como el contorno de ojos.",
+    "mainImage": "/catalogo-img/Trendy/accesorios/trendy - brocha golden doble polvos e iluminador - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/accesorios/trendy - brocha golden doble polvos e iluminador - 1.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - brocha golden doble polvos e iluminador - 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
