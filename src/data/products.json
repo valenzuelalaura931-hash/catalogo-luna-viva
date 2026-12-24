@@ -22596,5 +22596,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1868",
+    "sku": "LV-1868",
+    "barcode": "7703378991750",
+    "name": "Paleta de rubor, contorno e iluminador terra soul",
+    "brand": "Samy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 42000,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "✨🎨 PALETA DE RUBOR, CONTORNO E ILUMINADOR TERRA SOUL (TIMELESS BEAUTY) – SAMY 💖\n\nPaleta diseñada para crear un maquillaje completo en un solo producto. Combina dos tonos de contorno (Light Bronzer y Medium/Deep Bronzer), un rubor satinado (Satin Blush) y un iluminador para esculpir, dar dimensión y aportar luz al rostro. Su textura suave y sedosa se difumina con facilidad, permitiéndote crear desde un look natural hasta uno más sofisticado.",
+    "benefits": "🎨 4 en 1: 2 tonos de contorno/bronzer + 1 rubor satinado + 1 iluminador.\n🪶 Textura suave y sedosa de fácil difuminación.\n✨ Permite crear looks naturales de día o acabados más sofisticados.\n💕 Empaque práctico con espejo/tapa abatible ideal para llevar.",
+    "howToUse": "Aplica los tonos de contorno bajo los pómulos, sien y línea de la mandíbula para esculpir el rostro; aplica el rubor sobre las mejillas y finaliza con el iluminador en los puntos altos (pómulos, tabique y arco de cupido).",
+    "mainImage": "/catalogo-img/Samy/maquillaje/samy - paleta rubor contorno iluminador terra soul - 1.webp",
+    "images": [
+      "/catalogo-img/Samy/maquillaje/samy - paleta rubor contorno iluminador terra soul - 1.webp",
+      "/catalogo-img/Samy/maquillaje/samy - paleta rubor contorno iluminador terra soul - 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
