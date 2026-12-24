@@ -22621,5 +22621,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1867",
+    "sku": "LV-1867",
+    "barcode": "7703378824096",
+    "name": "Rubor compacto terra soul",
+    "brand": "Samy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 29000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🌸✨ RUBOR COMPACTO TERRA SOUL – SAMY 💖\n\nRubor compacto de acabado satinado que aporta un toque de color y un efecto luminoso a las mejillas. Su textura suave se funde fácilmente con la piel para lograr un acabado fresco y radiante.",
+    "benefits": "✨ Acabado satinado que aporta color y efecto luminoso.\n🪶 Textura suave y ligera que se funde con facilidad.\n🌸 Mejillas con aspecto fresco, saludable y radiante.\n🪞 Empaque compacto con espejo integrado ideal para llevar.",
+    "howToUse": "Toma una pequeña cantidad con una brocha para rubor, retira el exceso y aplica sobre las manzanas de las mejillas difuminando suavemente hacia las sienes.",
+    "mainImage": "/catalogo-img/Samy/maquillaje/samy - rubor compacto terra soul - 1.webp",
+    "images": [
+      "/catalogo-img/Samy/maquillaje/samy - rubor compacto terra soul - 1.webp",
+      "/catalogo-img/Samy/maquillaje/samy - rubor compacto terra soul - 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
