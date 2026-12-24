@@ -22723,5 +22723,32 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1900",
+    "sku": "LV-1900",
+    "barcode": "7708908431041",
+    "name": "Cosmetiquera pastel tono Morada",
+    "brand": "Trendy",
+    "category": "Accesorios de Maquillaje",
+    "subcategory": "Accesorios de Maquillaje",
+    "price": 30000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "💜✨ COSMETIQUERA PASTEL MORADA – TRENDY 👜\n\nLa Cosmetiquera Trendy Pastel es ideal para llevar todos tus productos dentro del bolso de forma práctica. Dispone de un espacio superior amplio con bolsillos interiores para brindarte mayor comodidad, y un nivel inferior equipado con bandas de caucho para organizar tus brochas o artículos pequeños.\n\nEstá fabricada con materiales de alta calidad y fácil limpieza para mantenerse impecable.\n\nTono: Morada 💜",
+    "benefits": "👜 Doble compartimento: espacio superior amplio + nivel inferior independiente para brochas.\n🖌️ Bandas elásticas de caucho para mantener tus brochas separadas de bases o cremas.\n✨ Materiales de alta calidad, fáciles de limpiar y herrajes dorados.\n💕 Tamaño práctico ideal para llevar dentro del bolso o cartera.",
+    "howToUse": "Guarda tus cosméticos en el compartimento superior y tus brochas en las bandas del nivel inferior para mantenerlas separadas. Cierra correctamente las cremalleras y almacénala en un lugar limpio y fresco, lejos de fuentes de calor u olor.",
+    "mainImage": "/catalogo-img/Trendy/accesorios/trendy - cosmetiquera pastel morada - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/accesorios/trendy - cosmetiquera pastel morada - 1.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - cosmetiquera pastel morada - 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "Morada",
+    "toneImage": "/catalogo-img/Trendy/accesorios/trendy - cosmetiquera pastel morada - 1.webp"
   }
 ]
