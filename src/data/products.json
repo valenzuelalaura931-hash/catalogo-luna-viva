@@ -22671,5 +22671,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1897",
+    "sku": "LV-1897",
+    "barcode": "7709284661305",
+    "name": "Brocha doble angular",
+    "brand": "Trendy",
+    "category": "Accesorios de Maquillaje",
+    "subcategory": "Accesorios de Maquillaje",
+    "price": 22000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "✨🖌️ BROCHA GOLDEN ANGULAR DOBLE – TRENDY 💖\n\nAplica y difumina tus productos favoritos con la Brocha Golden Angular Doble de Trendy. Su diseño de dos puntas combina herramientas para trabajar distintas texturas y obtener un acabado uniforme en tu maquillaje.\n\n• Lado amplio (fibras separadas): facilita la aplicación ligera de productos en polvo.\n• Punta angular (fibras compactas): se adapta a diferentes zonas del rostro y ayuda a aplicar y difuminar bases, rubores, contornos y otros productos en crema.",
+    "benefits": "🖌️ Dos puntas versátiles: polvo + productos en crema en una sola brocha.\n🪶 Fibras extra suaves de calidad premium para difuminar cómodamente.\n✨ Mango metálico dorado resistente con acabado sofisticado.\n🎯 Punta angular ergonómica que se adapta al contorno del rostro.",
+    "howToUse": "Usa el lado amplio y suelto para aplicar polvos, rubor o bronzer con acabado ligero. Usa la punta angular compacta para aplicar y difuminar base, contorno o rubor en crema a toques o trazos suaves.",
+    "mainImage": "/catalogo-img/Trendy/accesorios/trendy - brocha golden doble angular - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/accesorios/trendy - brocha golden doble angular - 1.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - brocha golden doble angular - 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
