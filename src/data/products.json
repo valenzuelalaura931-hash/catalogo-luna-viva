@@ -22296,5 +22296,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1864",
+    "sku": "LV-1864",
+    "barcode": "770227892954",
+    "name": "Tonico x65ml con aminoacidos",
+    "brand": "Bonara",
+    "category": "Skincare",
+    "subcategory": "Skincare",
+    "price": 18000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🌾✨ TÓNICO FACIAL PURE SKIN CON AMINOÁCIDOS DE ARROZ X65ML – BONARA BEAUTY 💧\n\nEl Tónico Facial Pure Skin de Bonara Beauty está inspirado en los rituales de cuidado facial asiáticos y combina aminoácidos de arroz, vitaminas C y E y extractos botánicos que ayudan a mantener la piel hidratada, suave y con una apariencia más uniforme y radiante.\n\nSu fórmula contiene ingredientes que contribuyen a fortalecer la barrera de hidratación de la piel, mejorar la apariencia de los poros y aportar frescura al rostro. Además, incorpora antioxidantes que ayudan a cuidar la piel frente a los efectos de los radicales libres y favorecen una apariencia más luminosa.\n\nGracias a su presentación pequeña de 65 ml con dispensador, es práctico para llevar de viaje, guardar en la cosmetiquera o complementar tu rutina diaria de skincare.",
+    "benefits": "🌾 Con aminoácidos de arroz, vitamina C, vitamina E y extractos botánicos.\n💧 Ayuda a fortalecer la barrera de hidratación y mejorar la apariencia de los poros.\n✨ Antioxidante: protege frente a radicales libres y aporta luminosidad y uniformidad.\n🧳 Presentación práctica de 65 ml con dispensador ideal para viaje o cosmetiquera.",
+    "howToUse": "Después de limpiar tu rostro, aplica el tónico con ayuda de un algodón o directamente con las manos dando suaves toques hasta su completa absorción. Úsalo mañana y noche antes de tu sérum o crema hidratante.",
+    "mainImage": "/catalogo-img/Bonara/bonara - tonico x65ml con aminoacidos - 1.avif",
+    "images": [
+      "/catalogo-img/Bonara/bonara - tonico x65ml con aminoacidos - 1.avif",
+      "/catalogo-img/Bonara/bonara - tonico x65ml con aminoacidos - 2.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
