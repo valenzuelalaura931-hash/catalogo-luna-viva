@@ -22346,5 +22346,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1866",
+    "sku": "LV-1866",
+    "barcode": "770730225031",
+    "name": "Gel hidratante con aloe vera y niacinamida",
+    "brand": "Bonara",
+    "category": "Skincare",
+    "subcategory": "Skincare",
+    "price": 34000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🌿💧 GEL HIDRATANTE PURE SKIN CON ALOE VERA Y NIACINAMIDA 200G – BONARA BEAUTY ✨\n\nDiseñado para aportar hidratación profunda sin sensación pegajosa. Calma y ayuda a reparar la barrera cutánea, mejorando la apariencia general de la piel.\n\nSu textura en gel es fresca, ligera y de rápida absorción.\n\nIngredientes principales:\nAloe vera, ácido hialurónico, niacinamida y agua de rosas.\nContenido neto: 200 g",
+    "benefits": "💧 Hidratación profunda sin sensación grasosa ni pegajosa.\n🌿 Aloe vera y agua de rosas: calman y refrescan la piel.\n🛡️ Ayuda a reparar la barrera cutánea con niacinamida y ácido hialurónico.\n⚡ Textura en gel ligera de rápida absorción (200 g).",
+    "howToUse": "Aplica una cantidad adecuada sobre el rostro o cuerpo limpio y seco, masajeando suavemente hasta su completa absorción. Úsalo mañana y noche o cada vez que tu piel necesite hidratación y alivio refrescante.",
+    "mainImage": "/catalogo-img/Bonara/bonara - gel hidratante aloe vera y niacinamida - 1.webp",
+    "images": [
+      "/catalogo-img/Bonara/bonara - gel hidratante aloe vera y niacinamida - 1.webp",
+      "/catalogo-img/Bonara/bonara - gel hidratante aloe vera y niacinamida - 2.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
