@@ -22696,5 +22696,32 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1899",
+    "sku": "LV-1899",
+    "barcode": "7709228312904",
+    "name": "Cosmetiquera viajera rosada",
+    "brand": "Trendy",
+    "category": "Accesorios de Maquillaje",
+    "subcategory": "Accesorios de Maquillaje",
+    "price": 35000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🎀🧳 COSMETIQUERA VIAJERA ROSADA – TRENDY 💖✨\n\n¡La organización llegó a tu vida! Esta cosmetiquera viajera es amplia para guardar tu maquillaje y cuidarlo de la mejor manera. Diseñada en exterior rosado con detalles negros e interior beige, incluye compartimentos para brochas y uno transparente para ver tus infaltables a la primera.\n\nAdemás, trae una mini cosmetiquera removible con separador doble interno para llevar en tu bolso de mano y retocar tus labios y polvo durante el día.",
+    "benefits": "🧳 Amplia y práctica para viajes o para tener todo tu maquillaje organizado.\n🖌️ Compartimentos dedicados para brochas + bolsillo transparente para tus esenciales.\n👜 Incluye mini cosmetiquera removible con separador doble interno para tu bolso.\n💕 Diseño elegante rosado con interior beige fácil de limpiar.",
+    "howToUse": "Guarda tus productos de belleza y brochas en sus compartimentos y cierra correctamente antes de transportar. Usa la mini cosmetiquera removible en tu bolso de mano. Cuídala almacenándola lejos de fuentes de calor o de olor.",
+    "mainImage": "/catalogo-img/Trendy/accesorios/trendy - cosmetiquera viajera rosada - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/accesorios/trendy - cosmetiquera viajera rosada - 1.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - cosmetiquera viajera rosada - 2.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - cosmetiquera viajera rosada - 3.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - cosmetiquera viajera rosada - 4.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
