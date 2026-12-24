@@ -22247,5 +22247,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1871",
+    "sku": "LV-1871",
+    "barcode": "7708945651952",
+    "name": "Kit navideño essential x3",
+    "brand": "Atenea",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 65000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "🎄✨ KIT NAVIDEÑO ESSENTIAL X3 – ATENEA 🎁💄\n\nKit con 3 productos clave para ojos y labios: un lápiz delineador, un lip oil y una sombra individual. Define la mirada con el delineador, suma color con la sombra y termina con el brillo jugoso del lip oil. Pocas piezas, un look listo para estrenar.\n\nIncluye:\n• Lápiz delineador Dark Sand: para definir la mirada.\n• Lip Oil Collection Soft Red: brillo y color rojo suave para los labios.\n• Sombra individual Oki: color para tus ojos.",
+    "benefits": "✨ 3 esenciales clave de Atenea para ojos y labios\n✏️ Lápiz Color Pencil Dark Sand para definir la mirada\n💋 Lip Oil Soft Red con brillo jugoso y color rojo suave\n🌸 Sombra cremosa individual Oki luminosa y fácil de aplicar\n🎁 Presentación navideña ideal para regalar o estrenar",
+    "howToUse": "Define el contorno de tus ojos o labios con el lápiz Dark Sand, aplica la sombra cremosa Oki sobre el párpado con el dedo o brocha, y finaliza con el Lip Oil Soft Red en los labios para un brillo jugoso.",
+    "mainImage": "/catalogo-img/atenea/kits/atenea - kit navideno essential x3 - 1.avif",
+    "images": [
+      "/catalogo-img/atenea/kits/atenea - kit navideno essential x3 - 1.avif",
+      "/catalogo-img/atenea/kits/atenea - kit navideno essential x3 - 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
