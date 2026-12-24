@@ -22272,5 +22272,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1863",
+    "sku": "LV-1863",
+    "barcode": "6924372685297",
+    "name": "Lip gloss Bloom diamond",
+    "brand": "Bloomshell",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 18000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "💎✨ LIP GLOSS BLOOM DIAMOND – BLOOMSHELL 💋\n\nBrillo labial transparente enriquecido con aceite de jojoba, que ayuda a hidratar, suavizar y aportar un efecto jugoso y luminoso a tus labios. Su textura ligera y confortable, junto con su presentación Luxury, lo convierten en el accesorio perfecto para llevar a todas partes y lucir unos labios irresistibles.",
+    "benefits": "💧 Enriquecido con aceite de jojoba para hidratar y suavizar tus labios.\n💎 Brillo transparente con efecto jugoso y luminoso.\n🪶 Textura ligera, cómoda y no pegajosa.\n✨ Presentación Luxury ideal para llevar en tu bolso.",
+    "howToUse": "Aplica directamente sobre los labios con el aplicador desde el centro hacia las comisuras. Úsalo solo para un brillo natural e hidratante o sobre tu labial favorito para dar efecto espejo.",
+    "mainImage": "/catalogo-img/Bloomshell/labios/bloomshell - lip gloss bloom diamond.webp",
+    "images": [
+      "/catalogo-img/Bloomshell/labios/bloomshell - lip gloss bloom diamond.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
