@@ -22321,5 +22321,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1865",
+    "sku": "LV-1865",
+    "barcode": "770197014649",
+    "name": "Tonico x65ml con extracto de rosas",
+    "brand": "Bonara",
+    "category": "Skincare",
+    "subcategory": "Skincare",
+    "price": 18000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🌹💧 TÓNICO FACIAL PURE SKIN CON EXTRACTO DE ROSAS X65ML – BONARA BEAUTY ✨\n\nTónico facial Bonara Beauty Pure Skin de 65 ml con extracto de rosas, elastina, ácido hialurónico y niacinamida. Ayuda a hidratar, refrescar y suavizar la piel, favoreciendo una apariencia más uniforme y luminosa. Libre de parabenos y sulfatos.\n\nSu práctica presentación de 65 ml es ideal para llevar en la cosmetiquera, de viaje o para tu rutina diaria de skincare.",
+    "benefits": "🌹 Extracto de rosas: calma, refresca y suaviza la piel.\n💧 Ácido hialurónico y elastina: hidratan y mejoran la elasticidad del rostro.\n✨ Niacinamida: favorece un tono más uniforme y luminoso.\n🌿 Fórmula libre de parabenos y sulfatos.\n🧳 Tamaño práctico de 65 ml fácil de llevar.",
+    "howToUse": "Después de limpiar tu rostro, aplica el tónico con ayuda de un algodón o directamente con las manos dando suaves toques hasta su completa absorción. Úsalo mañana y noche antes de tu sérum o crema hidratante.",
+    "mainImage": "/catalogo-img/Bonara/bonara - tonico x65ml con extracto de rosas - 1.avif",
+    "images": [
+      "/catalogo-img/Bonara/bonara - tonico x65ml con extracto de rosas - 1.avif",
+      "/catalogo-img/Bonara/bonara - tonico x65ml con extracto de rosas - 2.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
