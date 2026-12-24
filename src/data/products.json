@@ -22397,5 +22397,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1876",
+    "sku": "LV-1876",
+    "barcode": "7708075180735",
+    "name": "Acondicionador Ultranutritivo",
+    "brand": "Milagros",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 39900,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "💜🌿 ACONDICIONADOR ULTRANUTRITIVO PREMIUM 450ML – MILAGROS ✨\n\nUna fórmula con trozos de gel de aloe vera natural que no solo acondiciona, sino que a su vez fortalece y repara, disminuyendo la caída y aportando suavidad y brillo, logrando una reducción del frizz incluso en alta humedad. Su fórmula vegana combina un cóctel de aminoácidos y extractos naturales para acondicionar, hidratar y nutrir el cabello en profundidad.\n\nIdeal para: cabello con balayage, decoloraciones, cabello reventado, poroso, con crecimiento lento, seco, que sufre de frizz y maltrato.\nContenido: 450 ml",
+    "benefits": "🌿 Con trozos de gel de aloe vera 100% de origen natural.\n✨ Cóctel de aminoácidos y extractos naturales con fórmula vegana.\n🛡️ Fortalece, repara y ayuda a disminuir la caída del cabello.\n💧 Reduce el frizz en alta humedad, aportando suavidad, brillo e hidratación profunda.",
+    "howToUse": "Después de lavar el cabello con shampoo, aplica el acondicionador de medios a puntas sobre el cabello húmedo, deja actuar de 3 a 5 minutos y enjuaga con abundante agua.",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - acondicionador ultranutritivo.webp",
+    "images": [
+      "/catalogo-img/Milagros/capilar/milagros - acondicionador ultranutritivo.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
