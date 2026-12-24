@@ -22496,5 +22496,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1883",
+    "sku": "LV-1883",
+    "barcode": "610985566998",
+    "name": "Mantequilla mini nueva x50gr Beerry Crush",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 13500,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "MINI BERRY CRUSH – MANTEQUILLA CORPORAL X50G 🍓💖\n\nHidratación intensiva en tamaño mini. Mini Mantequilla Berry Crush es una crema nutritiva que aporta a tu piel frescura natural y un brillo delicado, con un dulce e irresistible aroma a frutos rojos.\n\nSu tamaño es perfecto para llevar contigo a todas partes. 👜\n\nAROMA: Berry Crush / Frutos rojos\nCONTENIDO: 50 ml",
+    "benefits": "💧 Se absorbe fácil y rápido, sin sensación grasosa.\n🧴 Ayuda a mantener la piel humectada y suave.\n✨ Deja un brillo sutil y hermoso en tu piel.\n🍒 Aroma dulce y frutal a frutos rojos.\n💕 Perfecta para usar después de la depilación.",
+    "howToUse": "Aplica sobre la piel limpia y seca con suaves masajes circulares hasta su total absorción. Ideal para usar después del baño, después de la depilación o para retocar durante el día.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - mantequilla mini nueva x50g berry crush - 1.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - mantequilla mini nueva x50g berry crush - 1.avif",
+      "/catalogo-img/Purpure/corporal/purpure - mantequilla mini nueva x50g berry crush - 2.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
