@@ -22471,5 +22471,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1881",
+    "sku": "LV-1881",
+    "barcode": "610985562723",
+    "name": "Kit corporal x3 Berry Crush",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Kits",
+    "price": 44000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "🍓 KIT CORPORAL X3 BERRY CRUSH – PURPURE ✨💖\n\nConsiente tu piel con nuestro Kit Corporal Berry Crush con delicioso aroma a frutos rojos 🍓🍒, perfecto para disfrutar una rutina de cuidado llena de suavidad, frescura y una fragancia irresistible. Todo viene en una linda cosmetiquera transparente, ideal para llevar contigo o para regalar. 👜🎁\n\nEste kit incluye:\n• Splash corporal: deja sobre tu piel un delicioso aroma dulce y frutal.\n• Gel de ducha (Shower Gel): limpia tu piel mientras la envuelve en el irresistible aroma Berry Crush.\n• Mantequilla corporal: consiente tu piel y déjala con una sensación suave y sedosa.\n\nAROMA: Berry Crush / Frutos rojos 🍓",
+    "benefits": "🍓 Delicioso aroma dulce y frutal a frutos rojos (Berry Crush).\n🫧 Rutina corporal completa de 3 pasos: limpieza, hidratación y fragancia.\n👜 Viene en linda cosmetiquera transparente práctica para viajar o regalar.\n💕 Piel suave, fresca e irresistiblemente perfumada.",
+    "howToUse": "Limpia tu piel en la ducha con el Gel de Ducha Berry Crush, hidrata después del baño con la Mantequilla corporal y finaliza aplicando el Splash corporal para prolongar el aroma frutal todo el día.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - kit corporal x3 berry crush - 1.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - kit corporal x3 berry crush - 1.avif",
+      "/catalogo-img/Purpure/corporal/purpure - kit corporal x3 berry crush - 2.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
