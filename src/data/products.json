@@ -22371,5 +22371,31 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1872",
+    "sku": "LV-1872",
+    "barcode": "781159032233",
+    "name": "Limpia brochas en seco",
+    "brand": "Lula",
+    "category": "Accesorios de Maquillaje",
+    "subcategory": "Accesorios de Maquillaje",
+    "price": 27000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "✨🖌️ LIMPIA BROCHAS EN SECO – LULA 💖\n\nSu fórmula especial elimina rápidamente residuos de maquillaje, bacterias y aceites, garantizando pinceles limpios y listos para su próximo uso.",
+    "benefits": "⚡ Limpieza rápida en seco sin esperar a que tus brochas se sequen.\n🧼 Elimina residuos de maquillaje, polvo, aceites e impurezas.\n🛡️ Ayuda a mantener tus brochas higiénicas y listas para usar al instante.\n💕 Ideal para cambiar de tono o limpiar tus pinceles entre maquillajes.",
+    "howToUse": "Rocía una pequeña cantidad sobre la brocha o sobre un pañito limpio, desliza suavemente las cerdas hasta retirar los residuos de maquillaje y deja airear unos segundos antes de volver a usar.",
+    "mainImage": "/catalogo-img/Lula/lula - limpia brochas en seco - 1.avif",
+    "images": [
+      "/catalogo-img/Lula/lula - limpia brochas en seco - 1.avif",
+      "/catalogo-img/Lula/lula - limpia brochas en seco - 2.avif",
+      "/catalogo-img/Lula/lula - limpia brochas en seco - instrucciones.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
