@@ -22221,5 +22221,31 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1870",
+    "sku": "LV-1870",
+    "barcode": "7707375606303",
+    "name": "Brocha duo para base y productos en crema DB02",
+    "brand": "Atenea",
+    "category": "Accesorios de Maquillaje",
+    "subcategory": "Accesorios de Maquillaje",
+    "price": 51000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "BROCHA DÚO PARA BASE Y PRODUCTOS EN CREMA DB02 – ATENEA ✨🖌️\n\nEsta brocha para base dual Atenea está diseñada para maximizar la aplicación de tus productos favoritos.\n\n• Extremo 1 (Redonda y plana): cuenta con una brocha de cerdas cortas, densas y semi rígidas, ideal para aplicar base líquida o en crema con alta cobertura, excelente difuminado y mínimo desperdicio de producto.\n• Extremo 2 (Semi biselado): incorpora una brocha de corte semi biselado, perfecta para trabajar con productos en crema como rubor, contorno, corrector o base. Su forma permite una aplicación precisa en zonas pequeñas del rostro, como pómulos, ojeras o laterales de la nariz, logrando un acabado pulido y natural.",
+    "benefits": "🖌️ Diseño 2 en 1 doble punta para base líquida y productos en crema.\n✨ Cerdas cortas, densas y suaves para alta cobertura y mínimo desperdicio.\n🎯 Punta semi biselada de precisión para rubor, contorno, corrector y zonas pequeñas.\n🌸 Acabado pulido, uniforme y natural.",
+    "howToUse": "Usa el extremo redondo y plano para distribuir y difuminar base líquida o en crema por todo el rostro con movimientos suaves o a toques. Utiliza el extremo semi biselado para aplicar y difuminar con precisión rubor en crema, contorno o corrector en pómulos, ojeras y laterales de la nariz.",
+    "mainImage": "/catalogo-img/atenea/brochas/atenea - brocha duo - db02 base y crema.webp",
+    "images": [
+      "/catalogo-img/atenea/brochas/atenea - brocha duo - db02 base y crema.webp",
+      "/catalogo-img/atenea/brochas/atenea - brocha duo - db02 redonda plana.webp",
+      "/catalogo-img/atenea/brochas/atenea - brocha duo - db02 detalle.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
