@@ -22421,5 +22421,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1877",
+    "sku": "LV-1877",
+    "barcode": "7709225678454",
+    "name": "Shampoo Bio-repolarizador",
+    "brand": "Milagros",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 39900,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "💗✨ SHAMPOO BIO-REPOLARIZADOR CAPILAR 450ML – MILAGROS 🌸\n\nIdeal para revivir y estimular la fibra capilar desde adentro, brindando una reparación profunda al daño químico y térmico de cabellos decolorados, tinturados, secos, con frizz y extremadamente maltratados, además de extractos que reparan, fortalecen y estimulan el crecimiento del cabello.\n\nIdeal para: cabellos maltratados por tintura, decoloración, cabello seco, sin brillo y estancado.\nContenido: 450 ml",
+    "benefits": "🌸 Revive y estimula la fibra capilar desde adentro.\n🛡️ Reparación profunda del daño químico y térmico.\n💪 Fortalece, reduce la caída por quiebre y estimula el crecimiento.\n✨ Devuelve suavidad y brillo a cabellos tinturados, decolorados o sin vida.",
+    "howToUse": "Aplica sobre el cabello húmedo, masajea suavemente el cuero cabelludo y largos con las yemas de los dedos hasta hacer espuma y enjuaga con abundante agua. Repite si es necesario.",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - shampoo bio-repolarizador.webp",
+    "images": [
+      "/catalogo-img/Milagros/capilar/milagros - shampoo bio-repolarizador.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
