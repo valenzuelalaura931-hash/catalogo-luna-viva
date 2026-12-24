@@ -22546,5 +22546,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1884",
+    "sku": "LV-1884",
+    "barcode": "677144266502",
+    "name": "Kit corporal x3 Watermelon",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Kits",
+    "price": 44000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🍉✨ KIT CORPORAL X3 WATERMELON – PURPURE 💖💧\n\nRefresca tu día con este kit corporal mini con aroma a sandía, jugoso y revitalizante 💕💧. Incluye un splash mini, un gel de ducha mini y una mantequilla corporal mini, ideales para mantener tu piel limpia, hidratada y deliciosamente perfumada en cualquier momento 😍🌸.\n\nTodo viene en una cartuchera práctica y hermosa, perfecta para llevar a todo lado: en el bolso, la mochila o de viaje 👜✈️✨. Su tamaño mini lo hace ideal para consentirte fuera de casa o regalar un detalle lleno de frescura 🍉🎀.\n\nUn kit compacto, lindo y refrescante que te acompaña donde vayas 🌟💖🍉.",
+    "benefits": "🍉 Delicioso, jugoso y refrescante aroma a sandía (Watermelon).\n🫧 Incluye 3 productos mini: splash corporal, gel de ducha y mantequilla corporal.\n👜 Viene en práctica cartuchera ideal para llevar en bolso, mochila o de viaje.\n💧 Mantiene la piel limpia, hidratada y perfumada en todo momento.",
+    "howToUse": "Limpia tu piel en la ducha con el Gel de ducha mini Watermelon, hidrata después con la Mantequilla corporal mini y finaliza aplicando el Splash mini sobre la piel para disfrutar su aroma refrescante.",
+    "mainImage": "/catalogo-img/Purpure/kits/Purpure- cartuchera watermelon.webp",
+    "images": [
+      "/catalogo-img/Purpure/kits/Purpure- cartuchera watermelon.webp",
+      "/catalogo-img/Purpure/kits/Purpure- cartuchera watermelon1.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
