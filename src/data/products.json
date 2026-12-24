@@ -22571,5 +22571,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1879",
+    "sku": "LV-1879",
+    "barcode": "610985567339",
+    "name": "Mantequilla mini nueva x50gr mango crush",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 13500,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "MINI MANGO CRUSH – MANTEQUILLA CORPORAL X50G 🥭💛\n\nHidratación intensiva en tamaño mini. Mini Mantequilla Mango Crush es una crema nutritiva que aporta a tu piel frescura natural y un brillo delicado, con un aroma tropical, dulce y fresco a mango.\n\nSu textura cremosa se desliza fácilmente y su tamaño es perfecto para llevar contigo. 👜\n\nAROMA: Mango Crush / Mango\nCONTENIDO: 50 ml",
+    "benefits": "💧 Se absorbe fácil y rápido, sin sensación grasosa.\n🧴 Ayuda a mantener la piel humectada y suave.\n✨ Sus destellos iluminan tu piel con un brillo sutil y hermoso.\n💕 Perfecta para usar después de la depilación.",
+    "howToUse": "Aplica sobre la piel limpia y seca con suaves masajes circulares hasta su completa absorción. Ideal para usar después del baño, después de la depilación o para retocar durante el día.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - mantequilla mini nueva x50g mango crush - 1.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - mantequilla mini nueva x50g mango crush - 1.avif",
+      "/catalogo-img/Purpure/corporal/purpure - mantequilla mini nueva x50g mango crush - 2.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
