@@ -23043,5 +23043,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1919",
+    "sku": "LV-1919",
+    "barcode": "7708912411534",
+    "name": "Paleta de sombras blossom",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 15000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🍂🌸 PALETA DE SOMBRAS BLOSSOM – TRENDY ✨\n\n¿Maquillajes otoñales y preciosos en segundos? Con la paleta Blossom lo logras.\n\n• 9 tonos cálidos entre naranjas, cafés y rojizos con acabado mate, más dorados y rosas satinados.\n• Luce una mirada cálida y llamativa con estos tonos.\n• Su combinación de colores es ideal para crear looks de día o de noche con un nivel superior de pigmentación.\n\nNota: ¡Cambió su presentación, pero no su power! Puede llegarte cualquiera de las dos presentaciones.",
+    "benefits": "🎨 9 tonos cálidos entre mates (naranjas, cafés, rojizos) y satinados (dorados y rosas).\n🔥 Alta pigmentación y fácil difuminación.\n✨ Versátil para crear maquillajes otoñales y llamativos de día o de noche.\n👜 Empaque compacto ideal para llevar en tu cosmetiquera.",
+    "howToUse": "Aplica los tonos mate con una brocha difuminadora en la cuenca y borde externo del párpado; luego ilumina el párpado móvil o lagrimal con los tonos dorados o rosas satinados.",
+    "mainImage": "/catalogo-img/Trendy/sombras/trendy - paleta de sombras blossom - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/sombras/trendy - paleta de sombras blossom - 1.webp",
+      "/catalogo-img/Trendy/sombras/trendy - paleta de sombras blossom - swatches.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
