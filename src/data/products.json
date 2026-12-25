@@ -23531,5 +23531,33 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1895",
+    "sku": "LV-1895",
+    "barcode": "7709543948093",
+    "name": "Kit de brochas tornasol",
+    "brand": "Trendy",
+    "category": "Accesorios de Maquillaje",
+    "subcategory": "Accesorios de Maquillaje",
+    "price": 68000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "✨🖌️ KIT DE BROCHAS TORNASOL X10 – TRENDY 💖\n\nDale un toque de brillo a tu colección de maquillaje con el Kit de Brochas Tornasol X10. Este set incluye 10 brochas esenciales para rostro y ojos: 6 para el maquillaje del rostro y 4 para crear diferentes looks de ojos.\n\nSus cerdas suaves y resistentes facilitan la aplicación y el difuminado de distintos productos, para acompañarte desde maquillajes naturales hasta los más elaborados. Además, incluye una cosmetiquera de plástico tornasol, práctica y llamativa, ideal para organizar tus brochas y llevarlas contigo. Un kit que combina funcionalidad y un diseño lleno de personalidad para acompañar tu creatividad en cada look.",
+    "benefits": "🖌️ Set completo de 10 brochas esenciales: 6 para rostro y 4 para ojos.\n🪶 Cerdas suaves y resistentes para aplicar y difuminar productos en polvo o crema.\n🌈 Incluye cosmetiquera de plástico tornasol práctica y llamativa para organizarlas.\n✨ Versátil para lograr desde looks naturales hasta maquillajes elaborados.",
+    "howToUse": "Utiliza las 6 brochas de rostro para aplicar y difuminar base, polvo, rubor, contorno e iluminador, y las 4 brochas de ojos para aplicar, difuminar sombras y definir detalles. Guarda tu set en la cosmetiquera tornasol para proteger tus brochas y llevarlas siempre contigo.",
+    "mainImage": "/catalogo-img/Trendy/accesorios/trendy - kit de brochas tornasol - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/accesorios/trendy - kit de brochas tornasol - 1.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - kit de brochas tornasol - 2.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - kit de brochas tornasol - 3.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - kit de brochas tornasol - 4.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - kit de brochas tornasol - 5.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
