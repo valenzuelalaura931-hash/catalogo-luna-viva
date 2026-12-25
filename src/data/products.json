@@ -22933,5 +22933,34 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1902",
+    "sku": "LV-1902",
+    "barcode": "7709540026640",
+    "name": "Kit de suero y brillo tono Sandia",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Kits",
+    "price": 18000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🍉✨ KIT PETITE DE SUERO Y BRILLO SANDÍA – TRENDY 💖💧\n\nDescubre la frescura de este kit brillo + suero de Sandía cuya fórmula ligera y delicada te enamorará, creada para brindar una sensación de hidratación esencial desde el primer uso.\n\nEnriquecido con agua para mantener la piel suave y equilibrada, y vitamina E, un antioxidante que ayuda a proteger y realzar la luminosidad natural del rostro. Su textura suave y de rápida absorción es ideal para quienes inician o complementan su rutina diaria.\n\nIncluye un Lip Oil con delicioso aroma a Sandía, diseñado para aportar un acabado luminoso mientras deja los labios suaves y con un toque irresistible.",
+    "benefits": "🍉 Dúo fresco: Suero facial hidratante + Lip Oil con aroma a Sandía.\n💧 Enriquecido con agua y Vitamina E antioxidante para piel suave y luminosa.\n🪶 Textura ligera de rápida absorción, ideal para uso diario.\n💋 Lip Oil con brillo jugoso que hidrata y suaviza los labios.",
+    "howToUse": "Aplica unas gotas del Suero Facial sobre el rostro limpio y seco con suaves toques hasta su completa absorción. Finaliza aplicando el Brillo / Lip Oil de Sandía directamente sobre los labios.",
+    "mainImage": "/catalogo-img/Trendy/Kits/trendy - kit de suero y brillo sandia - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Kits/trendy - kit de suero y brillo sandia - 1.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit de suero y brillo sandia - 2.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit de suero y brillo sandia - 3.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit de suero y brillo sandia - 4.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "Sandia",
+    "toneImage": "/catalogo-img/Trendy/Kits/trendy - kit de suero y brillo sandia - 1.webp"
   }
 ]
