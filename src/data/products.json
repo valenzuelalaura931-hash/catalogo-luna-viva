@@ -23118,5 +23118,63 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1890",
+    "sku": "LV-1890",
+    "barcode": "7709512492572",
+    "name": "Mini rubor mia tono 01",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 10000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "💖🔑 MINI RUBOR MIA BLUSH – TRENDY ✨\n\n¿Buscas retocar tu maquillaje fuera de casa sin ocupar espacio en tu cosmetiquera? Este rubor cremoso en versión mini resuelve el problema gracias a su formato compacto en forma de corazón tipo llavero, perfecto para colgar en tu bolso o llaves y llevarlo a todas partes.\n\nSu fórmula cremosa se difumina con total facilidad sobre la piel, aportando un lindo toque de color a las mejillas en cualquier momento del día.\n\n• Tono 01: rosado vibrante para un acabado fresco y divertido.\n• Tono 02: nude rojizo para un estilo más natural y cálido.",
+    "benefits": "🔑 Formato mini tipo llavero en forma de corazón para colgar en tu bolso o llaves.\n✨ Fórmula cremosa suave que se difumina con facilidad sin mover tu base.\n🌸 Disponible en Tono 01 (Rosado) y Tono 02 (Nude rojizo).\n👜 Cero espacio en tu cosmetiquera, ideal para retocar fuera de casa.",
+    "howToUse": "Toma una pequeña cantidad directamente con los dedos limpios o una esponjita y difumina suavemente a toquecitos sobre los pómulos para que el calor de tu piel integre la textura cremosa sin mover la base. Guárdalo en un lugar fresco lejos de altas temperaturas.",
+    "mainImage": "/catalogo-img/Trendy/rubores/trendy - mini rubor mia - tono 01 - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/rubores/trendy - mini rubor mia - tono 01 - 1.webp",
+      "/catalogo-img/Trendy/rubores/trendy - mini rubor mia - tono 01 - 2.webp",
+      "/catalogo-img/Trendy/rubores/trendy - mini rubor mia - tono 02 - 1.webp",
+      "/catalogo-img/Trendy/rubores/trendy - mini rubor mia - tono 02 - 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "01",
+    "toneImage": "/catalogo-img/Trendy/rubores/trendy - mini rubor mia - tono 01 - 1.webp"
+  },
+  {
+    "id": "LV-1889",
+    "sku": "LV-1889",
+    "barcode": "7709512492541",
+    "name": "Mini rubor mia tono 02",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 10000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "💖🔑 MINI RUBOR MIA BLUSH – TRENDY ✨\n\n¿Buscas retocar tu maquillaje fuera de casa sin ocupar espacio en tu cosmetiquera? Este rubor cremoso en versión mini resuelve el problema gracias a su formato compacto en forma de corazón tipo llavero, perfecto para colgar en tu bolso o llaves y llevarlo a todas partes.\n\nSu fórmula cremosa se difumina con total facilidad sobre la piel, aportando un lindo toque de color a las mejillas en cualquier momento del día.\n\n• Tono 01: rosado vibrante para un acabado fresco y divertido.\n• Tono 02: nude rojizo para un estilo más natural y cálido.",
+    "benefits": "🔑 Formato mini tipo llavero en forma de corazón para colgar en tu bolso o llaves.\n✨ Fórmula cremosa suave que se difumina con facilidad sin mover tu base.\n🌸 Disponible en Tono 01 (Rosado) y Tono 02 (Nude rojizo).\n👜 Cero espacio en tu cosmetiquera, ideal para retocar fuera de casa.",
+    "howToUse": "Toma una pequeña cantidad directamente con los dedos limpios o una esponjita y difumina suavemente a toquecitos sobre los pómulos para que el calor de tu piel integre la textura cremosa sin mover la base. Guárdalo en un lugar fresco lejos de altas temperaturas.",
+    "mainImage": "/catalogo-img/Trendy/rubores/trendy - mini rubor mia - tono 02 - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/rubores/trendy - mini rubor mia - tono 02 - 1.webp",
+      "/catalogo-img/Trendy/rubores/trendy - mini rubor mia - tono 02 - 2.webp",
+      "/catalogo-img/Trendy/rubores/trendy - mini rubor mia - tono 01 - 1.webp",
+      "/catalogo-img/Trendy/rubores/trendy - mini rubor mia - tono 01 - 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "02",
+    "toneImage": "/catalogo-img/Trendy/rubores/trendy - mini rubor mia - tono 02 - 1.webp"
   }
 ]
