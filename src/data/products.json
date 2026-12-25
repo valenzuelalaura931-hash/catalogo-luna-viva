@@ -22962,5 +22962,61 @@
     "hidden": false,
     "tone": "Sandia",
     "toneImage": "/catalogo-img/Trendy/Kits/trendy - kit de suero y brillo sandia - 1.webp"
+  },
+  {
+    "id": "LV-1903",
+    "sku": "LV-1903",
+    "barcode": "7709593683036",
+    "name": "Contorno en crema Bronzer stamp tono 01",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 18000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "☀️✨ CONTORNO EN CREMA BRONZER STAMP – TRENDY 💖\n\n¡Una nueva versión de stamp, pero esta vez en Bronzer! El Bronzer Stamp es un bronzer líquido/en crema de fácil aplicación, textura ligera y acabado natural que aporta calidez y color a la piel, simulando un bronceado saludable y radiante.\n\nOfrece cobertura media-alta, larga duración y un acabado mate perfecto para el día a día. Hace un complemento ideal con tu rubor en crema o polvo.\n\nTonos disponibles: Tono 01 · Tono 02",
+    "benefits": "☀️ Aporta calidez y color simulando un bronceado natural y saludable.\n✨ Aplicador tipo stamp en esponja práctico para aplicar directo en pómulos y frente.\n🪶 Textura ligera, cobertura media-alta y fácil de difuminar.\n💎 Acabado mate natural de larga duración para uso diario.",
+    "howToUse": "Aplica pequeños toques con el aplicador tipo stamp debajo de los pómulos, en la frente y línea de la mandíbula, y difumina suavemente con brocha o esponja antes de que fije.",
+    "mainImage": "/catalogo-img/Trendy/Contornos/trendy - contorno bronzer stamp - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Contornos/trendy - contorno bronzer stamp - 1.webp",
+      "/catalogo-img/Trendy/Contornos/trendy - contorno bronzer stamp - 2.webp",
+      "/catalogo-img/Trendy/Contornos/trendy - contorno bronzer stamp - swatches.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "01",
+    "toneImage": "/catalogo-img/Trendy/Contornos/trendy - contorno bronzer stamp - 1.webp"
+  },
+  {
+    "id": "LV-1904",
+    "sku": "LV-1904",
+    "barcode": "7709883783705",
+    "name": "Contorno en crema Bronzer stamp tono 02",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 18000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "☀️✨ CONTORNO EN CREMA BRONZER STAMP – TRENDY 💖\n\n¡Una nueva versión de stamp, pero esta vez en Bronzer! El Bronzer Stamp es un bronzer líquido/en crema de fácil aplicación, textura ligera y acabado natural que aporta calidez y color a la piel, simulando un bronceado saludable y radiante.\n\nOfrece cobertura media-alta, larga duración y un acabado mate perfecto para el día a día. Hace un complemento ideal con tu rubor en crema o polvo.\n\nTonos disponibles: Tono 01 · Tono 02",
+    "benefits": "☀️ Aporta calidez y color simulando un bronceado natural y saludable.\n✨ Aplicador tipo stamp en esponja práctico para aplicar directo en pómulos y frente.\n🪶 Textura ligera, cobertura media-alta y fácil de difuminar.\n💎 Acabado mate natural de larga duración para uso diario.",
+    "howToUse": "Aplica pequeños toques con el aplicador tipo stamp debajo de los pómulos, en la frente y línea de la mandíbula, y difumina suavemente con brocha o esponja antes de que fije.",
+    "mainImage": "/catalogo-img/Trendy/Contornos/trendy - contorno bronzer stamp - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Contornos/trendy - contorno bronzer stamp - 1.webp",
+      "/catalogo-img/Trendy/Contornos/trendy - contorno bronzer stamp - 2.webp",
+      "/catalogo-img/Trendy/Contornos/trendy - contorno bronzer stamp - swatches.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "02",
+    "toneImage": "/catalogo-img/Trendy/Contornos/trendy - contorno bronzer stamp - 1.webp"
   }
 ]
