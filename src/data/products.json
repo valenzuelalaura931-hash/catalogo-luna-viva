@@ -23093,5 +23093,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1888",
+    "sku": "LV-1888",
+    "barcode": "7709619004906",
+    "name": "Rubor/Contorno princesas",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 20000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "👑✨ RUBOR Y CONTORNO DISNEY PRINCESAS – TRENDY 💖\n\n¡El dúo perfecto para definir y dar color a tu rostro con toda la magia de Disney Princesas!\n\n• Incluye un contorno en polvo de tono café cálido y acabado mate ideal para perfilar y dar profundidad.\n• Acompañado de un rubor en tono coral rosado suave que aporta frescura y vida a las mejillas.\n• Su textura sedosa y de alta pigmentación se difumina con facilidad sin dejar parches, e incluye espejo para retocar en cualquier lugar.",
+    "benefits": "✨ Dúo 2 en 1 de rostro: contorno mate cálido + rubor coral rosado.\n🪶 Textura sedosa de fácil difuminación y acabado natural.\n🪞 Empaque Disney Princesas con espejo integrado ideal para llevar.",
+    "howToUse": "Aplica el contorno debajo de los pómulos, sien y línea de la mandíbula con una brocha biselada para definir el rostro, y difumina el rubor sobre las mejillas para un efecto fresco y natural.",
+    "mainImage": "/catalogo-img/Trendy/Rostro/trendy - rubor contorno princesas - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Rostro/trendy - rubor contorno princesas - 1.webp",
+      "/catalogo-img/Trendy/Rostro/trendy - rubor contorno princesas - swatches.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
