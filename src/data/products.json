@@ -22905,5 +22905,33 @@
     "hidden": false,
     "tone": "09",
     "toneImage": "/catalogo-img/Trendy/Labios/trendy - labial velvet mate andromeda - tono 09.webp"
+  },
+  {
+    "id": "LV-1901",
+    "sku": "LV-1901",
+    "barcode": "7709858162399",
+    "name": "Kit navideno Fluffy",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Kits",
+    "price": 60000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🐰🎀 KIT NAVIDEÑO FLUFFY – TRENDY ✨🎁\n\n¡Un regalo completo para preparar, sellar y fijar tu look! Completa tu rutina de maquillaje con el Kit Navideño Fluffy Trendy, un set de cuatro esenciales para preparar, sellar y fijar el maquillaje.\n\nIncluye:\n• Primer facial Fluffy (20 ml): ayuda a suavizar la textura de la piel y difuminar visualmente los poros.\n• Polvo compacto dúo (tonos rosado y banana): sella el maquillaje, controla el brillo y logra un acabado uniforme.\n• Fijador de maquillaje Fluffy (80 ml): prolonga la duración del look mientras aporta hidratación y frescura.\n• Borla en forma de corazón: suave y práctica para aplicar y retocar los polvos.\n\nIdeal para regalar o disfrutar esta Navidad.",
+    "benefits": "🎀 Set completo de 4 esenciales: primer + polvo compacto dúo + fijador + borla corazón.\n🍌 Polvo compacto en tonos banana y rosado para iluminar, sellar y controlar el brillo.\n💧 Fijador de 80 ml que prolonga el maquillaje aportando hidratación y frescura.\n🎁 Presentación edición navideña ideal para regalar.",
+    "howToUse": "1. Prepara tu piel aplicando el Primer Fluffy antes de la base.\n2. Sella el rostro con los polvos compactos rosado y banana usando la borla en forma de corazón.\n3. Finaliza rociando el Fijador Fluffy a unos 20 cm de distancia para mayor duración y frescura.",
+    "mainImage": "/catalogo-img/Trendy/Kits/trendy - kit navideno fluffy - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno fluffy - 1.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno fluffy - 2.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno fluffy - 3.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno fluffy - 4.webp",
+      "/catalogo-img/Trendy/Kits/trendy - kit navideno fluffy - 5.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
