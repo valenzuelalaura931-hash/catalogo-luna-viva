@@ -23453,5 +23453,31 @@
     "hidden": false,
     "tone": "06",
     "toneImage": "/catalogo-img/Trendy/Labios/trendy - delineador cake punta gruesa - 1.webp"
+  },
+  {
+    "id": "LV-1898",
+    "sku": "LV-1898",
+    "barcode": "7709427651590",
+    "name": "Paleta de sombras Chocolate",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 14000,
+    "stock": 5,
+    "available": true,
+    "isOut": false,
+    "description": "🍫✨ PALETA DE SOMBRAS CHOCOLATE – TRENDY 💖\n\nLa paleta que le hacía falta a tu cosmetiquera. Los tonos tierra nunca pasan de moda, favorecen a todos los tonos de piel y te permiten crear desde maquillajes suaves para el día hasta looks impactantes y sofisticados.\n\nIncluye 8 sombras esenciales:\n• 4 tonos mate en gama tierra y cafés cálidos.\n• 4 tonos satinados luminosos.\n\nSu pigmentación es construible para lograr un acabado natural o profesional, y su tamaño compacto la hace perfecta para llevar en el bolso y retocar donde estés.",
+    "benefits": "🍫 8 sombras esenciales en tonos tierra: 4 mate + 4 satinados.\n🎨 Pigmentación construible que favorece a todos los tonos de piel.\n✨ Ideal para looks naturales de día o maquillajes sofisticados de noche.\n👜 Diseño práctico y compacto perfecto para llevar en tu bolso.",
+    "howToUse": "Aplica los tonos mate con una brocha difuminadora para dar profundidad en la cuenca y el párpado; finaliza aplicando los tonos satinados con el dedo o brocha plana en el centro del párpado o lagrimal.",
+    "mainImage": "/catalogo-img/Trendy/sombras/trendy - paleta de sombras chocolate - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/sombras/trendy - paleta de sombras chocolate - 1.webp",
+      "/catalogo-img/Trendy/sombras/trendy - paleta de sombras chocolate - 2.webp",
+      "/catalogo-img/Trendy/sombras/trendy - paleta de sombras chocolate - swatches.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
