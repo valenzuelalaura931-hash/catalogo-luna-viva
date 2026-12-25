@@ -23018,5 +23018,30 @@
     "hidden": false,
     "tone": "02",
     "toneImage": "/catalogo-img/Trendy/Contornos/trendy - contorno bronzer stamp - 1.webp"
+  },
+  {
+    "id": "LV-1905",
+    "sku": "LV-1905",
+    "barcode": "7709696564492",
+    "name": "Toallas desmaquillantes pool party",
+    "brand": "Trendy",
+    "category": "Skincare",
+    "subcategory": "Skincare",
+    "price": 16000,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "🌴💦 TOALLAS DESMAQUILLANTES POOL PARTY – TRENDY ✨\n\n¡Limpia, refresca y cuida tu piel en un solo paso!\n\nEstas toallas desmaquillantes ayudan a remover maquillaje, impurezas y exceso de grasa de manera suave y práctica, dejando la piel fresca e hidratada.\n\nSu textura delicada es ideal para usar diariamente y, gracias a su práctico empaque con tapa hermética, podrás llevarlas contigo a cualquier lugar.",
+    "benefits": "🫧 Remueve maquillaje, impurezas y exceso de grasa en un solo paso.\n💧 Deja la piel fresca, limpia e hidratada sin irritar.\n🪶 Textura suave y delicada apta para uso diario.\n🔒 Práctico empaque portátil con tapa para conservar la humedad.",
+    "howToUse": "Saca una toallita y deslízala suavemente por el rostro, ojos y cuello hasta retirar todo el maquillaje e impurezas. Cierra bien la tapa después de cada uso para mantener las toallitas frescas y húmedas.",
+    "mainImage": "/catalogo-img/Trendy/desmaquillantes/trendy - toallas desmaquillantes pool party - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/desmaquillantes/trendy - toallas desmaquillantes pool party - 1.webp",
+      "/catalogo-img/Trendy/desmaquillantes/trendy - toallas desmaquillantes pool party - 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
