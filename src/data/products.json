@@ -23506,5 +23506,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1913",
+    "sku": "LV-1913",
+    "barcode": "7709448690165",
+    "name": "Encrespador oro rosa",
+    "brand": "Trendy",
+    "category": "Accesorios de Maquillaje",
+    "subcategory": "Accesorios de Maquillaje",
+    "price": 16000,
+    "stock": 6,
+    "available": true,
+    "isOut": false,
+    "description": "¡Las pestañas rizadas son un paso fundamental en cualquier rutina de maquillaje! Eleva tu mirada con nuestro encrespador de calidad profesional, diseñado para darle a tus pestañas una curva hermosa, natural y duradera sin maltratarlas. Su lindo acabado viene disponible en color oro rosa. Úsalo siempre antes de aplicar tu pestañina para abrir la mirada al instante. Coloca las pestañas suavemente entre las almohadillas y presiona con cuidado por unos segundos. Riza tus pestañas en dos toques, uno en la base y otro en el medio, para un rizo curvo y abierto.\n\n¡Un súper tip: cuida tu Encrespador Profesional Oro Rosa almacenándolo en un lugar limpio, fresco y libre de contaminación, y evitando guardarlo cerca de fuentes de calor ni de olor para que te rinda al máximo y te dure muchísimo tiempo!",
+    "benefits": "✨ Rizo curvo, natural y duradero sin maltratar tus pestañas.\n🌸 Acabado en color oro rosa con almohadillas suaves de calidad profesional.\n👀 Abre la mirada al instante antes de aplicar tu pestañina.",
+    "howToUse": "Úsalo siempre antes de aplicar tu pestañina. Coloca las pestañas suavemente entre las almohadillas y presiona con cuidado por unos segundos. Riza en dos toques, uno en la base y otro en el medio, para un rizo curvo y abierto. Guárdalo en un lugar limpio, fresco y seco.",
+    "mainImage": "/catalogo-img/Trendy/accesorios/trendy - encrespador oro rosa - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/accesorios/trendy - encrespador oro rosa - 1.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - encrespador oro rosa - 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
