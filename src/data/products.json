@@ -23479,5 +23479,32 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1912",
+    "sku": "LV-1912",
+    "barcode": "7709750257377",
+    "name": "Delineador en plumon doble",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 15000,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "🖤✨ DELINEADOR EN PLUMÓN DOBLE PUNTA – TRENDY 💖\n\n¡Dos puntas, infinitas posibilidades! Este delineador negro de doble punta es perfecto para crear desde los trazos más delicados hasta delineados más definidos e intensos.\n\nCuenta con una punta ultrafina para máxima precisión y una punta mediana ideal para líneas más marcadas y rápidas de aplicar. Su fórmula de larga duración y resistente al agua ayuda a mantener tu delineado impecable durante horas, sin correrse ni perder intensidad. Gracias a su color negro profundo y secado rápido, lograrás una mirada definida y de alto impacto con total facilidad.",
+    "benefits": "🖤 Doble punta: ultrafina de precisión + mediana para trazos marcados.\n💧 Fórmula resistente al agua y de larga duración sin correrse.\n⚡ Negro profundo de secado rápido en una sola pasada.\n✨ Ideal para looks delicados de día o delineados intensos tipo cat-eye.",
+    "howToUse": "Agita suavemente antes de usar. Utiliza la punta ultrafina para trazar detalles delicados o el lagrimal, y la punta mediana para rellenar o lograr un delineado más intenso y definido. Tapa bien ambos extremos después de usar.",
+    "mainImage": "/catalogo-img/Trendy/delineadores/trendy - delineador en plumon doble - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/delineadores/trendy - delineador en plumon doble - 1.webp",
+      "/catalogo-img/Trendy/delineadores/trendy - delineador en plumon doble - 2.webp",
+      "/catalogo-img/Trendy/delineadores/trendy - delineador en plumon doble - swatches.webp",
+      "/catalogo-img/Trendy/delineadores/trendy - delineador en plumon doble - 4.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
