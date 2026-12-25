@@ -23263,5 +23263,33 @@
     "hidden": false,
     "tone": "04",
     "toneImage": "/catalogo-img/Trendy/rubores/trendy - rubor liquido star - tono 04.webp"
+  },
+  {
+    "id": "LV-1894",
+    "sku": "LV-1894",
+    "barcode": "7709708854979",
+    "name": "Kit de brochas basico lila",
+    "brand": "Trendy",
+    "category": "Accesorios de Maquillaje",
+    "subcategory": "Accesorios de Maquillaje",
+    "price": 16000,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "💜✨ KIT DE BROCHAS BÁSICO LILA X3 – TRENDY 🖌️\n\nEste kit reúne 3 brochas esenciales para rostro y ojos, diseñadas con un hermoso mango efecto cristal y cerdas de Nylon premium ultra suaves con tu piel.\n\nIncluye:\n• Brocha tipo kabuki mini: perfecta para aplicar y difuminar base, corrector y productos en crema.\n• Brocha difuminadora angular: ideal para ojos, corrector y contornos precisos.\n• Brocha doble para cejas: punta biselada con fibras súper finitas para trazos prolijos + cepillo spoolie.\n\nEs el set soñado para llevar en tu bolso diario, irte de viaje o retocar tu maquillaje en segundos sin esfuerzo.",
+    "benefits": "🖌️ 3 brochas esenciales para rostro, ojos y cejas en formato práctico.\n🪶 Cerdas de Nylon premium ultra suaves que cuidan tu piel.\n💎 Mango ergonómico efecto cristal en tono lila.\n👜 Compacto y ligero, ideal para tu cosmetiquera, bolso o viaje.",
+    "howToUse": "Usa la kabuki mini para aplicar o retocar base, rubor o corrector en crema; la angular para difuminar sombras o corrector en el contorno de ojos; y la brocha doble para peinar y definir tus cejas.",
+    "mainImage": "/catalogo-img/Trendy/accesorios/trendy - kit de brochas basico lila - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/accesorios/trendy - kit de brochas basico lila - 1.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - kit de brochas basico lila - 2.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - kit de brochas basico lila - 3.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - kit de brochas basico lila - 4.webp",
+      "/catalogo-img/Trendy/accesorios/trendy - kit de brochas basico lila - 5.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
