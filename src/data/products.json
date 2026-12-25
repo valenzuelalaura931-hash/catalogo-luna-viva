@@ -23068,5 +23068,30 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1887",
+    "sku": "LV-1887",
+    "barcode": "7709349076082",
+    "name": "Rubor/Iluminador de princesas",
+    "brand": "Trendy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 20000,
+    "stock": 5,
+    "available": true,
+    "isOut": false,
+    "description": "👑✨ RUBOR E ILUMINADOR DISNEY PRINCESAS – TRENDY 💖\n\n¡El dúo perfecto para darle luminosidad a tu rostro!\n\nEs ideal para las amantes del maquillaje: incluye un rubor en polvo de acabado suave en tono durazno y un iluminador oro rosa con destellos delicados que resaltarán naturalmente tus facciones.\n\nSu textura sedosa se difumina fácilmente, logrando un acabado fresco, radiante y natural. Además incluye espejo integrado, ideal para retoques en cualquier momento.",
+    "benefits": "🍑 Rubor en polvo tono durazno de acabado suave y natural.\n✨ Iluminador oro rosa con destellos delicados para un glow radiante.\n🪶 Textura sedosa que se integra y difumina con facilidad.\n🪞 Empaque Disney Princesas con espejo incluido, ideal para llevar.",
+    "howToUse": "Aplica el rubor durazno en las manzanas de las mejillas difuminando hacia las sienes, y aplica el iluminador oro rosa en la parte alta de los pómulos, arco de la ceja y punta de la nariz.",
+    "mainImage": "/catalogo-img/Trendy/Rostro/trendy - rubor iluminador princesas - 1.webp",
+    "images": [
+      "/catalogo-img/Trendy/Rostro/trendy - rubor iluminador princesas - 1.webp",
+      "/catalogo-img/Trendy/Rostro/trendy - rubor iluminador princesas - swatches.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
