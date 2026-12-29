@@ -23993,5 +23993,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1929",
+    "sku": "LV-1929",
+    "barcode": "610985566226",
+    "name": "Splash x215ml Marshmallow",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 29900,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "🍡 MARSH MALLOW – SPLASH CORPORAL (215 ml) 💖✨\n\nDisfruta una fragancia dulce, suave y envolvente con Marsh Mallow, un splash corporal diseñado para perfumar y refrescar tu piel con un delicioso aroma inspirado en el masmelo. 🍬✨\n\nSu presentación viene acompañada de hermosos destellos ✨ que le dan un toque mágico y coqueto. Su fórmula ligera es ideal para usar después del baño o en cualquier momento del día, dejando una sensación fresca y una estela irresistible. 💦🌸\n\nAROMA: Marsh Mallow / Masmelo 🍡\nCONTENIDO: 215 ml / 7.27 fl oz\nTIPO DE PRODUCTO: Splash corporal (Body Splash)",
+    "benefits": "🍡 Delicioso aroma dulce y envolvente a masmelo.\n✨ Hermosos destellos que iluminan tu piel.\n💦 Refresca, perfuma y te llena de buena vibra.\n🛁 Ideal para usar después del baño o reaplicar durante el día.",
+    "howToUse": "Agita suavemente antes de usar para distribuir los destellos y aplica sobre cuerpo y cabello a unos 15 cm de distancia después del baño o cuando quieras refrescar tu aroma.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - splash x215ml marshmallow - 1.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - splash x215ml marshmallow - 1.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
