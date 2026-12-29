@@ -290,21 +290,23 @@ export function NewArrivalsSection() {
           color: var(--text-secondary);
         }
         .new-arrival-name {
-          font-family: var(--font-heading);
-          font-size: var(--text-lg);
+          font-family: var(--font-body);
+          font-size: 14px;
           font-weight: 600;
           color: var(--text-primary);
           margin: 0;
-          line-height: 1.3;
-          min-height: 46px;
+          line-height: 1.35;
+          letter-spacing: -0.01em;
+          min-height: 38px;
           display: -webkit-box;
           -webkit-line-clamp: 2;
           -webkit-box-orient: vertical;
           overflow: hidden;
         }
         .new-arrival-price {
-          font-size: var(--text-lg);
-          font-weight: 600;
+          font-family: var(--font-body);
+          font-size: 15.5px;
+          font-weight: 700;
           color: var(--text-primary);
           margin: 2px 0 6px;
         }
@@ -409,11 +411,11 @@ export function NewArrivalsSection() {
             padding: 9px 8px 11px;
           }
           .new-arrival-name {
-            font-size: 14.5px;
-            min-height: 38px;
+            font-size: 12.5px;
+            min-height: 34px;
           }
           .new-arrival-price {
-            font-size: 14.5px;
+            font-size: 14px;
           }
           .new-arrival-btn {
             padding: 7px 8px;
