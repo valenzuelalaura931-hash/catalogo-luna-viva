@@ -493,7 +493,7 @@ export function ProductPage() {
             </p>
 
             <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: 'var(--space-6)', flexWrap: 'wrap' }}>
-              <span style={{ fontSize: 'var(--text-3xl)', fontWeight: '700', color: product.stock <= 0 ? 'var(--text-secondary)' : 'var(--text-primary)', textDecoration: product.stock <= 0 ? 'line-through' : 'none' }}>
+              <span style={{ fontSize: 'var(--text-3xl)', fontWeight: '600', color: product.stock <= 0 ? 'var(--text-secondary)' : 'var(--text-primary)', textDecoration: product.stock <= 0 ? 'line-through' : 'none' }}>
                 {product.price ? `$ ${product.price.toLocaleString('es-CO')}` : '[PRECIO POR DEFINIR]'}
               </span>
               {product.stock <= 0 ? (
