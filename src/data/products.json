@@ -24017,5 +24017,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1931",
+    "sku": "LV-1931",
+    "barcode": "677144890172",
+    "name": "Perfume capilar bear mist",
+    "brand": "Purpure",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 27000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🐻🍪 BEAR MIST – PERFUME CAPILAR EN LLAVERO (23 ml) – PURPURE 💖✨\n\nLleva contigo nuestro adorable Splash Llavero Bear Mist con un delicioso e irresistible aroma a galleta recién horneada 🍪🤎, perfecto para perfumar tu cuerpo y cabello en cualquier momento dejando una estela dulce y encantadora. 💕✨\n\nSu práctico tamaño mini lo convierte en el accesorio perfecto para llevar en tus llaves, bolso o cartera. 👜✨\n\nY lo más lindo… 💫 su fórmula para cabello suave y aroma intenso viene cargada de delicados destellos dorados ✨ que iluminan tu piel y tu melena con un brillo mágico y dulce. 🧁🐻💖",
+    "benefits": "🍪 Irresistible aroma dulce a galleta recién horneada de larga duración.\n✨ Con delicados destellos dorados que iluminan el cabello y la piel.\n🔑 Práctico estuche en silicona tipo llavero (23 ml) ideal para llevar en bolso o llaves.\n💆‍♀️ Deja el cabello suave y perfumado al instante.",
+    "howToUse": "Agita suavemente antes de aplicar para activar los destellos dorados y rocía sobre tu cabello (o piel) a unos 15 cm de distancia cada vez que quieras refrescar su aroma.",
+    "mainImage": "/catalogo-img/Purpure/capilar/purpure - perfume capilar bear mist - 1.webp",
+    "images": [
+      "/catalogo-img/Purpure/capilar/purpure - perfume capilar bear mist - 1.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
