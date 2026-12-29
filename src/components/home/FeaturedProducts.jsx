@@ -70,12 +70,11 @@ export function FeaturedProducts() {
       <div className="container">
         <div style={{ textAlign: 'center', marginBottom: 'var(--space-10)' }}>
           <h2 style={{
-            fontFamily: 'var(--font-body)',
-            fontSize: 'clamp(1.5rem, 3vw, 2.05rem)',
-            fontWeight: 700,
-            letterSpacing: '0.07em',
-            textTransform: 'uppercase',
-            color: 'var(--text-primary)',
+            fontFamily: "'Playfair Display', var(--font-heading)",
+            fontSize: 'clamp(1.75rem, 3.6vw, 2.35rem)',
+            fontWeight: 600,
+            letterSpacing: '0.01em',
+            color: '#4E0F24',
             marginBottom: '6px'
           }}>Favoritos de Luna</h2>
           <p style={{ color: 'var(--text-secondary)' }}>Los productos más amados por nuestra comunidad</p>

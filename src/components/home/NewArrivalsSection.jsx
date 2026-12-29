@@ -197,13 +197,12 @@ export function NewArrivalsSection() {
           margin-bottom: var(--space-6);
         }
         .new-arrivals-title {
-          font-family: var(--font-body);
-          font-size: clamp(1.45rem, 2.8vw, 1.9rem);
-          color: #d66898;
-          text-transform: uppercase;
-          letter-spacing: 0.09em;
+          font-family: 'Playfair Display', var(--font-heading);
+          font-size: clamp(1.75rem, 3.6vw, 2.35rem);
+          color: #4E0F24;
+          letter-spacing: 0.01em;
           margin: 0 0 6px 0;
-          font-weight: 700;
+          font-weight: 600;
         }
         .new-arrivals-subtitle {
           font-size: var(--text-sm);
@@ -393,7 +392,7 @@ export function NewArrivalsSection() {
             padding: var(--space-6) 0 var(--space-8);
           }
           .new-arrivals-title {
-            font-size: 20px;
+            font-size: 1.6rem;
           }
           .new-arrivals-nav-btn {
             display: none;
