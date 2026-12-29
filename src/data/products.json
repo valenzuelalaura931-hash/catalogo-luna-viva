@@ -23801,5 +23801,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1921",
+    "sku": "LV-1921",
+    "barcode": "610985566707",
+    "name": "Exfoliante x350gr Coco Paradise",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 29000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "COCO PARADISE – EXFOLIANTE CORPORAL 🥥🌴✨\n\n¡Disfruta de una experiencia tropical mientras cuidas tu piel! Coco Paradise es un exfoliante corporal que ayuda a eliminar las células muertas e impurezas acumuladas en la superficie de la piel, favoreciendo una textura más suave, tersa y renovada. Su presentación de textura granulada permite realizar una exfoliación que deja una agradable sensación de limpieza y frescura, acompañada de una esencia inspirada en el delicioso aroma del coco. 🥥💛\n\nPRODUCTO: Exfoliante corporal\nAROMA: Coco\nCONTENIDO: 350 g",
+    "benefits": "🥥 Aroma tropical irresistible inspirado en el coco.\n✨ Ayuda a remover células muertas e impurezas de la piel.\n🧖‍♀️ Favorece una piel más suave, tersa y renovada.\n🌴 Ideal para complementar tu rutina de cuidado corporal.",
+    "howToUse": "Aplica sobre la piel húmeda durante la ducha y masajea suavemente con movimientos circulares, haciendo énfasis en zonas secas como codos, rodillas y talones. Enjuaga con abundante agua.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - exfoliante x350gr coco paradise - 1.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - exfoliante x350gr coco paradise - 1.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
