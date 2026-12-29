@@ -23612,5 +23612,29 @@
     "hidden": false,
     "tone": "02",
     "toneImage": "/catalogo-img/Bloomshell/sombras/bloomshell - paleta de sombras luxury - 02 - 1.jpg"
+  },
+  {
+    "id": "LV-1947",
+    "sku": "LV-1947",
+    "barcode": "7709609086134",
+    "name": "Mini mascarilla capilar de cebolla y peptidos",
+    "brand": "Milagros",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 19000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "🧅✨ MINI MASCARILLA CAPILAR DE CEBOLLA Y PÉPTIDOS (100 ml) – MILAGROS 💖\n\n¿Tu cabello se siente áspero, con frizz y sin vida después de procesos químicos?\n\nEsta Mascarilla Capilar Reparadora con cebolla roja y péptidos de avena repara profundamente la fibra capilar, sella las cutículas y reduce el frizz. Hidrata intensamente, devuelve suavidad, brillo y manejabilidad, fortalece el cabello y ayuda a estimular un crecimiento más saludable desde la primera aplicación.\n\nIdeal para: cabellos dañados por procesos químicos, decoloraciones, tintes o alisados.",
+    "benefits": "🧅 Con extracto de cebolla roja y péptidos de avena que fortalecen y revitalizan la fibra capilar.\n✨ Sella cutículas, reduce notablemente el frizz y devuelve suavidad y brillo.\n💧 Hidratación intensiva para cabellos decolorados, tinturados o maltratados.\n👜 Presentación práctica de 100 ml ideal para probar o llevar de viaje.",
+    "howToUse": "Después de lavar el cabello con shampoo, aplica la mascarilla de medios a puntas sobre el cabello húmedo, deja actuar de 10 a 15 minutos y enjuaga con abundante agua.",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - mini mascarilla capilar de cebolla y peptidos - 1.webp",
+    "images": [
+      "/catalogo-img/Milagros/capilar/milagros - mini mascarilla capilar de cebolla y peptidos - 1.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
