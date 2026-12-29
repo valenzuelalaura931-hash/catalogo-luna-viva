@@ -24705,5 +24705,30 @@
     "hidden": false,
     "tone": "08",
     "toneImage": "/catalogo-img/Trendy/Labios/trendy - lip gloss forever - productos.webp"
+  },
+  {
+    "id": "LV-1949",
+    "sku": "LV-1949",
+    "barcode": "2612800113",
+    "name": "Libro de 640 pestañas punto a punto 4 tamaños 10d, 20d, 30d y 40d",
+    "brand": "Pestañas",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 38000,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "Libro completo de 640 pestañas punto a punto con 4 estilos y grosores en un solo estuche (10D, 20D, 30D y 40D) y longitudes graduadas de 9 mm a 16 mm, ideal para crear desde un efecto natural y sutil hasta una mirada con volumen tupido y acabado de salón desde casa.\n\nIncluye todo lo necesario para tu aplicación:\n• 640 grupos de pestañas punto a punto (10D, 20D, 30D y 40D)\n• Pegante y sellante 2 en 1 a prueba de agua (Bond & Seal)\n• Pinza aplicadora curva de precisión\n• 2 cepillos spoolie para peinar y acomodar",
+    "benefits": "• 640 pestañas punto a punto en 4 grosores combinables (10D, 20D, 30D y 40D) y largos de 9 mm a 16 mm\n• Versatilidad total: logra desde un look diario natural (10D–20D) hasta volumen glamuroso (30D–40D)\n• Kit todo en uno con Bond & Seal resistente al agua, pinza curva y 2 cepillos spoolie\n• Práctico estuche tipo libro que mantiene cada tamaño ordenado y protegido",
+    "howToUse": "1. Peina tus pestañas naturales con el cepillo spoolie y aplica una fina capa de Bond en la base.\n2. Retira suavemente cada grupito por la base con la pinza curva y colócalo debajo de tus pestañas naturales según el diseño deseado (largos cortos hacia el lagrimal y más largos hacia el exterior).\n3. Aplica el Seal (sellante) para fijar, eliminar cualquier residuo pegajoso y prolongar la duración.",
+    "mainImage": "/catalogo-img/Pestanas/ojos/pestanas - libro 640 10d 20d 30d y 40d - kit completo.webp",
+    "images": [
+      "/catalogo-img/Pestanas/ojos/pestanas - libro 640 10d 20d 30d y 40d - kit completo.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-29",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
