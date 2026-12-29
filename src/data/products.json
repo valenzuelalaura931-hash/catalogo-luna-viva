@@ -23723,5 +23723,59 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1939",
+    "sku": "LV-1939",
+    "barcode": "6973327780839",
+    "name": "Brillo de labios mija linda tono Guayabita",
+    "brand": "Otros",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 11500,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "💋✨ BRILLO DE LABIOS MIJA LINDA 💖\n\nPorque toda mija linda merece unos labios que brillen. El brillo para labios Mija Linda llena tu sonrisa de luz y destellos llenos de sabor colombiano. Lúcelo solo o sobre tu labial favorito y deja que tus labios se roben las miradas.\n\n💄 Elige tu tono:\n🌸 Coloraito: rosado luminoso y dulce, para un look fresco y coqueto.\n🍑 Guayabita: un tono intenso y jugoso que se hace notar.",
+    "benefits": "✨ Llena tus labios de luz, brillo y destellos irresistibles.\n💄 Úsalo solo para un efecto fresco y jugoso o sobre tu labial favorito.\n🌸 Textura cómoda ideal para el uso diario.",
+    "howToUse": "Aplica directamente sobre los labios limpios con el aplicador para un brillo luminoso y natural, o encima de tu labial favorito para dar volumen y destellos.",
+    "mainImage": "/catalogo-img/Otros/labios/otros - brillo de labios mija linda - guayabita - 1.avif",
+    "images": [
+      "/catalogo-img/Otros/labios/otros - brillo de labios mija linda - guayabita - 1.avif",
+      "/catalogo-img/Otros/labios/otros - brillo de labios mija linda - guayabita - 2.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "Guayabita",
+    "toneImage": "/catalogo-img/Otros/labios/otros - brillo de labios mija linda - guayabita - 1.avif"
+  },
+  {
+    "id": "LV-1940",
+    "sku": "LV-1940",
+    "barcode": "6973327780839",
+    "name": "Brillo de labios mija linda tono Coloraito",
+    "brand": "Otros",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 11500,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "💋✨ BRILLO DE LABIOS MIJA LINDA 💖\n\nPorque toda mija linda merece unos labios que brillen. El brillo para labios Mija Linda llena tu sonrisa de luz y destellos llenos de sabor colombiano. Lúcelo solo o sobre tu labial favorito y deja que tus labios se roben las miradas.\n\n💄 Elige tu tono:\n🌸 Coloraito: rosado luminoso y dulce, para un look fresco y coqueto.\n🍑 Guayabita: un tono intenso y jugoso que se hace notar.",
+    "benefits": "✨ Llena tus labios de luz, brillo y destellos irresistibles.\n💄 Úsalo solo para un efecto fresco y jugoso o sobre tu labial favorito.\n🌸 Textura cómoda ideal para el uso diario.",
+    "howToUse": "Aplica directamente sobre los labios limpios con el aplicador para un brillo luminoso y natural, o encima de tu labial favorito para dar volumen y destellos.",
+    "mainImage": "/catalogo-img/Otros/labios/otros - brillo de labios mija linda - coloraito - 1.avif",
+    "images": [
+      "/catalogo-img/Otros/labios/otros - brillo de labios mija linda - coloraito - 1.avif",
+      "/catalogo-img/Otros/labios/otros - brillo de labios mija linda - coloraito - 2.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "Coloraito",
+    "toneImage": "/catalogo-img/Otros/labios/otros - brillo de labios mija linda - coloraito - 1.avif"
   }
 ]
