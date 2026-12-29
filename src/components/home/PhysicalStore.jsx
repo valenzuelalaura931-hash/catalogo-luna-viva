@@ -78,7 +78,7 @@ export function PhysicalStore() {
                 <div>
                   <h4 style={{ margin: 0, fontSize: 'var(--text-base)' }}>Horario</h4>
                   <p style={{ margin: 0, color: 'var(--text-secondary)' }}>Lunes a Sabado: 10:00 a.m. a 8:00 p.m.</p>
-                  <p style={{ margin: 0, color: 'var(--text-secondary)' }}>Domingos: 2:00 p.m. a 8:00 p.m.</p>
+                  <p style={{ margin: 0, color: 'var(--text-secondary)' }}>Domingos: 3:00 p.m. a 7:00 p.m.</p>
                 </div>
               </li>
             </ul>
