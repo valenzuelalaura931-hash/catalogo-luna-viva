@@ -23585,5 +23585,32 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1934",
+    "sku": "LV-1934",
+    "barcode": "6974482526157",
+    "name": "Paleta de sombras Luxury tono 02",
+    "brand": "Bloomshell",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 48000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "✨🎨 PALETA DE SOMBRAS Y RUBORES LUXURY – BLOOMSHELL 💖\n\nPaleta de sombras y rubores Luxury de Bloomshell, perfecta para lograr un look completo en un solo estuche. Incluye rubor en crema, rubor luminoso y rubor mate; además, 12 tonos de sombras entre mates, satinados y glitter.",
+    "benefits": "🎨 12 tonos de sombras versátiles (mates, satinados y destellos).\n🌸 Incluye 3 rubores en diferentes texturas: en crema, luminoso y mate.\n🪞 Estuche práctico con espejo integrado para llevar a todas partes.",
+    "howToUse": "Aplica las sombras mate para dar profundidad y transición, y los tonos satinados o glitter en el párpado móvil. Usa el rubor en crema para un acabado fresco y sella o ilumina las mejillas con el rubor mate y el rubor luminoso.",
+    "mainImage": "/catalogo-img/Bloomshell/sombras/bloomshell - paleta de sombras luxury - 02 - 1.jpg",
+    "images": [
+      "/catalogo-img/Bloomshell/sombras/bloomshell - paleta de sombras luxury - 02 - 1.jpg",
+      "/catalogo-img/Bloomshell/sombras/bloomshell - paleta de sombras luxury - 02 - 2.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "02",
+    "toneImage": "/catalogo-img/Bloomshell/sombras/bloomshell - paleta de sombras luxury - 02 - 1.jpg"
   }
 ]
