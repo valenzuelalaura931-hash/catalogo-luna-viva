@@ -24730,5 +24730,30 @@
     "addedAt": "2026-12-29",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1950",
+    "sku": "LV-1950",
+    "barcode": "27300112",
+    "name": "Libro de 640 pestañas punto a punto 4 tamaños 30d, 40d, 60d y 80d",
+    "brand": "Pestañas",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 38000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "Libro completo de 640 pestañas punto a punto con 4 estilos de mayor densidad y volumen (30D, 40D, 60D y 80D) en longitudes graduadas de 9 mm a 16 mm, ideal para lograr una mirada tupida, glamurosa y de alto impacto con acabado profesional desde casa.\n\nIncluye todo lo necesario para tu aplicación:\n• 640 grupos de pestañas punto a punto (30D, 40D, 60D y 80D)\n• Pegante y sellante 2 en 1 a prueba de agua (Bond & Seal)\n• Pinza aplicadora curva de precisión\n• 2 cepillos spoolie para peinar y acomodar",
+    "benefits": "• 640 pestañas punto a punto de alto volumen (30D, 40D, 60D y 80D) en largos de 9 mm a 16 mm\n• Efecto tupido, dramático y elegante para miradas definidas de día o de noche\n• Kit todo en uno con Bond & Seal resistente al agua, pinza curva y 2 cepillos spoolie\n• Práctico estuche tipo libro que mantiene cada tamaño ordenado y protegido",
+    "howToUse": "1. Peina tus pestañas naturales con el cepillo spoolie y aplica una fina capa de Bond en la base.\n2. Retira suavemente cada grupito por la base con la pinza curva y colócalo debajo de tus pestañas naturales combinando los largos deseados.\n3. Aplica el Seal (sellante) para fijar, sellar el pegante y prolongar la duración.",
+    "mainImage": "/catalogo-img/Pestanas/ojos/pestanas - libro 640 30d 40d 60d y 80d - kit completo.webp",
+    "images": [
+      "/catalogo-img/Pestanas/ojos/pestanas - libro 640 30d 40d 60d y 80d - kit completo.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-29",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
