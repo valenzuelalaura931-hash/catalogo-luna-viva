@@ -69,7 +69,15 @@ export function FeaturedProducts() {
     <section style={{ padding: 'var(--space-16) 0', backgroundColor: 'var(--rosa-suave)' }}>
       <div className="container">
         <div style={{ textAlign: 'center', marginBottom: 'var(--space-10)' }}>
-          <h2 style={{ fontSize: 'var(--text-4xl)', color: 'var(--text-primary)' }}>Favoritos de Luna</h2>
+          <h2 style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: 'clamp(1.5rem, 3vw, 2.05rem)',
+            fontWeight: 700,
+            letterSpacing: '0.07em',
+            textTransform: 'uppercase',
+            color: 'var(--text-primary)',
+            marginBottom: '6px'
+          }}>Favoritos de Luna</h2>
           <p style={{ color: 'var(--text-secondary)' }}>Los productos más amados por nuestra comunidad</p>
         </div>
 

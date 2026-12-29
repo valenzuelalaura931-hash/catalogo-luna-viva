@@ -197,12 +197,12 @@ export function NewArrivalsSection() {
           margin-bottom: var(--space-6);
         }
         .new-arrivals-title {
-          font-family: var(--font-heading);
-          font-size: var(--text-3xl);
+          font-family: var(--font-body);
+          font-size: clamp(1.45rem, 2.8vw, 1.9rem);
           color: #d66898;
           text-transform: uppercase;
-          letter-spacing: 0.08em;
-          margin: 0 0 4px 0;
+          letter-spacing: 0.09em;
+          margin: 0 0 6px 0;
           font-weight: 700;
         }
         .new-arrivals-subtitle {
@@ -290,23 +290,21 @@ export function NewArrivalsSection() {
           color: var(--text-secondary);
         }
         .new-arrival-name {
-          font-family: var(--font-body);
-          font-size: 14px;
+          font-family: var(--font-heading);
+          font-size: var(--text-lg);
           font-weight: 600;
           color: var(--text-primary);
           margin: 0;
-          line-height: 1.35;
-          letter-spacing: -0.01em;
-          min-height: 38px;
+          line-height: 1.3;
+          min-height: 44px;
           display: -webkit-box;
           -webkit-line-clamp: 2;
           -webkit-box-orient: vertical;
           overflow: hidden;
         }
         .new-arrival-price {
-          font-family: var(--font-body);
-          font-size: 15.5px;
-          font-weight: 700;
+          font-size: var(--text-lg);
+          font-weight: 600;
           color: var(--text-primary);
           margin: 2px 0 6px;
         }
@@ -395,7 +393,7 @@ export function NewArrivalsSection() {
             padding: var(--space-6) 0 var(--space-8);
           }
           .new-arrivals-title {
-            font-size: 23px;
+            font-size: 20px;
           }
           .new-arrivals-nav-btn {
             display: none;
@@ -411,11 +409,11 @@ export function NewArrivalsSection() {
             padding: 9px 8px 11px;
           }
           .new-arrival-name {
-            font-size: 12.5px;
-            min-height: 34px;
+            font-size: 14.5px;
+            min-height: 38px;
           }
           .new-arrival-price {
-            font-size: 14px;
+            font-size: 14.5px;
           }
           .new-arrival-btn {
             padding: 7px 8px;
