@@ -23559,5 +23559,31 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1935",
+    "sku": "LV-1935",
+    "barcode": "659525555368",
+    "name": "Paleta 1st scene x12 tonos",
+    "brand": "Atenea",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 60000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "✨🎨 PALETA DE SOMBRAS 1ST SCENE FIRST X12 TONOS – ATENEA 💖\n\nLa paleta de sombras FIRST hace parte de la línea 1st Scene; contiene 12 tonos tierra esenciales, entre los que encontrarás 6 tonos satinados que también puedes usar como iluminadores y 6 tonos mate de textura suave y fácil difuminado.",
+    "benefits": "🎨 12 tonos tierra versátiles: 6 mates + 6 satinados.\n✨ Los 6 tonos satinados también funcionan como iluminadores para rostro y ojos.\n🖌️ Textura suave y pigmentación ideal para looks de día o de noche.",
+    "howToUse": "Aplica los tonos mate con una brocha difuminadora para dar profundidad y transición en el párpado. Usa los tonos satinados en el párpado móvil, lagrimal o como iluminador en pómulos y arco de la ceja.",
+    "mainImage": "/catalogo-img/atenea/sombras/atenea - paleta 1st scene x12 tonos - 1.avif",
+    "images": [
+      "/catalogo-img/atenea/sombras/atenea - paleta 1st scene x12 tonos - 1.avif",
+      "/catalogo-img/atenea/sombras/atenea - paleta 1st scene x12 tonos - 2.avif",
+      "/catalogo-img/atenea/sombras/atenea - paleta 1st scene x12 tonos - 3.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
