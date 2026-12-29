@@ -23777,5 +23777,29 @@
     "hidden": false,
     "tone": "Coloraito",
     "toneImage": "/catalogo-img/Otros/labios/otros - brillo de labios mija linda - coloraito - 1.avif"
+  },
+  {
+    "id": "LV-1920",
+    "sku": "LV-1920",
+    "barcode": "7708228097446",
+    "name": "Mini mantequilla x50gr candy bum",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 12500,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "MINI CANDY BUM – MANTEQUILLA CORPORAL 🍬💕\n\nHidratación intensiva en tamaño mini. Mini Mantequilla Candy Bum es una crema nutritiva que aporta a tu piel frescura natural y un brillo delicado, con un delicioso aroma a bombón.\n\nEs libre de parabenos y libre de silicona, y su tamaño es perfecto para llevar contigo. 👜\n\nAROMA: Candy Bum / Bombón\nCONTENIDO: 50 g",
+    "benefits": "💧 Se absorbe fácil y rápido, sin sensación grasosa.\n🧴 Ayuda a mantener la piel humectada y suave.\n✨ Deja un brillo delicado en la piel.\n💕 Perfecta para usar después de la depilación.\n🌿 Fórmula libre de parabenos y libre de silicona.",
+    "howToUse": "Aplica una cantidad adecuada sobre la piel limpia y seca, especialmente en brazos, piernas y cuerpo, masajeando suavemente hasta su completa absorción. Ideal para usar después de la ducha o la depilación.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - mini mantequilla x50gr candy bum - 1.webp",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - mini mantequilla x50gr candy bum - 1.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
