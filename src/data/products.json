@@ -23897,5 +23897,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1925",
+    "sku": "LV-1925",
+    "barcode": "610985562693",
+    "name": "Perfume Boss Babe",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 48000,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "BOSS BABE – EAU DE PARFUM ✨💖\n\nDescubre Boss Babe, el Eau de Parfum de Purpure by Angie Bedoya con su destello rosa. Una fragancia para la mujer segura, poderosa y auténtica, que brilla con luz propia. 💫\n\nSu elegante frasco con tapa en forma de esfera y su linda caja lo convierten en el detalle perfecto para ti o para regalar. 🎁✨\n\nNotas olfativas (Familia ámbar gourmand · Concentración 15%):\n• Notas de salida: bergamota, canela y nuez moscada.\n• Notas de corazón: dátiles, praliné, nardos y mahonial.\n• Notas de fondo: vainilla, haba tonka, benjuí, mirra, madera de ámbar y akigalawood.\n\nLÍNEA: Destello Rosa · CONTENIDO: 50 ml / 1.69 fl oz",
+    "benefits": "💖 Destello rosa dulce, especiado, cálido, avainillado y amaderado.\n✨ Concentración Eau de Parfum (15% de fragancia) ideal para ocasiones especiales y uso diario.\n👜 Presentación de 50 ml práctica y sofisticada.\n🎁 Viene en caja elegante, lista para regalar.",
+    "howToUse": "Aplica a unos 15 cm sobre piel limpia en cuello, muñecas y detrás de las orejas para disfrutar su aroma gourmand intenso y sofisticado.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - perfume boss babe - 1.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - perfume boss babe - 1.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
