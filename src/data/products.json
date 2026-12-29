@@ -24041,5 +24041,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1932",
+    "sku": "LV-1932",
+    "barcode": "677144266601",
+    "name": "Mantequilla mini x50gr Caramel crush",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 13500,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "MINI CARAMEL CRUSH – MANTEQUILLA CORPORAL (50 g) 🍭✨\n\nHidratación intensiva en tamaño mini. Mini Mantequilla Caramel Crush es una crema nutritiva que aporta a tu piel frescura natural y un brillo delicado, con un irresistible aroma a caramelo.\n\nSu tamaño es perfecto para llevar contigo a todas partes. 👜\n\nAROMA: Caramel Crush / Caramelo\nCONTENIDO: 50 g",
+    "benefits": "💧 Se absorbe fácil y rápido, sin sensación grasosa.\n🧴 Ayuda a mantener la piel humectada y suave.\n✨ Sus destellos iluminan tu piel con un brillo sutil y hermoso.\n💕 Perfecta para usar después de la depilación.",
+    "howToUse": "Aplica una cantidad adecuada sobre la piel limpia y seca después de la ducha o la depilación, masajeando suavemente hasta su absorción.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - mantequilla mini x50gr caramel crush - 1.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - mantequilla mini x50gr caramel crush - 1.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
