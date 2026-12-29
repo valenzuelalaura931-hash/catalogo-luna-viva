@@ -237,10 +237,34 @@ export function ProductPage() {
   const isToneType = productVariantsInfo?.isTone !== false;
   const toneLabel = isToneType ? 'Tono' : 'Variante';
   const toneSuffix = currentToneName ? ` (${toneLabel}: ${currentToneName})` : '';
-  const qtySuffix = selectedQty > 1 ? ` x${selectedQty}` : '';
-  const waMessage = product.stock <= 0
-    ? encodeURIComponent(`¡Hola Luna Viva! Me gustaría consultar cuándo vuelve a estar disponible: ${cleanBaseTitle}${toneSuffix} (SKU: ${product.sku})`)
-    : encodeURIComponent(`¡Hola Luna Viva! Me gustaría comprar el producto: ${cleanBaseTitle}${toneSuffix}${qtySuffix} (SKU: ${product.sku})`);
+  const productUrl = `https://catalogo-luna-viva.vercel.app/product/${encodeURIComponent(product.id)}`;
+  const cleanDescRaw = String(displayDescription || '').replace(/\s+/g, ' ').trim();
+  const shortRefDesc = cleanDescRaw.length > 180
+    ? `${cleanDescRaw.slice(0, 177).trim()}...`
+    : cleanDescRaw;
+  const priceNum = Number(product.price) || 0;
+  const priceText = priceNum > 0 ? `$${priceNum.toLocaleString('es-CO')}` : '';
+
+  const waLines = product.stock <= 0
+    ? [
+        `¡Hola Luna Viva! Me gustaría consultar cuándo vuelve a estar disponible:`,
+        `• *Producto:* ${cleanBaseTitle}${toneSuffix}`,
+        product.brand ? `• *Marca:* ${product.brand}` : '',
+        `• *SKU:* ${product.sku || product.id}`,
+        shortRefDesc ? `• *Referencia:* ${shortRefDesc}` : '',
+        productUrl
+      ]
+    : [
+        `¡Hola Luna Viva! Me gustaría comprar este producto:`,
+        `• *Producto:* ${cleanBaseTitle}${toneSuffix}`,
+        product.brand ? `• *Marca:* ${product.brand}` : '',
+        selectedQty > 1 ? `• *Cantidad:* ${selectedQty}` : '',
+        priceText ? `• *Precio:* ${priceText}` : '',
+        `• *SKU:* ${product.sku || product.id}`,
+        shortRefDesc ? `• *Referencia:* ${shortRefDesc}` : '',
+        productUrl
+      ];
+  const waMessage = encodeURIComponent(waLines.filter(Boolean).join('\n'));
 
   return (
     <div style={{ backgroundColor: 'var(--bg-primary)', minHeight: '100vh', padding: 'var(--space-10) 0' }}>
