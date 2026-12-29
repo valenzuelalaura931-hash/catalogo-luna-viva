@@ -23873,5 +23873,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1924",
+    "sku": "LV-1924",
+    "barcode": "610985566240",
+    "name": "Mantequilla x250ml Marshmallow",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 30000,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "MARSH MALLOW – MANTEQUILLA CORPORAL (250 ml) 🍡💖\n\nHidratación intensiva para tu piel. Mantequilla Corporal Marsh Mallow es una crema nutritiva que aporta a tu piel suavidad y una sensación aterciopelada, con un aroma dulce y envolvente a masmelo que te encantará al instante. ✨\n\nSu textura cremosa se desliza fácilmente y su aroma te acompaña durante el día. 🛁\n\nAROMA: Marsh Mallow / Masmelo\nTIPO DE PRODUCTO: Crema humectante corporal (Body Butter)",
+    "benefits": "💧 Se absorbe fácil y rápido, sin sensación grasosa.\n🧴 Ayuda a mantener la piel humectada, suave y aterciopelada.\n🍬 Delicioso aroma dulce a masmelo que deja un rastro irresistible.\n💕 Perfecta para usar después del baño o de la depilación.",
+    "howToUse": "Aplica sobre la piel limpia y seca después del baño o de la depilación, masajeando suavemente en brazos, piernas y cuerpo hasta su total absorción.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - mantequilla x250ml marshmallow - 1.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - mantequilla x250ml marshmallow - 1.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
