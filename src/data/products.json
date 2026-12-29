@@ -23825,5 +23825,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1922",
+    "sku": "LV-1922",
+    "barcode": "610985566967",
+    "name": "Perfume en barra Candy bum",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 24000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "CANDY BUM – PERFUME EN BARRA 🍭✨\n\nDulzura irresistible que te acompaña a donde vayas. Con el Perfume en Barra Candy Bum de Purpure by Angie Bedoya llevas tu aroma favorito siempre contigo, en un formato sólido, práctico y sin derrames.\n\nSu tamaño mini es ideal para la cartera, la cosmetiquera o el bolsillo, y te permite retocar tu fragancia en segundos, cuando quieras. 👜\n\nAROMA: Candy Bum / Bombón 🍭\nCONTENIDO: 3.5 g / 0.12 oz",
+    "benefits": "🍭 Delicioso aroma a bombón irresistible.\n💥 Tentación adictiva y fragancia intensa.\n🧴 Formato en barra sólido: práctico y sin derrames.\n👜 Tamaño mini ideal para llevar en la cartera o cosmetiquera.",
+    "howToUse": "Desliza suavemente la barra sobre puntos de pulso como muñecas, cuello y detrás de las orejas para liberar el aroma. Reaplica cada vez que quieras refrescar tu fragancia.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - perfume en barra candy bum - 1.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - perfume en barra candy bum - 1.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
