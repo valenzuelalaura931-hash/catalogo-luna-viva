@@ -24065,5 +24065,61 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1942",
+    "sku": "LV-1942",
+    "barcode": "7703378003880",
+    "name": "Betun de cejas tono 02 Medio",
+    "brand": "Samy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 13000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "✨🤎 BETÚN DE CEJAS (EYEBROW CREAM MAKEUP) – SAMY 💖\n\nMaquillaje cremoso con filtro solar y pigmentos minerales que sirve para delinear, rellenar y resaltar el color natural de las cejas, logrando un acabado definido y duradero.",
+    "benefits": "🤎 Textura cremosa de alta pigmentación con pigmentos minerales.\n☀️ Con filtro solar para proteger las cejas.\n🖌️ Define, rellena y resalta la forma natural de tus cejas con facilidad.\n⏱️ Acabado uniforme y de larga duración (3 g).",
+    "howToUse": "Con una brocha biselada para cejas, toma una pequeña cantidad de betún, traza el contorno y rellena siguiendo la dirección natural del vello. Difumina con un cepillo tipo spoolie para un acabado natural.",
+    "mainImage": "/catalogo-img/Samy/maquillaje/samy - betun de cejas - 1.jpg",
+    "images": [
+      "/catalogo-img/Samy/maquillaje/samy - betun de cejas - 1.jpg",
+      "/catalogo-img/Samy/maquillaje/samy - betun de cejas - 2.jpg",
+      "/catalogo-img/Samy/maquillaje/samy - betun de cejas - 3.jpg"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "02 Medio",
+    "toneImage": "/catalogo-img/Samy/maquillaje/samy - betun de cejas - 1.jpg"
+  },
+  {
+    "id": "LV-1943",
+    "sku": "LV-1943",
+    "barcode": "7703378009899",
+    "name": "Betun de cejas tono 03 Oscuro",
+    "brand": "Samy",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 13000,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "✨🤎 BETÚN DE CEJAS (EYEBROW CREAM MAKEUP) – SAMY 💖\n\nMaquillaje cremoso con filtro solar y pigmentos minerales que sirve para delinear, rellenar y resaltar el color natural de las cejas, logrando un acabado definido y duradero.",
+    "benefits": "🤎 Textura cremosa de alta pigmentación con pigmentos minerales.\n☀️ Con filtro solar para proteger las cejas.\n🖌️ Define, rellena y resalta la forma natural de tus cejas con facilidad.\n⏱️ Acabado uniforme y de larga duración (3 g).",
+    "howToUse": "Con una brocha biselada para cejas, toma una pequeña cantidad de betún, traza el contorno y rellena siguiendo la dirección natural del vello. Difumina con un cepillo tipo spoolie para un acabado natural.",
+    "mainImage": "/catalogo-img/Samy/maquillaje/samy - betun de cejas - 1.jpg",
+    "images": [
+      "/catalogo-img/Samy/maquillaje/samy - betun de cejas - 1.jpg",
+      "/catalogo-img/Samy/maquillaje/samy - betun de cejas - 2.jpg",
+      "/catalogo-img/Samy/maquillaje/samy - betun de cejas - 3.jpg"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false,
+    "tone": "03 Oscuro",
+    "toneImage": "/catalogo-img/Samy/maquillaje/samy - betun de cejas - 1.jpg"
   }
 ]
