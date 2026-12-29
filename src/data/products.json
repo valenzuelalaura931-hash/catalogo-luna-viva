@@ -23945,5 +23945,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1927",
+    "sku": "LV-1927",
+    "barcode": "677144889916",
+    "name": "Exfoliante Corporal Choco Vibes",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 29000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🍫✨ CHOCO VIBES – EXFOLIANTE CORPORAL – PURPURE 💛\n\nDéjate envolver por el encanto del chocolate Dubái, una fragancia gourmand oriental que combina la dulzura del chocolate con la intensidad y sofisticación de los acordes especiados y amaderados.\n\nSu aroma tiene una personalidad intensa, cálida y envolvente, con un carácter unisex que fusiona notas dulces y profundas para crear una experiencia olfativa diferente.\n\n• Familia olfativa: Gourmand oriental.\n• Perfil aromático: Chocolate, frutos secos, acordes especiados, vainilla y un fondo cálido amaderado.\n• Intensidad: Aroma de carácter intenso.\n• Estilo: Unisex, sofisticado y envolvente.\n\n✨ Importante: Dubai Chocolat no es el típico aroma a chocolate dulce y cremoso. Es una interpretación oriental del chocolate, con matices especiados y amaderados que le aportan una personalidad más intensa y menos azucarada.",
+    "benefits": "✨ Exfolia suavemente removiendo células muertas e impurezas de la piel.\n🍫 Fragancia gourmand oriental con chocolate, frutos secos, vainilla y maderas.\n🧴 Deja la piel más suave, renovada y deliciosamente perfumada.\n💛 Aroma unisex intenso, cálido y sofisticado.",
+    "howToUse": "Aplica sobre la piel húmeda durante la ducha, masajea suavemente con movimientos circulares en todo el cuerpo y enjuaga con abundante agua.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - exfoliante corporal choco vibes - 1.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - exfoliante corporal choco vibes - 1.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
