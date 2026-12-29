@@ -7,7 +7,7 @@ import { ProductCard } from '../components/shop/ProductCard';
 import { FilterSidebar } from '../components/shop/FilterSidebar';
 import { Button } from '../components/ui/Button';
 import { SlidersHorizontal, X } from 'lucide-react';
-import { groupProducts } from '../utils/productGrouping';
+import { groupProducts, isProductRecentlyAdded, parseAddedAtMs } from '../utils/productGrouping';
 import { getSubcategoryLabel, isAccessorySubKey, matchesSubcategory } from '../utils/catalogMenu';
 
 export function ShopPage() {
@@ -190,11 +190,14 @@ export function ShopPage() {
       /\b(kit|combo)\b/i.test(g?.name || '')
     );
 
+    const hasWeeklyNew = selectedCategory === 'Nuevos' && groupedProducts.some(g => isProductRecentlyAdded(g));
+
     const list = [];
     groupedProducts.forEach(group => {
       const matchesCategory = isAccessorySubKey(selectedSub)
         ? (group.category === 'Accesorios' || group.category === 'Accesorios de Maquillaje' || group.category === 'Maquillaje')
         : (selectedCategory === 'Todas' ||
+          (selectedCategory === 'Nuevos' && (hasWeeklyNew ? isProductRecentlyAdded(group) : Boolean(group.addedAt))) ||
           (selectedCategory === 'Kits' && isGroupKit(group)) ||
           group.category === selectedCategory ||
           (selectedCategory === 'Accesorios' && (group.category === 'Accesorios de Maquillaje' || group.category === 'Accesorios')) ||
@@ -209,6 +212,11 @@ export function ShopPage() {
       }
     });
 
+    const extractIdNum = (idStr) => {
+      const m = String(idStr || '').match(/(\d+)$/);
+      return m ? parseInt(m[1], 10) : 0;
+    };
+
     // Ordenar por relevancia de coincidencia si hay búsqueda activa, y siempre stock disponible arriba
     return list.slice().sort((a, b) => {
       if (searchQuery.trim() && a.score !== b.score) {
@@ -220,6 +228,12 @@ export function ShopPage() {
       const bOut = bStock <= 0;
       if (!aOut && bOut) return -1;
       if (aOut && !bOut) return 1;
+      if (selectedCategory === 'Nuevos') {
+        const ta = parseAddedAtMs(a.group.addedAt);
+        const tb = parseAddedAtMs(b.group.addedAt);
+        if (tb !== ta) return tb - ta;
+        return extractIdNum(b.group.id) - extractIdNum(a.group.id);
+      }
       return 0;
     }).map(item => item.group);
   }, [groupedProducts, selectedCategory, selectedSub, selectedBrand, searchQuery]);
@@ -338,7 +352,9 @@ export function ShopPage() {
           }}>
             {selectedSub
               ? getSubcategoryLabel(selectedSub).toUpperCase()
-              : (selectedCategory === 'Todas' ? 'TODOS LOS PRODUCTOS' : selectedCategory.toUpperCase())}
+              : (selectedCategory === 'Todas'
+                ? 'TODOS LOS PRODUCTOS'
+                : (selectedCategory === 'Nuevos' ? 'LO NUEVO DE LA SEMANA' : selectedCategory.toUpperCase()))}
           </h2>
 
         {/* Barra de Búsqueda Inteligente Integrada en Catálogo */}
@@ -415,7 +431,7 @@ export function ShopPage() {
             flexWrap: 'wrap',
             padding: '4px 0'
           }}>
-            {['Todas', 'Kits', 'Maquillaje', 'Skincare', 'Capilar', 'Accesorios', 'Corporal'].map((cat) => {
+            {['Todas', 'Nuevos', 'Kits', 'Maquillaje', 'Skincare', 'Capilar', 'Accesorios', 'Corporal'].map((cat) => {
               const isSelected = selectedCategory === cat || 
                 (cat === 'Accesorios' && (selectedCategory === 'Accesorios de Maquillaje' || selectedCategory === 'Accesorios')) ||
                 (cat === 'Capilar' && selectedCategory === 'Cabello');

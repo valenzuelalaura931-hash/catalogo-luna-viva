@@ -57,7 +57,7 @@ export function NewArrivalsSection() {
       if (y > 0) {
         sessionStorage.setItem('lv_home_scroll', String(Math.round(y)));
       }
-    } catch (e) {}
+    } catch (e) { }
     navigate(`/product/${productId}`, { state: { from: '/' } });
   };
 
@@ -85,6 +85,16 @@ export function NewArrivalsSection() {
 
   return (
     <section className="new-arrivals-section">
+      {/* Detalle superior de corazones y línea punteada sutil */}
+      <div className="new-arrivals-divider" aria-hidden="true">
+        <div className="new-arrivals-hearts">
+          <span style={{ fontSize: '13px', opacity: 0.7 }}>💗</span>
+          <span style={{ fontSize: '19px' }}>💖</span>
+          <span style={{ fontSize: '13px', opacity: 0.7 }}>💗</span>
+        </div>
+        <div className="new-arrivals-dots" />
+      </div>
+
       <div className="container" style={{ position: 'relative' }}>
         <div className="new-arrivals-header">
           <h2 className="new-arrivals-title">
@@ -167,13 +177,52 @@ export function NewArrivalsSection() {
             <ChevronRight size={20} />
           </button>
         </div>
+
+        <div className="new-arrivals-footer">
+          <button
+            type="button"
+            className="new-arrivals-view-all-btn"
+            onClick={() => {
+              try {
+                const y = Math.max(window.scrollY || 0, document.documentElement?.scrollTop || 0);
+                if (y > 0) sessionStorage.setItem('lv_home_scroll', String(Math.round(y)));
+              } catch (e) {}
+              navigate('/shop?category=Nuevos');
+            }}
+          >
+            <span>Ver todo</span>
+            <ChevronRight size={15} />
+          </button>
+        </div>
       </div>
 
       <style>{`
         .new-arrivals-section {
           background: linear-gradient(180deg, #fffafd 0%, #fff4f8 55%, #ffffff 100%);
+          padding: var(--space-8) 0 var(--space-12);
           padding: var(--space-12) 0;
           position: relative;
+        }
+        .new-arrivals-divider {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          margin-bottom: var(--space-6);
+        }
+        .new-arrivals-hearts {
+          display: flex;
+          align-items: center;
+          gap: 6px;
+          margin-bottom: 10px;
+          line-height: 1;
+        }
+        .new-arrivals-dots {
+          width: 100%;
+          max-width: 1120px;
+          height: 2px;
+          background-image: radial-gradient(circle, #f3bfd4 1.5px, transparent 1.5px);
+          background-size: 12px 3px;
+          background-repeat: repeat-x;
         }
         .new-arrivals-header {
           text-align: center;
@@ -346,6 +395,30 @@ export function NewArrivalsSection() {
         }
         .new-arrivals-nav-next {
           right: -14px;
+        }
+        .new-arrivals-footer {
+          text-align: center;
+          margin-top: var(--space-5);
+        }
+        .new-arrivals-view-all-btn {
+          display: inline-flex;
+          align-items: center;
+          gap: 5px;
+          padding: 8px 22px;
+          border-radius: 9999px;
+          border: 1px solid #ecc6d7;
+          background-color: rgba(255, 255, 255, 0.85);
+          color: #9e4b71;
+          font-size: 13px;
+          font-weight: 600;
+          letter-spacing: 0.04em;
+          cursor: pointer;
+          transition: all 0.2s ease;
+        }
+        .new-arrivals-view-all-btn:hover {
+          background-color: #f9d9e7;
+          border-color: #e49cba;
+          color: #7a294d;
         }
         @media (max-width: 768px) {
           .new-arrivals-section {

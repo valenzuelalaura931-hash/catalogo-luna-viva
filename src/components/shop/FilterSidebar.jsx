@@ -70,6 +70,16 @@ export function FilterSidebar({
             <input 
               type="radio" 
               name="category" 
+              checked={selectedCategory === 'Nuevos'} 
+              onChange={() => setSelectedCategory('Nuevos')}
+              style={{ accentColor: 'var(--accent)' }}
+            />
+            Lo Nuevo de la Semana
+          </label>
+          <label style={{ display: 'flex', alignItems: 'center', gap: '8px', cursor: 'pointer', fontSize: 'var(--text-sm)' }}>
+            <input 
+              type="radio" 
+              name="category" 
               checked={selectedCategory === 'Kits'} 
               onChange={() => setSelectedCategory('Kits')}
               style={{ accentColor: 'var(--accent)' }}
