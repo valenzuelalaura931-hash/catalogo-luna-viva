@@ -340,6 +340,8 @@ export function ProductsProvider({ children }) {
                 description: resolvedDesc,
                 benefits: resolvedBenefits,
                 howToUse: resolvedHowToUse,
+                isNew: canon?.isNew ?? prod.isNew ?? false,
+                addedAt: canon?.addedAt || prod.addedAt || '',
                 updated_at: remote?.updated_at || prod.updated_at || ''
               };
             });
@@ -386,6 +388,7 @@ export function ProductsProvider({ children }) {
                   images: resolvedImgs,
                   lunaRecommends: canon?.lunaRecommends ?? false,
                   isNew: canon?.isNew ?? true,
+                  addedAt: canon?.addedAt || '',
                   isBestseller: canon?.isBestseller ?? false,
                   updated_at: r.updated_at || ''
                 });

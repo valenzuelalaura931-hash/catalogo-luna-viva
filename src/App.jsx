@@ -10,6 +10,7 @@ import { Categories } from './components/home/Categories';
 import { FeaturedProducts } from './components/home/FeaturedProducts';
 import { BloomshellSection } from './components/home/BloomshellSection';
 import { PhysicalStore } from './components/home/PhysicalStore';
+import { NewArrivalsSection } from './components/home/NewArrivalsSection';
 import { InstagramFeed } from './components/home/InstagramFeed';
 import { EmotionalSection } from './components/home/EmotionalSection';
 import { ShopPage } from './pages/ShopPage';
@@ -81,6 +82,7 @@ function Home() {
       <BloomshellSection />
       <FeaturedProducts />
       <PhysicalStore />
+      <NewArrivalsSection />
       <InstagramFeed />
       <EmotionalSection />
     </main>

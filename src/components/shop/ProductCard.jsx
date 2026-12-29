@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 // no icons needed
 import { Link, useLocation } from 'react-router-dom';
 import { trackProductEvent } from '../../utils/popularity';
+import { isProductRecentlyAdded } from '../../utils/productGrouping';
 
 export function ProductCard({ product }) {
   const location = useLocation();
@@ -41,6 +42,7 @@ export function ProductCard({ product }) {
   const currentImage = selectedVariant?.mainImage || product.mainImage;
   const currentId = selectedVariant?.id || product.id;
   const hasMultipleTones = Boolean(product.hasMultipleTones && product.variants && product.variants.length > 1);
+  const isRecentNew = isProductRecentlyAdded(selectedVariant) || isProductRecentlyAdded(product);
 
   // Recopilar todas las fotos del card (fotos del tono actual + fotos generales + fotos de otras variantes)
   const allImages = React.useMemo(() => {
@@ -142,7 +144,7 @@ export function ProductCard({ product }) {
       }}
     >
       {/* Badges de Estado */}
-      {currentStock <= 0 && (
+      {currentStock <= 0 ? (
         <div style={{
           position: 'absolute',
           top: 'var(--space-2)',
@@ -164,7 +166,30 @@ export function ProductCard({ product }) {
             🔴 AGOTADO
           </span>
         </div>
-      )}
+      ) : isRecentNew ? (
+        <div style={{
+          position: 'absolute',
+          top: 'var(--space-2)',
+          left: 'var(--space-2)',
+          zIndex: 10,
+          pointerEvents: 'none'
+        }}>
+          <span style={{
+            display: 'inline-block',
+            background: 'linear-gradient(135deg, #ec4899 0%, #db2777 100%)',
+            color: 'white',
+            fontSize: '10px',
+            fontWeight: '700',
+            padding: '3px 9px',
+            borderRadius: 'var(--radius-full)',
+            letterSpacing: '0.06em',
+            textTransform: 'uppercase',
+            boxShadow: '0 2px 6px rgba(219, 39, 119, 0.28)'
+          }}>
+            NUEVO
+          </span>
+        </div>
+      ) : null}
       {/* Imagen del Producto con Slider Multi-Foto */}
       <div className="product-card-img-wrapper" style={{
         position: 'relative',

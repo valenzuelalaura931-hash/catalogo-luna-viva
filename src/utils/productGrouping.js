@@ -143,6 +143,29 @@ export function parseProductVariant(product) {
   };
 }
 
+export const NEW_ARRIVAL_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
+
+export function parseAddedAtMs(addedAt) {
+  if (!addedAt || typeof addedAt !== 'string') return 0;
+  const trimmed = addedAt.trim();
+  const normalized = /^\d{4}-\d{2}-\d{2}$/.test(trimmed) ? `${trimmed}T12:00:00` : trimmed;
+  const ts = new Date(normalized).getTime();
+  return Number.isFinite(ts) ? ts : 0;
+}
+
+export function isProductRecentlyAdded(product, nowMs = Date.now()) {
+  if (!product) return false;
+  const ts = parseAddedAtMs(product.addedAt);
+  if (!ts) {
+    if (Array.isArray(product.variants)) {
+      return product.variants.some(v => isProductRecentlyAdded(v, nowMs));
+    }
+    return false;
+  }
+  const diff = nowMs - ts;
+  return diff >= -86400000 && diff <= NEW_ARRIVAL_WINDOW_MS;
+}
+
 function isRealProductImg(url) {
   if (!url || typeof url !== 'string') return false;
   const low = url.toLowerCase();
@@ -183,6 +206,7 @@ export function groupProducts(productsList, includeHidden = false) {
         howToUse: product.howToUse,
         lunaRecommends: product.lunaRecommends,
         isNew: product.isNew,
+        addedAt: product.addedAt || '',
         isBestseller: product.isBestseller,
         isKit: Boolean(product.isKit),
         isTone: isTone !== false,
@@ -192,6 +216,9 @@ export function groupProducts(productsList, includeHidden = false) {
 
     const group = groupsMap.get(groupKey);
     if (product.isKit) group.isKit = true;
+    if (parseAddedAtMs(product.addedAt) > parseAddedAtMs(group.addedAt)) {
+      group.addedAt = product.addedAt;
+    }
 
     group.variants.push({
       ...product,
