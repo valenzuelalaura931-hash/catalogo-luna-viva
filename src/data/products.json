@@ -23849,5 +23849,29 @@
     "isNew": true,
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1923",
+    "sku": "LV-1923",
+    "barcode": "610985562686",
+    "name": "Perfume Chica Purpure",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 48000,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "CHICA PURPURE – EAU DE PARFUM 💖✨\n\nDescubre Chica Purpure, el Eau de Parfum de Purpure by Angie Bedoya con su esencia seductora. Una fragancia femenina, coqueta y seductora, pensada para la chica que deja huella por donde pasa. 💕\n\nSu elegante frasco con tapa en forma de esfera y su linda caja lo convierten en el detalle perfecto para ti o para regalar. 🎁\n\nNotas olfativas (Familia ámbar vainilla · Concentración 15%):\n• Notas de salida: orquídea, heliotropo y mandarina.\n• Notas de corazón: acorde gourmand y frutas tropicales.\n• Notas de fondo: vainilla, almizcle y sándalo.\n\nLÍNEA: Esencia Seductora · CONTENIDO: 50 ml / 1.69 fl oz",
+    "benefits": "💖 Esencia seductora dulce, cremosa, frutal y avainillada.\n✨ Concentración Eau de Parfum (15% de fragancia) de gran duración.\n👜 Presentación de 50 ml ideal para usar todos los días.\n🎁 Viene en caja elegante, lista para regalar.",
+    "howToUse": "Aplica a unos 15 cm sobre piel limpia en cuello, muñecas y detrás de las orejas para disfrutar su estela dulce y femenina durante todo el día.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - perfume chica purpure - 1.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - perfume chica purpure - 1.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
