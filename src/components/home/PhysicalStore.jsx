@@ -1,10 +1,9 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Button } from '../ui/Button';
-import { MapPin, Clock, MessageCircle } from 'lucide-react';
+import { MapPin, Clock } from 'lucide-react';
 
 export function PhysicalStore() {
-  const WHATSAPP_NUMBER = '573218839425'; // Número oficial
   const GOOGLE_MAPS_LINK = 'https://share.google/Q61pFWAyGTmB8E09Z'; // Replace with actual maps link
 
   return (
@@ -86,9 +85,6 @@ export function PhysicalStore() {
 
             <div style={{ display: 'flex', gap: 'var(--space-4)', flexWrap: 'wrap' }}>
               <Button variant="primary" onClick={() => window.open(GOOGLE_MAPS_LINK, '_blank')}>Cómo llegar</Button>
-              <Button variant="outline" style={{ display: 'flex', gap: '8px' }} onClick={() => window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20visita%20a%20la%20tienda.`, '_blank')}>
-                <MessageCircle size={20} /> Agendar visita
-              </Button>
             </div>
           </motion.div>
 
