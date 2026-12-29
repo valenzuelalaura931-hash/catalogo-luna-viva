@@ -23698,5 +23698,30 @@
     "hidden": false,
     "tone": "02 Cafe",
     "toneImage": "/catalogo-img/Otros/labios/otros - tinta de labios candelia - 02 cafe - 1.avif"
+  },
+  {
+    "id": "LV-1941",
+    "sku": "LV-1941",
+    "barcode": "7709066683471",
+    "name": "Crema facial hidratante con guasha",
+    "brand": "Otros",
+    "category": "Skincare",
+    "subcategory": "Skincare",
+    "price": 38000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "🌿✨ CREMA FACIAL HIDRATANTE CON GUASHA 💖\n\nDiseñada para ayudar a mantener la hidratación de la piel, mejorar su apariencia y favorecer una sensación de suavidad y elasticidad, dejando el rostro con un aspecto fresco, revitalizado y luminoso.\n\nComplementa tu rutina de skincare con la Guasha incluida, una herramienta de masaje facial que facilita la distribución de la crema, ayuda a relajar las facciones y proporciona una agradable sensación de bienestar, convirtiendo tu rutina diaria en un momento de autocuidado.",
+    "benefits": "💧 Mantiene la piel hidratada, suave y con mayor elasticidad.\n✨ Aporta un aspecto fresco, revitalizado y luminoso al rostro.\n💆‍♀️ Incluye piedra Guasha para masaje facial y mejor absorción del producto.\n🌸 Ideal para convertir tu rutina diaria de skincare en un ritual relajante.",
+    "howToUse": "Con el rostro limpio y seco, aplica una cantidad adecuada de crema en rostro y cuello. Desliza suavemente la Guasha con movimientos ascendentes y hacia afuera siguiendo el contorno del rostro hasta completar la absorción.",
+    "mainImage": "/catalogo-img/Otros/skincare/otros - crema facial hidratante con guasha - 1.avif",
+    "images": [
+      "/catalogo-img/Otros/skincare/otros - crema facial hidratante con guasha - 1.avif",
+      "/catalogo-img/Otros/skincare/otros - crema facial hidratante con guasha - 2.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "isBestseller": false,
+    "hidden": false
   }
 ]
