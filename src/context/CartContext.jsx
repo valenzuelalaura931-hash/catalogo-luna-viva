@@ -216,8 +216,8 @@ export function CartProvider({ children }) {
 
     if (remaining <= 0) {
       const msg = maxStock === 1
-        ? 'Debido a la disponibilidad, solo hay 1 artículo disponible y ya lo tienes en tu carrito.'
-        : `Debido a la disponibilidad, solo hay ${maxStock} artículos disponibles y ya los tienes en tu carrito.`;
+        ? 'Debido a la disponibilidad, solo hay 1 unidad disponible y ya la tienes en tu carrito.'
+        : `Debido a la disponibilidad, solo hay ${maxStock} unidades disponibles y ya las tienes en tu carrito.`;
       setCartStockNotice(msg);
       return { ok: false, added: 0, maxStock, limited: true, message: msg };
     }
@@ -225,9 +225,13 @@ export function CartProvider({ children }) {
     const actualAdd = Math.min(reqQty, remaining);
     const limited = actualAdd < reqQty;
     const noticeMsg = limited
-      ? (actualAdd === 1
-          ? 'Debido a la disponibilidad, solo se añadió 1 artículo al carrito.'
-          : `Debido a la disponibilidad, solo se añadieron ${actualAdd} artículos al carrito.`)
+      ? (currentQty > 0
+          ? (actualAdd === 1
+              ? `Debido a la disponibilidad, se agregó 1 unidad más a tu carrito (máximo ${maxStock} disponibles).`
+              : `Debido a la disponibilidad, se agregaron ${actualAdd} unidades más a tu carrito (máximo ${maxStock} disponibles).`)
+          : (actualAdd === 1
+              ? 'Debido a la disponibilidad, se agregó 1 unidad a tu carrito.'
+              : `Debido a la disponibilidad, se agregaron ${actualAdd} unidades a tu carrito.`))
       : '';
 
     hasMutatedRef.current = true;

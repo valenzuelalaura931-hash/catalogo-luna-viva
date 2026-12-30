@@ -242,6 +242,7 @@ export function ProductPage() {
   const shortRefDesc = cleanDescRaw.length > 180
     ? `${cleanDescRaw.slice(0, 177).trim()}...`
     : cleanDescRaw;
+  const qtyNum = Math.max(1, Number(selectedQty) || 1);
   const priceNum = Number(product.price) || 0;
   const priceText = priceNum > 0 ? `$${priceNum.toLocaleString('es-CO')}` : '';
 
@@ -258,7 +259,7 @@ export function ProductPage() {
         `¡Hola Luna Viva! Me gustaría comprar este producto:`,
         `• *Producto:* ${cleanBaseTitle}${toneSuffix}`,
         product.brand ? `• *Marca:* ${product.brand}` : '',
-        selectedQty > 1 ? `• *Cantidad:* ${selectedQty}` : '',
+        qtyNum > 1 ? `• *Cantidad:* ${qtyNum}` : '',
         priceText ? `• *Precio:* ${priceText}` : '',
         `• *SKU:* ${product.sku || product.id}`,
         shortRefDesc ? `• *Referencia:* ${shortRefDesc}` : '',
@@ -570,40 +571,14 @@ export function ProductPage() {
 
             {/* Selector de Cantidad (solo si hay stock) */}
             {product.stock > 0 && (() => {
-              const liveStock = getLiveStock(product.id, product.stock);
-              const existingInCart = cartItems.find(item => item.id === product.id);
-              const inCartQty = existingInCart ? (Number(existingInCart.quantity) || 0) : 0;
-              const atQtyCap = selectedQty >= liveStock;
-
               const handleDecreaseQty = () => {
                 setStockNotice('');
-                setSelectedQty(prev => Math.max(1, prev - 1));
+                setSelectedQty(prev => Math.max(1, (Number(prev) || 1) - 1));
               };
 
               const handleIncreaseQty = () => {
-                if (selectedQty + 1 > liveStock) {
-                  setStockNotice(
-                    liveStock === 1
-                      ? 'Debido a la disponibilidad, solo hay 1 artículo disponible.'
-                      : `Debido a la disponibilidad, solo hay ${liveStock} artículos disponibles.`
-                  );
-                  return;
-                }
-                if (inCartQty + selectedQty + 1 > liveStock) {
-                  const canAdd = Math.max(0, liveStock - inCartQty);
-                  setStockNotice(
-                    canAdd === 0
-                      ? (liveStock === 1
-                          ? 'Debido a la disponibilidad, solo hay 1 artículo disponible y ya lo tienes en tu carrito.'
-                          : `Debido a la disponibilidad, solo hay ${liveStock} artículos disponibles y ya los tienes en tu carrito.`)
-                      : (canAdd === 1
-                          ? 'Debido a la disponibilidad, solo puedes agregar 1 artículo más.'
-                          : `Debido a la disponibilidad, solo puedes agregar ${canAdd} artículos más.`)
-                  );
-                } else {
-                  setStockNotice('');
-                }
-                setSelectedQty(prev => Math.min(liveStock, prev + 1));
+                setStockNotice('');
+                setSelectedQty(prev => Math.max(1, (Number(prev) || 1) + 1));
               };
 
               return (
@@ -638,10 +613,10 @@ export function ProductPage() {
                         borderRadius: '50%',
                         border: 'none',
                         backgroundColor: 'transparent',
-                        color: selectedQty <= 1 ? '#CBB6B0' : '#8D6A5A',
+                        color: qtyNum <= 1 ? '#CBB6B0' : '#8D6A5A',
                         fontSize: '18px',
                         fontWeight: '500',
-                        cursor: selectedQty <= 1 ? 'default' : 'pointer',
+                        cursor: qtyNum <= 1 ? 'default' : 'pointer',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center'
@@ -649,16 +624,33 @@ export function ProductPage() {
                     >
                       −
                     </button>
-                    <span style={{
-                      fontSize: '15px',
-                      fontWeight: '500',
-                      color: '#8D6A5A',
-                      minWidth: '24px',
-                      textAlign: 'center',
-                      userSelect: 'none'
-                    }}>
-                      {selectedQty}
-                    </span>
+                    <input
+                      type="text"
+                      inputMode="numeric"
+                      aria-label="Cantidad de unidades"
+                      value={selectedQty}
+                      onChange={(e) => {
+                        const digits = e.target.value.replace(/\D/g, '');
+                        setStockNotice('');
+                        setSelectedQty(digits === '' ? '' : Math.max(1, parseInt(digits, 10)));
+                      }}
+                      onBlur={() => {
+                        if (!selectedQty || Number(selectedQty) < 1) {
+                          setSelectedQty(1);
+                        }
+                      }}
+                      style={{
+                        width: '40px',
+                        border: 'none',
+                        outline: 'none',
+                        backgroundColor: 'transparent',
+                        fontSize: '15px',
+                        fontWeight: '500',
+                        color: '#8D6A5A',
+                        textAlign: 'center',
+                        padding: 0
+                      }}
+                    />
                     <button
                       type="button"
                       onClick={handleIncreaseQty}
@@ -669,10 +661,10 @@ export function ProductPage() {
                         borderRadius: '50%',
                         border: 'none',
                         backgroundColor: 'transparent',
-                        color: atQtyCap ? '#CBB6B0' : '#8D6A5A',
+                        color: '#8D6A5A',
                         fontSize: '18px',
                         fontWeight: '500',
-                        cursor: atQtyCap ? 'not-allowed' : 'pointer',
+                        cursor: 'pointer',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center'
@@ -728,7 +720,7 @@ export function ProductPage() {
                 disabled={product.stock <= 0}
                 onClick={() => {
                   if (product.stock > 0) {
-                    const res = addToCart(product, selectedQty);
+                    const res = addToCart(product, qtyNum);
                     if (res?.ok) {
                       trackProductEvent(product.id, 'cart_add');
                     }
