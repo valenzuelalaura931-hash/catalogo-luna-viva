@@ -25356,5 +25356,31 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1979",
+    "sku": "LV-1979",
+    "barcode": "6945676405473",
+    "name": "Kit tarritos viajeros x6 rosados",
+    "brand": "Otros",
+    "category": "Accesorios de Maquillaje",
+    "subcategory": "Accesorios de Maquillaje",
+    "price": 18000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🌸✈️ KIT TARRITOS VIAJEROS X6 ROSADOS ✨\n\nEl Kit de Tarros Viajeros Rosados es ideal para llevar tus productos favoritos de cuidado personal de forma práctica, organizada y sin ocupar demasiado espacio en tu maleta.\n\nIncluye 6 recipientes reutilizables con diferentes sistemas de dispensación (dispensador pump, atomizador, botellas con tapa abatible y 2 tarritos para crema), perfectos para transportar shampoo, acondicionador, cremas, lociones y brumas. Además, cuenta con embudo que facilita el llenado, un práctico peine plegable y una linda cosmetiquera transparente con cierre.",
+    "benefits": "• 6 recipientes reutilizables con dispensador, atomizador, tapa abatible y tarritos de crema\n• Incluye embudo práctico para rellenar fácilmente sin derrames y peine plegable rosado\n• Diseño en tonos rosado pastel con cosmetiquera transparente con cierre\n• Ideal para viajes, vacaciones, gimnasio o uso diario",
+    "howToUse": "Utiliza el embudo incluido para transferir líquidos y brumas sin desperdicio a cada botella, coloca tus cremas en los tarritos y guarda todo el set organizado junto con el peine plegable en la cosmetiquera.",
+    "mainImage": "/catalogo-img/Otros/accesorios/otros - kit tarritos viajeros x6 rosados - 1.avif",
+    "images": [
+      "/catalogo-img/Otros/accesorios/otros - kit tarritos viajeros x6 rosados - 1.avif",
+      "/catalogo-img/Otros/accesorios/otros - kit tarritos viajeros x6 rosados - 2.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
