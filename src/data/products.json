@@ -25457,5 +25457,30 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1953",
+    "sku": "LV-1953",
+    "barcode": "677144889633",
+    "name": "Splash capilar en llavero piña colada",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 26000,
+    "stock": 4,
+    "available": true,
+    "isOut": false,
+    "description": "🍍💛 SPLASH CAPILAR EN LLAVERO PIÑA COLADA – PURPURE ✨\n\nEste splash capilar y corporal de Piña Colada es pura vibra tropical: dulce, fresquito y con un brillito glow que te hace destacar sin esfuerzo.\n\nPerfuma tu piel y tu cabello con ese aroma delicioso que huele a sol, playa y good vibes, dejándote lista para robar miradas todo el día.\n\nLlévalo colgado en tu bolso, cartera o llaves para reaplicar cuando quieras y dejar una estela irresistible donde pases.",
+    "benefits": "• Splash capilar y corporal 2 en 1 con delicado brillito glow\n• Delicioso aroma dulce y tropical a Piña Colada\n• Práctico formato en llavero ideal para colgar en bolso, cosmetiquera o llaves\n• Perfuma piel y cabello dejando frescura instantánea todo el día",
+    "howToUse": "Agita suavemente y rocía sobre tu cabello o piel a una distancia aproximada de 15 cm después del baño o cada vez que quieras refrescar y reaplicar tu aroma.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - splash capilar en llavero pina colada.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - splash capilar en llavero pina colada.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
