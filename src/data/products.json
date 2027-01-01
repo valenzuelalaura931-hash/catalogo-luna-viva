@@ -25407,5 +25407,30 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1882",
+    "sku": "LV-1882",
+    "barcode": "610985566981",
+    "name": "Mantequilla nueva x250ml Berry Crush",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 29000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "🍓💖 BERRY CRUSH – MANTEQUILLA CORPORAL PURPURE (250 ml) ✨\n\nHidratación intensiva para tu piel. Mantequilla Berry Crush es una crema nutritiva que aporta a tu piel frescura natural y un brillo delicado, con un dulce e irresistible aroma a frutos rojos.\n\nSu textura cremosa se desliza fácilmente y su aroma te acompaña durante el día. Perfecta para usar después del baño o después de la depilación.\n\nAROMA: Berry Crush / Frutos rojos 🍓 · CONTENIDO: 250 ml",
+    "benefits": "• Se absorbe fácil y rápido, sin sensación grasosa\n• Ayuda a mantener la piel humectada y suave\n• Deja un brillo sutil y hermoso en tu piel\n• Aroma dulce y frutal a frutos rojos\n• Perfecta para usar después de la depilación",
+    "howToUse": "Aplica una cantidad adecuada sobre la piel limpia y seca después del baño o la depilación. Masajea suavemente hasta que se absorba dejando un brillo sutil y aroma frutal.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - mantequilla nueva 250ml berry crush.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - mantequilla nueva 250ml berry crush.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
