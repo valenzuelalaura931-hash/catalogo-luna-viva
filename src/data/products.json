@@ -25432,5 +25432,30 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1878",
+    "sku": "LV-1878",
+    "barcode": "610985566684",
+    "name": "Mantequilla x250ml Coco paradise",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 29000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "🥥🌴 COCO PARADISE – MANTEQUILLA CORPORAL PURPURE (250 ml) ✨\n\nHidratación intensiva para tu piel. Mantequilla Coco Paradise es una crema nutritiva que aporta a tu piel frescura natural y un brillo delicado, con un delicioso aroma tropical a coco que te transporta directo a la playa.\n\nSu textura cremosa se desliza fácilmente y su aroma te acompaña durante el día. Perfecta para usar después del baño o de la depilación.\n\nAROMA: Coco Paradise / Coco 🥥 · CONTENIDO: 250 ml",
+    "benefits": "• Se absorbe fácil y rápido, sin sensación grasosa\n• Ayuda a mantener la piel humectada y suave\n• Deja un brillo sutil y hermoso en tu piel\n• Aroma tropical y delicioso a coco\n• Perfecta para usar después de la depilación",
+    "howToUse": "Aplica una cantidad adecuada sobre la piel limpia y seca después del baño o la depilación. Masajea suavemente hasta que se absorba dejando un brillo sutil y aroma tropical a coco.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - mantequilla x250ml coco paradise.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - mantequilla x250ml coco paradise.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
