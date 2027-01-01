@@ -25330,5 +25330,31 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1978",
+    "sku": "LV-1978",
+    "barcode": "6202510150020",
+    "name": "Kit tarritos viajeros x5",
+    "brand": "Otros",
+    "category": "Accesorios de Maquillaje",
+    "subcategory": "Accesorios de Maquillaje",
+    "price": 15000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "✈️🧴 KIT TARRITOS VIAJEROS X5 ✨\n\nLleva tus productos favoritos a todas partes de forma práctica, organizada y sin ocupar espacio de más con el Kit de Tarritos Viajeros x5. Diseñado para acompañarte en viajes, escapadas de fin de semana, gimnasio, oficina o cualquier ocasión donde necesites transportar tus productos de cuidado personal de manera cómoda y segura.\n\nEste completo set incluye 5 recipientes reutilizables en diferentes formatos: envase con dispensador pump, atomizador en spray, botella con tapa abatible y 2 tarritos para cremas; ideales para shampoo, acondicionador, tratamientos capilares, cremas faciales, lociones, maquillaje y skincare.",
+    "benefits": "• 5 recipientes reutilizables: dispensador, atomizador, tapa abatible y 2 tarros para crema\n• Tamaño compacto que optimiza el espacio en maletas, bolsos y cosmetiqueras\n• Materiales livianos y resistentes para evitar derrames durante el transporte\n• Práctico diseño en tonos pastel con estuche organizador incluido",
+    "howToUse": "Llena cada envase con tus productos líquidos, en gel o crema favoritos según su formato (atomizador para tónicos o splash, dispensador y botella para shampoo/lociones, y tarritos para cremas). Cierra bien las tapas antes de empacar.",
+    "mainImage": "/catalogo-img/Otros/accesorios/otros - kit tarritos viajeros x5 - 1.avif",
+    "images": [
+      "/catalogo-img/Otros/accesorios/otros - kit tarritos viajeros x5 - 1.avif",
+      "/catalogo-img/Otros/accesorios/otros - kit tarritos viajeros x5 - 2.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
