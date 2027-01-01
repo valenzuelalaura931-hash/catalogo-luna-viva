@@ -25482,5 +25482,30 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1955",
+    "sku": "LV-1955",
+    "barcode": "677144890325",
+    "name": "Splash capilar en llavero Maracuyazo",
+    "brand": "Purpure",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 26000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🍈✨ SPLASH CAPILAR EN LLAVERO MARACUYAZO – PURPURE 🥭\n\n¡Déjate conquistar por la explosión tropical del maracuyá! Nuestro Splash Capilar y Corporal con aroma a Maracuyazo refresca tu piel y tu cabello con una fragancia vibrante, frutal y deliciosa, mientras deja hermosos destellos que aportan un brillo sutil y encantador.\n\nSu práctico formato en llavero te permite llevarlo contigo a todas partes para reaplicar cuando quieras y disfrutar de un aroma lleno de energía.",
+    "benefits": "💛 Aroma tropical, fresco e irresistible a maracuyá\n✨ Destellos luminosos para un toque de brillo sutil y encantador\n🌸 Ideal para perfumar y refrescar cabello y cuerpo\n👜 Práctico formato en llavero, perfecto para llevar contigo a todas partes",
+    "howToUse": "Agita suavemente y rocía sobre tu cabello o piel a una distancia aproximada de 15 cm después del baño o en cualquier momento del día para refrescar y reaplicar tu fragancia.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - splash capilar en llavero maracuyazo.webp",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - splash capilar en llavero maracuyazo.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
