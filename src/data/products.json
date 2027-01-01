@@ -24917,5 +24917,30 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1956",
+    "sku": "LV-1956",
+    "barcode": "7709507915512",
+    "name": "Mantequilla corporal mini rosada",
+    "brand": "Glow Shine",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 25000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "✨🩷 MANTEQUILLA CORPORAL MINI ROSADA – GLOW SHINE (140 ml) ✨\n\nLa MINI Mantequilla Corporal Rosada Glow Shine combina hidratación, nutrición y un atractivo efecto luminoso en una textura cremosa diseñada para dejar la piel más suave, acondicionada y con delicados brillos.\n\nSu fórmula está enriquecida con extracto de avena, pepino y ácido hialurónico, además de manteca de karité, manteca de mango, aceite de coco, aloe vera y una combinación de extractos frutales que complementan el cuidado diario de la piel.\n\nIdeal para todo el cuerpo y especialmente para zonas con tendencia a la resequedad como codos, rodillas, tobillos y manos.\n\n✨ Hidrata tu piel mientras le das un irresistible toque glow.",
+    "benefits": "• Hidrata y nutre la piel con manteca de karité, mango y aceite de coco\n• Enriquecida con extracto de avena, pepino, aloe vera y ácido hialurónico\n• Deja un delicado efecto luminoso con brillos sutiles en la piel\n• Ideal para todo el cuerpo y zonas secas como codos, rodillas, tobillos y manos\n• Presentación mini de 140 ml práctica para llevar contigo",
+    "howToUse": "Aplica una cantidad adecuada sobre la piel limpia y seca de todo el cuerpo, especialmente en codos, rodillas, tobillos, manos o zonas que quieras hidratar e iluminar. Masajea suavemente hasta su completa absorción.",
+    "mainImage": "/catalogo-img/Glow Shine/corporal/glow shine - mantequilla corporal mini rosada.webp",
+    "images": [
+      "/catalogo-img/Glow Shine/corporal/glow shine - mantequilla corporal mini rosada.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
