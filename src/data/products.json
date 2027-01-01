@@ -24756,5 +24756,32 @@
     "addedAt": "2026-12-29",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1973",
+    "sku": "LV-1973",
+    "barcode": "7709233511972",
+    "name": "Polvo suelto banana x9g",
+    "brand": "Atenea",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 37000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "Polvo Suelto Banana x9g de la línea 1st Scene de Atenea.\n\nOfrece una cobertura alta con un acabado natural, unificado y mate, lo que lo convierte en el aliado ideal de cualquier look. Está diseñado para controlar el brillo y cubrir las necesidades de las pieles grasas y mixtas.\n\nSu función es sellar el maquillaje y matificar diferentes áreas del rostro, especialmente la zona T (nariz, frente y mentón), suavizando la apariencia de los poros sin resecar ni marcar líneas de expresión.\n\nContenido: 9 g · Incluye borla aplicadora.",
+    "benefits": "• Matificante: controla el brillo y la oleosidad durante horas.\n• Textura ultra suave: no reseca ni marca líneas de expresión.\n• Fijación de alto rendimiento: sella el maquillaje por más tiempo.\n• Acabado ultraligero: efecto segunda piel sin añadir peso.\n• Difuminador: suaviza la apariencia de los poros y unifica la zona T.",
+    "howToUse": "Con ayuda de la borla incluida o una brocha para polvos, toma una pequeña cantidad y aplica a toques suaves sobre el rostro, enfocándote en la zona T (frente, nariz y mentón) y debajo de los ojos para sellar e iluminar. Retira el exceso si es necesario.",
+    "mainImage": "/catalogo-img/atenea/polvos/atenea - polvo suelto banana x9g - 1.avif",
+    "images": [
+      "/catalogo-img/atenea/polvos/atenea - polvo suelto banana x9g - 1.avif",
+      "/catalogo-img/atenea/polvos/atenea - polvo suelto banana x9g - 2.avif",
+      "/catalogo-img/atenea/polvos/atenea - polvo suelto banana x9g - 3.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
