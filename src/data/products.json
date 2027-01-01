@@ -24891,5 +24891,31 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1960",
+    "sku": "LV-1960",
+    "barcode": "7708080149031",
+    "name": "Delineador de cejas pelo a pelo",
+    "brand": "Elaya",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 18000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "✨ DELINEADOR DE CEJAS PELO A PELO – ELAYA 🖤\n\nDelineador líquido negro con aplicador de precisión de cuatro puntas en ángulo diseñado para dibujar trazos finos y naturales con efecto pelo a pelo.\n\nSu fórmula de secado rápido, sin transferencia y larga duración define, rellena y da forma a tus cejas con un acabado definido e impecable durante todo el día. Incluye cepillo spoolie en el otro extremo para peinar y difuminar.",
+    "benefits": "• Aplicador de precisión de 4 puntas en ángulo para un acabado efecto pelo a pelo natural\n• Secado rápido que evita manchas al instante\n• Fórmula sin transferencia y de larga duración\n• Incluye cepillo tipo spoolie para peinar y dar forma a la ceja",
+    "howToUse": "Dale forma y definición a tus cejas dibujando trazos cortos parecidos a los pelos en la dirección del crecimiento hasta rellenar y lograr la apariencia deseada. Peina suavemente con el cepillo spoolie para un acabado más natural.",
+    "mainImage": "/catalogo-img/Elaya/maquillaje/elaya - delineador de cejas pelo a pelo - 1.jpg",
+    "images": [
+      "/catalogo-img/Elaya/maquillaje/elaya - delineador de cejas pelo a pelo - 1.jpg",
+      "/catalogo-img/Elaya/maquillaje/elaya - delineador de cejas pelo a pelo - 2.jpg"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
