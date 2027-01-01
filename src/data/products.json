@@ -24783,5 +24783,30 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1961",
+    "sku": "LV-1961",
+    "barcode": "6942349745980",
+    "name": "Kit de centella asiatica en caja",
+    "brand": "Bioaqua",
+    "category": "Skincare",
+    "subcategory": "Skincare",
+    "price": 65000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🌿 KIT FACIAL CENTELLA ASIÁTICA EN CAJA – BIOAQUA ✨\n\nTu secreto para una piel radiante. Con ingredientes naturales y revitalizantes, ¡obtén una piel fresca y saludable con este completo kit de cuidado facial!\n\nLa centella asiática es un potente cicatrizador y restaurador que ayuda a difuminar las marcas de acné, calmar la piel irritada, hidratar en profundidad y mejorar la elasticidad del rostro. Presentado en elegante caja de regalo, ideal para tu rutina diaria o para regalar.",
+    "benefits": "• Potente cicatrizador y restaurador: ayuda a difuminar marcas de acné\n• Efecto calmante: ideal para pieles sensibles y con tendencia acneica\n• Hidratante y nutritivo: devuelve frescura y suavidad a la piel\n• Mejora la elasticidad y apariencia saludable del rostro",
+    "howToUse": "Aplica en tu rutina de día y noche siguiendo el orden de textura: limpia el rostro con el limpiador facial, equilibra con el tónico, aplica unas gotas de sérum, hidrata con la loción y crema facial, y finaliza aplicando el contorno de ojos con toques suaves.",
+    "mainImage": "/catalogo-img/Bioaqua/centella asiatica/bioaqua - kit de centella asiatica en caja.webp",
+    "images": [
+      "/catalogo-img/Bioaqua/centella asiatica/bioaqua - kit de centella asiatica en caja.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
