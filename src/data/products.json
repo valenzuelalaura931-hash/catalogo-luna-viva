@@ -25382,5 +25382,30 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1952",
+    "sku": "LV-1952",
+    "barcode": "610985566585",
+    "name": "Splash travel Coco paradise",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 16000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "🥥🌴 COCO PARADISE – SPLASH TRAVEL PURPURE (75 ml) ✨\n\nTu escape tropical para llevar a todas partes. Splash Coco Paradise tiene una fragancia dulce y deliciosa inspirada en el coco, perfecta para sentirte de vacaciones en cualquier momento del día.\n\nEs un splash corporal para cabello y cuerpo con vitaminas, y su tamaño travel de 75 ml es ideal para llevar en la cartera, la cosmetiquera o la maleta y refrescarte con tu aroma favorito cuando quieras.\n\nAROMA: Coco Paradise / Coco 🥥 · CONTENIDO: 75 ml / 2.5 fl oz",
+    "benefits": "• Aroma tropical y dulce a coco (Coco Paradise)\n• Fórmula para cabello y cuerpo con vitaminas\n• Frescura instantánea perfecta para reaplicar durante el día\n• Tamaño travel de 75 ml ideal para llevar en cartera, bolso o maleta",
+    "howToUse": "Aplica directamente sobre la piel y el cabello a una distancia aproximada de 15 cm después del baño o en cualquier momento del día para refrescar y perfumar.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - splash travel coco paradise.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - splash travel coco paradise.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
