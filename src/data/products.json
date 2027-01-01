@@ -24863,5 +24863,33 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1986",
+    "sku": "LV-1986",
+    "barcode": "7709526609331",
+    "name": "Kit merry sweet",
+    "brand": "Click Hair",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 75000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "🍯🎄 KIT MERRY SWEET · EDICIÓN NAVIDEÑA – CLICK HAIR ✨\n\n¡Tres best sellers de nuestra Línea de Miel en una presentación especial para regalar! El Kit Merry Sweet de Click Hair reúne el Shampoo de Miel de 80 ml, la Miel para el Cabello de 20 ml y el Perfume Capilar de Miel y Masmelo de 30 ml, en una caja de edición especial.\n\nUna rutina que limpia suavemente, nutre e hidrata tu cabello, aporta brillo intenso y sella las puntas para dejarlo increíblemente suave. El toque final: un delicioso aroma a miel y masmelo que dura todo el día con aroma a postre irresistible.\n\n¡El regalo perfecto para esta Navidad!",
+    "benefits": "• Lavado, acabado y aroma en una caja: tres best sellers que se complementan.\n• Nutrición e hidratación intensa: el shampoo, con miel, argán, macadamia y coco, aporta brillo saludable y suavidad.\n• Brillo, suavidad y control de frizz: la miel para el cabello, con miel natural, vitaminas, antioxidantes y aceites de argán, macadamia y coco, ayuda a sellar las puntas.\n• Aroma dulce a miel y masmelo: el perfume capilar, con extractos de miel, aloe vera y manzanilla, aporta suavidad, brillo y fragancia.\n• Formatos prácticos (80 mL, 20 mL y 30 mL), libre de parabenos y aceites minerales.",
+    "howToUse": "• Lavado: aplica el Shampoo de Miel con masaje suave en la raíz y enjuaga.\n• Acabado con brillo: aplica de 1 a 2 gotas de Miel para el Cabello de medios a puntas para sellar e iluminar.\n• Aroma irresistible: finaliza con el Perfume Capilar de Miel y Masmelo sobre cabello seco o húmedo (puedes reaplicarlo en cualquier momento del día).",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - kit merry sweet - 1.avif",
+    "images": [
+      "/catalogo-img/Click Hair/capilar/click hair - kit merry sweet - 1.avif",
+      "/catalogo-img/Click Hair/capilar/click hair - kit merry sweet - 2.avif",
+      "/catalogo-img/Click Hair/capilar/click hair - kit merry sweet - 3.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - kit merry sweet - 4.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
