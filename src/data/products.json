@@ -24835,5 +24835,33 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1985",
+    "sku": "LV-1985",
+    "barcode": "7709526609386",
+    "name": "Kit honey christmas",
+    "brand": "Click Hair",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 75000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🍯🎄 KIT HONEY CHRISTMAS – CLICK HAIR ✨\n\nRegálale a tu cabello una dosis de dulzura, suavidad y brillo intenso. El Kit Honey Christmas de Click Hair reúne tres productos que complementan tu rutina capilar, ayudando a nutrir, hidratar y revitalizar el cabello mientras lo envuelven en un delicioso aroma dulce.\n\nIdeal para cabellos opacos, dañados o tratados químicamente que necesitan recuperar su suavidad, luminosidad y apariencia saludable. Su hermosa presentación navideña lo convierte en una excelente opción para regalar.\n\nEl kit incluye:\n• Mini Shampoo de Miel: formulado con miel, propóleo y biotina, ayuda a limpiar, fortalecer y reparar el cabello.\n• Mini Acondicionador de Miel: enriquecido con miel de abejas, aceite de coco y pantenol, ayuda a hidratar, suavizar y facilitar el desenredado.\n• Perfume Capilar de Miel y Masmelo: proporciona un delicioso aroma dulce y aporta brillo intenso al cabello.\n• Caja con diseño navideño lista para regalar.\n\n¡Una Navidad llena de miel, brillo y mucho amor por tu cabello!",
+    "benefits": "• Nutre, hidrata y revitaliza cabellos opacos, dañados o tratados químicamente.\n• Aporta suavidad extrema, luminosidad y brillo intenso.\n• Fortalece y repara la fibra capilar con miel, propóleo, biotina, aceite de coco y pantenol.\n• Deja un delicioso aroma dulce a miel y masmelo.\n• Incluye caja navideña ideal para regalar.",
+    "howToUse": "Lava el cabello con el Mini Shampoo de Miel, aplica el Mini Acondicionador de medios a puntas y enjuaga. Finaliza con el Perfume Capilar de Miel y Masmelo para disfrutar de un cabello brillante y deliciosamente perfumado.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - kit honey christmas - 1.avif",
+    "images": [
+      "/catalogo-img/Click Hair/capilar/click hair - kit honey christmas - 1.avif",
+      "/catalogo-img/Click Hair/capilar/click hair - kit honey christmas - 2.avif",
+      "/catalogo-img/Click Hair/capilar/click hair - kit honey christmas - 3.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - kit honey christmas - 4.jpg"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
