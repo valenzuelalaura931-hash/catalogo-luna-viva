@@ -25044,5 +25044,32 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1966",
+    "sku": "LV-1966",
+    "barcode": "7709609086196",
+    "name": "Mini mascarilla multivitaminica",
+    "brand": "Milagros",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 16000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🩷✨ MINI MASCARILLA MULTIVITAMÍNICA CON AMINOÁCIDOS (100 ml) – MILAGROS ✨\n\nTratamiento capilar nutritivo y reparador, enriquecido con aminoácidos, provitamina B5 y biotina, que ayuda a fortalecer y revitalizar el cabello seco, debilitado y maltratado.\n\nSu fórmula contribuye a recuperar la suavidad, el brillo y la vitalidad de la fibra capilar. Su presentación mini de 100 ml es perfecta para llevar de viaje y continuar con tu rutina de cuidado capilar dondequiera que estés.",
+    "benefits": "• Nutre e hidrata profundamente el cabello\n• Ayuda a reparar y fortalecer la fibra capilar con aminoácidos, provitamina B5 y biotina\n• Aporta suavidad, brillo y vitalidad desde la aplicación\n• Ideal para cabellos secos, decolorados y maltratados\n• Dermatológicamente comprobada, según la marca · Contenido: 100 ml",
+    "howToUse": "Aplica sobre el cabello húmedo después del lavado, distribuyendo de medios a puntas. Deja actuar entre 5 y 10 minutos y enjuaga con abundante agua.",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - mini mascarilla multivitaminica - 1.avif",
+    "images": [
+      "/catalogo-img/Milagros/capilar/milagros - mini mascarilla multivitaminica - 1.avif",
+      "/catalogo-img/Milagros/capilar/milagros - mini mascarilla multivitaminica - 2.avif",
+      "/catalogo-img/Milagros/capilar/milagros - mini mascarilla multivitaminica - 3.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
