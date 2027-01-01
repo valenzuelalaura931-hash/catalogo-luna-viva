@@ -25276,5 +25276,32 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1969",
+    "sku": "LV-1969",
+    "barcode": "7709374293836",
+    "name": "Termoprotector amarillo ritual de abeja",
+    "brand": "Origen Botánico",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 25000,
+    "stock": 6,
+    "available": true,
+    "isOut": false,
+    "description": "🐝🍯 PERFUME TERMOPROTECTOR DESENREDANTE RITUAL ABEJA REINA – ORIGEN BOTÁNICO ✨\n\nEl Perfume Termoprotector Desenredante con Feromonas es un perfume capilar 3 en 1, sin alcohol, pensado para controlar el frizz y mejorar la manejabilidad del cabello. Su fragancia floral y gourmand es envolvente, dejando una estela dulce y cálida en cada movimiento.\n\nSu fórmula combina activos de origen botánico: extracto de miel y jalea real 100% natural, aceite de argán, manteca de karité, aceite de microalgas y 11 aminoácidos que protegen la fibra capilar del calor, la radiación solar y la contaminación, mientras acondicionan, suavizan y facilitan el peinado tanto en cabello húmedo como seco.",
+    "benefits": "• Perfume capilar 3 en 1 sin alcohol con feromonas y deliciosa fragancia floral gourmand\n• Protección térmica, protección UV, protección del color y escudo contra la polución\n• Controla el frizz, suaviza, acondiciona y desenreda fácilmente\n• Ayuda a reducir la caída por quiebre con miel, jalea real, argán, karité, microalgas y 11 aminoácidos\n• Apto para usar sobre cabello húmedo o seco",
+    "howToUse": "Rocía uniformemente de medios a puntas sobre el cabello húmedo antes de usar secador o plancha (como protector térmico y desenredante), o sobre el cabello seco en cualquier momento del día para controlar el frizz y perfumar.",
+    "mainImage": "/catalogo-img/Origen Botanico/capilar/origen botanico - termoprotector amarillo ritual de abeja - 1.avif",
+    "images": [
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - termoprotector amarillo ritual de abeja - 1.avif",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - termoprotector amarillo ritual de abeja - 2.avif",
+      "/catalogo-img/Origen Botanico/capilar/origen botanico - termoprotector amarillo ritual de abeja - 3.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
