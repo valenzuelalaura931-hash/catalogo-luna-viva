@@ -25121,5 +25121,32 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1974",
+    "sku": "LV-1974",
+    "barcode": "736372981134",
+    "name": "Polvo suelto banana x10g",
+    "brand": "Montoc",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 37000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "💛✨ POLVO SUELTO SOFT POWDER BANANA (10 g) – MONTOC ✨\n\nEl Soft Powder Banana es un polvo facial diseñado para fijar el maquillaje, controlar el brillo y aportar un acabado uniforme.\n\nSu tono banana ayuda a equilibrar visualmente el color de la piel, especialmente en zonas donde suele aparecer enrojecimiento o exceso de luz en fotografía. Está formulado para adaptarse a todo tipo de piel y usarse tanto en el rostro completo como en áreas específicas.",
+    "benefits": "• Fija y prolonga la duración del maquillaje con acabado suave y uniforme\n• Controla el brillo facial sin acartonar\n• Tono banana ideal para equilibrar visualmente el tono y evitar efecto flashback en fotografía\n• Apto para todo tipo de piel, tanto en rostro completo como para sellar ojeras y zona T\n• Presentación de 10 g con tapa dorada de lujo",
+    "howToUse": "Toma una pequeña cantidad con brocha o borla y aplica a toques suaves para sellar el maquillaje en todo el rostro o enfócate en zona T, contorno de ojos y zonas con mayor brillo o enrojecimiento.",
+    "mainImage": "/catalogo-img/montoc/polvos/montoc - polvo suelto banana x10g - 1.webp",
+    "images": [
+      "/catalogo-img/montoc/polvos/montoc - polvo suelto banana x10g - 1.webp",
+      "/catalogo-img/montoc/polvos/montoc - polvo suelto banana x10g - 2.avif",
+      "/catalogo-img/montoc/polvos/montoc - polvo suelto banana x10g - 3.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
