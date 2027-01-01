@@ -16118,26 +16118,27 @@
     "id": "LV-1677",
     "sku": "LV-1677",
     "barcode": "6941053660404",
-    "name": "Kit de brochas fucsia x10",
+    "name": "Kit de brochas en caja x10",
     "brand": "Otros",
     "category": "Accesorios de Maquillaje",
     "subcategory": "Accesorios de Maquillaje",
     "price": 42900,
-    "stock": 0,
-    "available": false,
-    "isOut": true,
-    "description": "¡Dale un toque de color a tu rutina de maquillaje! 💗 El Kit de Brochas Fucsias x 10 es perfecto para aplicar, difuminar y perfeccionar tu maquillaje con mayor precisión, tanto en el rostro como en los ojos.\n\nIncluye 10 brochas de diferentes tamaños y formas, ideales para trabajar productos como base, polvo, rubor, contorno, iluminador y sombras. Sus cerdas suaves facilitan una aplicación uniforme, mientras que sus mangos fucsias y detalles metálicos aportan un diseño moderno y llamativo.\n\nAdemás, viene en una práctica bolsa holográfica rosada, perfecta para mantener tus brochas organizadas, protegidas y listas para llevar a cualquier lugar.",
-    "benefits": "• Incluye 10 brochas de rostro y ojos en diferentes tamaños y formas\n• Cerdas suaves ideales para base, polvo, rubor, contorno, iluminador y sombras\n• Mangos fucsias con detalles metálicos modernos y llamativos\n• Viene en bolsa holográfica rosada resellable, práctica para organizar y viajar",
-    "howToUse": "Usa las brochas de mayor tamaño para productos de rostro (base, polvo, rubor y contorno) y las pequeñas para aplicar y difuminar sombras o iluminador. Lávalas regularmente con jabón suave.",
-    "mainImage": "/catalogo-img/Otros/accesorios/otros - kit de brochas rosadas x10 - set completo.webp",
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "🌸✨ KIT DE BROCHAS EN CAJA X10 – ROMANTIC STORY ✨\n\nEl Kit de 10 Brochas Rosadas Romantic Story es perfecto para complementar tu rutina de maquillaje con herramientas prácticas, versátiles y de diseño delicado. Incluye diferentes tipos de brochas para aplicar, distribuir y difuminar productos en el rostro y los ojos, logrando acabados suaves y uniformes.\n\nSus brochas cuentan con cerdas suaves en tonos rosados, mangos rosa pastel y detalles metálicos en tono rose gold. La variedad de tamaños y formas permite trabajar desde áreas amplias del rostro hasta pequeños detalles que requieren mayor precisión.\n\nViene en una cajita decorativa con ventana transparente y diseño floral, ideal para mantenerlas organizadas o para regalar.",
+    "benefits": "• Kit de 10 brochas de maquillaje para rostro y ojos en diferentes tamaños y formas\n• Ideales para aplicar y difuminar polvo, rubor, contorno, iluminador y sombras\n• Incluye brochas pequeñas para detalles y aplicaciones de precisión\n• Cerdas suaves en tonos rosados, mangos rosa pastel y detalles metálicos rose gold\n• Cajita decorativa con ventana transparente y diseño floral, ideal para regalo",
+    "howToUse": "Utiliza las brochas amplias y tupidas para polvo, rubor y contorno en el rostro, y las brochas medianas y pequeñas para iluminador, corrector y difuminado de sombras. Límpialas periódicamente para mantener sus cerdas suaves.",
+    "mainImage": "/catalogo-img/Otros/accesorios/otros - kit de brochas en caja x10 - 1.avif",
     "images": [
-      "/catalogo-img/Otros/accesorios/otros - kit de brochas rosadas x10 - set completo.webp",
-      "/catalogo-img/Otros/accesorios/otros - kit de brochas rosadas x10 - estuche.webp"
+      "/catalogo-img/Otros/accesorios/otros - kit de brochas en caja x10 - 1.avif",
+      "/catalogo-img/Otros/accesorios/otros - kit de brochas en caja x10 - 2.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
     "isBestseller": false,
-    "hidden": false
+    "hidden": false,
+    "addedAt": "2026-12-31"
   },
   {
     "id": "LV-1676",
