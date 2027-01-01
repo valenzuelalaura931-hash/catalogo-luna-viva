@@ -25507,5 +25507,30 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1951",
+    "sku": "LV-1951",
+    "barcode": "610985567407",
+    "name": "Mantequilla x250ml Sweet lychee",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 28000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🫧💖 SWEET LYCHEE IMPORTADA – MANTEQUILLA CORPORAL PURPURE (250 ml) ✨\n\nHidratación intensiva para tu piel. Mantequilla Sweet Lychee Importada es una crema nutritiva que aporta a tu piel suavidad y frescura natural, con un aroma dulce, fresco y envolvente a lychee que te encantará al instante.\n\nSu textura cremosa se desliza fácilmente y su aroma te acompaña durante el día. Perfecta para usar después del baño o de la depilación.\n\nAROMA: Sweet Lychee / Lichi dulce 🫧 · CONTENIDO: 250 ml",
+    "benefits": "💧 Se absorbe fácil y rápido, sin sensación grasosa\n🧴 Ayuda a mantener la piel humectada y suave\n🫧 Delicioso aroma dulce a lychee que deja un rastro irresistible\n💕 Perfecta para usar después del baño o de la depilación",
+    "howToUse": "Aplica una cantidad adecuada sobre la piel limpia y seca después del baño o la depilación. Masajea suavemente hasta su completa absorción para disfrutar de una piel suave, humectada y deliciosamente perfumada.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - mantequilla x250ml sweet lychee.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - mantequilla x250ml sweet lychee.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
