@@ -24942,5 +24942,30 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1957",
+    "sku": "LV-1957",
+    "barcode": "7709507915505",
+    "name": "Mantequilla grande Dorada",
+    "brand": "Glow Shine",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 33900,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "✨💛 MANTEQUILLA GRANDE DORADA – GLOW SHINE (300 ml) ✨\n\nLa Mantequilla Corporal Dorada Glow Shine combina hidratación intensiva, nutrición y luminosidad en una textura cremosa diseñada para dejar la piel suave, acondicionada y con atractivos brillos dorados.\n\nSu fórmula contiene extracto de avena, pepino y ácido hialurónico, acompañados de manteca de karité, manteca de mango, aceite de coco, aloe vera y una combinación de extractos frutales.\n\nIdeal para aplicar en todo el cuerpo y prestar especial atención a zonas propensas a la resequedad como codos, rodillas, tobillos y manos.\n\n✨ Hidrata, suaviza y dale a tu piel un irresistible toque dorado.",
+    "benefits": "• Hidratación intensiva y nutrición con manteca de karité, mango y aceite de coco\n• Enriquecida con extracto de avena, pepino, aloe vera y ácido hialurónico\n• Aporta luminosidad con atractivos brillos dorados en la piel\n• Ideal para todo el cuerpo y zonas secas como codos, rodillas, tobillos y manos\n• Presentación grande de 300 ml de alto rendimiento",
+    "howToUse": "Aplica una cantidad generosa sobre la piel limpia y seca de todo el cuerpo, especialmente en codos, rodillas, tobillos, manos o áreas que quieras hidratar con efecto luminoso dorado. Masajea suavemente hasta su absorción.",
+    "mainImage": "/catalogo-img/Glow Shine/corporal/glow shine - mantequilla grande dorada.webp",
+    "images": [
+      "/catalogo-img/Glow Shine/corporal/glow shine - mantequilla grande dorada.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
