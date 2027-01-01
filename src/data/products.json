@@ -25250,5 +25250,31 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1976",
+    "sku": "LV-1976",
+    "barcode": "6927874875234",
+    "name": "Delineador en plumon",
+    "brand": "OG",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 17000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🖤✨ DELINEADOR EN PLUMÓN AQUA XL – OG ✨\n\nTrazos precisos, color intenso y duración todo el día.\n\nEl Delineador Líquido OG cuenta con una punta ultrafina y fórmula a prueba de agua que garantiza una aplicación precisa y profesional desde la primera pasada. Su textura se seca rápidamente y deja un acabado mate impecable, resistente al calor, la humedad y las largas jornadas.\n\n🖤 Logra una mirada poderosa que no se borra con nada.",
+    "benefits": "• Punta tipo plumón ultrafina para trazos precisos y uniformes\n• Fórmula a prueba de agua, resistente al calor y la humedad\n• Secado rápido con acabado negro mate intenso\n• Larga duración durante todo el día sin correrse",
+    "howToUse": "Desliza la punta ultrafina desde el lagrimal hacia el extremo exterior del ojo a ras de las pestañas, creando trazos finos o más intensos según tu look. Tapa bien después de cada uso.",
+    "mainImage": "/catalogo-img/OG/og - delineador en plumon - 1.avif",
+    "images": [
+      "/catalogo-img/OG/og - delineador en plumon - 1.avif",
+      "/catalogo-img/OG/og - delineador en plumon - 2.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
