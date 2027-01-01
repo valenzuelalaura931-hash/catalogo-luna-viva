@@ -25532,5 +25532,31 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1954",
+    "sku": "LV-1954",
+    "barcode": "793969700103",
+    "name": "Kit corporal x3 Donut Crush",
+    "brand": "Purpure",
+    "category": "Corporal",
+    "subcategory": "Kits",
+    "price": 44000,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "🍩✨ KIT CORPORAL X3 DONUT CRUSH – CARTUCHERA PÚRPURE 💖\n\nDisfruta de la rutina de cuidado perfecta con nuestro Kit Corporal Donut Crush, que incluye gel de ducha, mantequilla corporal y splash mini, todo dentro de una hermosa cartuchera. Ideal para llevar a todos lados contigo, mantiene tus productos favoritos organizados y listos para consentirte en cualquier momento. 👜✨\n\nIncluye:\n• Shower Gel Donut Crush (110 ml): limpieza suave y deliciosa en la ducha.\n• Mantequilla Corporal Donut Crush (50 g): crema nutritiva que hidrata y suaviza.\n• Splash Corporal Donut Crush: fragancia irresistible con hermosos destellos.\n• Hermosa cartuchera reutilizable con cierre.\n\nPerfecto para mantener tu piel hidratada, suave y deliciosamente perfumada donde quiera que vayas. 🍬🌟💦",
+    "benefits": "🧴 Kit corporal completo x3 en cartuchera portátil: gel de ducha (110 ml), mantequilla corporal (50 g) y splash mini\n🍩 Deliciosa fragancia dulce Donut Crush con hermosos destellos\n💧 Mantiene la piel hidratada, suave y deliciosamente perfumada\n👜 Cartuchera práctica y organizada, ideal para llevar contigo o regalar",
+    "howToUse": "1. Limpia tu piel en la ducha con el Shower Gel Donut Crush.\n2. Hidrata tu cuerpo después del baño con la Mantequilla Corporal.\n3. Finaliza aplicando el Splash mini para refrescar y perfumar tu piel con un toque de brillo.",
+    "mainImage": "/catalogo-img/Purpure/corporal/purpure - kit corporal x3 donut crush - cartuchera.avif",
+    "images": [
+      "/catalogo-img/Purpure/corporal/purpure - kit corporal x3 donut crush - cartuchera.avif",
+      "/catalogo-img/Purpure/corporal/purpure - kit corporal x3 donut crush - contenido.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
