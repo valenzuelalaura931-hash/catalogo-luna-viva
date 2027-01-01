@@ -24808,5 +24808,32 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1963",
+    "sku": "LV-1963",
+    "barcode": "7709949388240",
+    "name": "Termoprotector de suero de leche con peluche de vaca",
+    "brand": "Click Hair",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 49900,
+    "stock": 5,
+    "available": true,
+    "isOut": false,
+    "description": "🐄🥛 SUERO CAPILAR DE LECHE 360° CON PELUCHE DE VACA – CLICK HAIR ✨\n\nEl Suero Capilar de Leche de Click Hair llegó para convertirse en el favorito de tu rutina capilar. Protege el cabello del sol, mar, piscina, sudor y herramientas de calor. Su fórmula con extracto de leche, proteína hidrolizada, aceite de coco y aceite de argán brinda protección capilar 360° frente a las agresiones externas, mientras deja tu cabello hidratado, suave y con brillo.\n\n¡Úsalo también como crema de peinar! Desenreda, controla el frizz y deja tu cabello súper manejable. Además incluye su adorable peluche de vaquita abrazado al envase.",
+    "benefits": "• Protección del sol: ayuda a proteger el cabello de los rayos UV.\n• Mar y piscina: protección frente al agua de mar y cloro de piscina.\n• Sudor y polución: escudo frente a las agresiones del día a día.\n• Herramientas de calor: úsalo antes de plancha, secador o pinza.\n• Desenreda y facilita el peinado: funciona como crema de peinar y reduce el frizz.\n• Con extracto de leche, proteína hidrolizada, aceite de coco y argán para nutrir e hidratar.",
+    "howToUse": "Úsalo como crema para peinar aplicando de medios a puntas sobre el cabello seco o húmedo. Antes de exponerte al sol, el mar, la piscina, el sudor o usar plancha, secador o pinza, aplica una cantidad suficiente según el largo y volumen de tu cabello para protegerlo y cuidarlo.",
+    "mainImage": "/catalogo-img/Click Hair/capilar/click hair - termoprotector suero de leche con peluche de vaca - 1.jpg",
+    "images": [
+      "/catalogo-img/Click Hair/capilar/click hair - termoprotector suero de leche con peluche de vaca - 1.jpg",
+      "/catalogo-img/Click Hair/capilar/click hair - termoprotector suero de leche con peluche de vaca - 2.webp",
+      "/catalogo-img/Click Hair/capilar/click hair - termoprotector suero de leche con peluche de vaca - 3.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
