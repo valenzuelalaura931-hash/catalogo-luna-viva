@@ -24994,5 +24994,30 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1964",
+    "sku": "LV-1964",
+    "barcode": "7709609086172",
+    "name": "Mini mascarilla milagro herbal",
+    "brand": "Milagros",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 16000,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🌿✨ MINI MASCARILLA MILAGRO HERBAL – MILAGROS ✨\n\nLa Mascarilla Herbal es una fórmula de alto desempeño con provitamina B5, péptidos de avena, keratina, microesferas de vitamina E y polisacáridos de lino y chía que fortalece, protege y ayuda a recuperar la fibra capilar.\n\nDeja el cabello visiblemente más saludable desde la primera aplicación, con mayor resistencia, suavidad y vitalidad.\n\nIdeal para: todo tipo de cabello, especialmente los maltratados, secos, con resequedad extrema, tinturados y alisados.",
+    "benefits": "• Fortalece, protege y ayuda a recuperar la fibra capilar\n• Con provitamina B5, péptidos de avena, keratina y microesferas de vitamina E\n• Enriquecida con polisacáridos de lino y chía para nutrir e hidratar\n• Cabello visiblemente más saludable, resistente, suave y con vitalidad desde la primera aplicación\n• Ideal para cabellos maltratados, secos, tinturados y alisados",
+    "howToUse": "Después del lavado, aplica una cantidad adecuada de medios a puntas sobre el cabello húmedo, deja actuar entre 5 y 10 minutos para una reparación intensiva y enjuaga con abundante agua.",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - mini mascarilla milagro herbal.avif",
+    "images": [
+      "/catalogo-img/Milagros/capilar/milagros - mini mascarilla milagro herbal.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
