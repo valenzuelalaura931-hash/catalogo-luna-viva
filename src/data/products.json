@@ -25096,5 +25096,30 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1968",
+    "sku": "LV-1968",
+    "barcode": "7708075180469",
+    "name": "Shampoo de arroz y linaza",
+    "brand": "Milagros",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 39900,
+    "stock": 3,
+    "available": true,
+    "isOut": false,
+    "description": "🌾✨ SHAMPOO DE ARROZ Y LINAZA (450 ml) – MILAGROS ✨\n\nShampoo de hidratación, nutrición y reparación intensiva formulado especialmente para cabellos maltratados o debilitados. Enriquecido con Provitamina B5, ácido hialurónico y un cóctel de aminoácidos, ayuda a fortalecer la fibra capilar, restaurar la vitalidad y mejorar la suavidad.\n\nIdeal para: cabellos débiles y opacos.\nContenido: 450 ml · Sin sal ni siliconas.",
+    "benefits": "• Hidratación, nutrición y reparación intensiva para cabellos maltratados o debilitados\n• Fortalece la fibra capilar con Provitamina B5, ácido hialurónico y cóctel de aminoácidos\n• Restaura la vitalidad y mejora notablemente la suavidad\n• Ideal para cabellos débiles y opacos",
+    "howToUse": "Aplica sobre el cabello húmedo, masajea suavemente el cuero cabelludo con las yemas de los dedos hasta hacer espuma y enjuaga con abundante agua. Complementa con tu acondicionador o mascarilla Milagros.",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - shampoo de arroz y linaza.webp",
+    "images": [
+      "/catalogo-img/Milagros/capilar/milagros - shampoo de arroz y linaza.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
