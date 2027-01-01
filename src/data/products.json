@@ -24967,5 +24967,32 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1962",
+    "sku": "LV-1962",
+    "barcode": "7708162555415",
+    "name": "Gel definidor de rizos tongole",
+    "brand": "La Poción",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 45900,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "💛🌀 GEL DEFINIDOR DE RIZOS TONGOLÉ – LA POCIÓN (500 ml) ✨\n\nGel moldeador capilar para definir ondas, rizos y crespos de tipo 2A a 3C, que ayuda a mantener el cabello hidratado, fuerte y flexible.\n\nCon el Gel Definidor de Rizos Tongolé de La Poción obtienes 24 horas de fijación y definición continua sin sensación pegajosa, en una fórmula libre de sulfatos, parabenos y sal.",
+    "benefits": "• Define y moldea ondas, rizos y crespos (2A a 3C) con movimiento natural\n• 24 horas de fijación continua sin sensación pegajosa ni acartonada\n• Mejora la hidratación del cabello y lo mantiene menos propenso a la rotura\n• Controla el frizz y reduce el volumen manteniendo el peinado con naturalidad\n• Fórmula libre de sulfatos, parabenos y sal · Contenido: 500 ml",
+    "howToUse": "Aplica sobre el cabello húmedo de medios a puntas distribuyendo por secciones con los dedos o cepillo definidor para formar los rizos. Deja secar al aire o utiliza difusor sin tocar en exceso para mayor definición y duración.",
+    "mainImage": "/catalogo-img/La Pocion/capilar/la pocion - gel definidor de rizos tongole - 1.avif",
+    "images": [
+      "/catalogo-img/La Pocion/capilar/la pocion - gel definidor de rizos tongole - 1.avif",
+      "/catalogo-img/La Pocion/capilar/la pocion - gel definidor de rizos tongole - 2.jpg",
+      "/catalogo-img/La Pocion/capilar/la pocion - gel definidor de rizos tongole - 3.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
