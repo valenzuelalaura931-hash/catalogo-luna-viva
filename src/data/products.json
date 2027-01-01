@@ -25071,5 +25071,30 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1967",
+    "sku": "LV-1967",
+    "barcode": "7708075180353",
+    "name": "Acondicionador de arroz y linaza",
+    "brand": "Milagros",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 39900,
+    "stock": 2,
+    "available": true,
+    "isOut": false,
+    "description": "🌾✨ ACONDICIONADOR DE ARROZ Y LINAZA (450 ml) – MILAGROS ✨\n\n¿Tu cabello se enreda con facilidad, se siente seco o necesita más suavidad y nutrición?\n\nEl Acondicionador de Arroz y Linaza de Milagros está formulado para desenredar, nutrir y fortalecer la fibra capilar, dejando el cabello más suave, sedoso y manejable desde la primera aplicación. Su combinación de extracto de arroz y linaza ayuda a revitalizar el cabello maltratado, mejorar su apariencia y aportar un brillo natural con cada uso.\n\nCompatible con: cabello seco, opaco, maltratado o con frizz, y todo tipo de cabello que necesite nutrición y suavidad.\nPresentación: 450 ml.",
+    "benefits": "• Desenreda fácilmente sin maltratar\n• Nutre y suaviza la fibra capilar con extracto de arroz y linaza\n• Ayuda a fortalecer el cabello dañado\n• Aporta brillo natural y sedosidad\n• Mejora la manejabilidad y facilita el peinado\n• Ideal para cabellos secos, opacos, maltratados o con frizz",
+    "howToUse": "1. Aplica después del shampoo sobre el cabello húmedo.\n2. Distribuye uniformemente de medios a puntas.\n3. Deja actuar de 2 a 3 minutos y enjuaga con abundante agua.\n\nRecomendaciones: uso externo. Evitar el contacto con los ojos. Mantener fuera del alcance de los niños.",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - acondicionador de arroz y linaza.avif",
+    "images": [
+      "/catalogo-img/Milagros/capilar/milagros - acondicionador de arroz y linaza.avif"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
