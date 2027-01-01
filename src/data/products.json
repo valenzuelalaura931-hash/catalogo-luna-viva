@@ -25019,5 +25019,30 @@
     "addedAt": "2026-12-31",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1965",
+    "sku": "LV-1965",
+    "barcode": "7709609086103",
+    "name": "Mini mascarilla de reparación intensiva",
+    "brand": "Milagros",
+    "category": "Capilar",
+    "subcategory": "Capilar",
+    "price": 21000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "💜✨ MINI MASCARILLA DE REPARACIÓN INTENSIVA (100 ml) – MILAGROS PROFESSIONAL ✨\n\nRevierte el daño del cabello por decoloración, tinturas, alisadores o calor restaurando las propiedades internas del cabello y promoviendo un crecimiento saludable gracias a su formulación con aminoácidos y péptidos.\n\nIdeal para: cabellos altamente dañados, secos, maltratados y procesados por decoloraciones, alisados o tintes.",
+    "benefits": "• Revierte el daño causado por decoloraciones, tinturas, alisados y herramientas de calor\n• Restaura las propiedades internas de la fibra capilar con aminoácidos y péptidos\n• Promueve un crecimiento más fuerte y saludable\n• Tratamiento post-química de 100 ml ideal para cabellos altamente maltratados",
+    "howToUse": "Después de lavar el cabello, aplica una cantidad adecuada de medios a puntas sobre el cabello húmedo, deja actuar entre 5 y 10 minutos para una reparación intensiva y enjuaga con abundante agua.",
+    "mainImage": "/catalogo-img/Milagros/capilar/milagros - mini mascarilla reparacion intensiva.webp",
+    "images": [
+      "/catalogo-img/Milagros/capilar/milagros - mini mascarilla reparacion intensiva.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
