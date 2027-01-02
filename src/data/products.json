@@ -25616,5 +25616,36 @@
     "addedAt": "2027-01-02",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1989",
+    "sku": "LV-1989",
+    "barcode": "7709481070580",
+    "name": "Tinta para labios y mejillas con peptidos tono Grape",
+    "brand": "Girly",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 18000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "🍇💖 TINTA PARA LABIOS Y MEJILLAS CON PÉPTIDOS – GIRLY (TONO GRAPE · 10 g) ✨\n\nTinta para labios y mejillas con péptidos y vitamina E, tono Grape. No transfiere, no reseca y es fácil de difuminar, con acabado natural.\n\nTono: Grape · Contenido: 10 g.",
+    "benefits": "🍇 Tono Grape vibrante con acabado natural tanto en labios como en mejillas\n✨ Enriquecida con péptidos y vitamina E para cuidar e hidratar la piel\n💧 Fórmula cómoda que no transfiere y no reseca\n🖌️ Textura ligera y fácil de difuminar",
+    "howToUse": "Aplica una pequeña cantidad sobre labios o mejillas con el aplicador y difumina rápidamente con las yemas de los dedos o una brocha hasta lograr la intensidad deseada.",
+    "mainImage": "/catalogo-img/Girly/labios/girly - tinta labios y mejillas peptidos - grape.webp",
+    "images": [
+      "/catalogo-img/Girly/labios/girly - tinta labios y mejillas peptidos - grape.webp",
+      "/catalogo-img/Girly/labios/girly - tinta labios y mejillas peptidos - grape - aplicador.webp",
+      "/catalogo-img/Girly/labios/girly - tinta labios y mejillas peptidos - grape - aplicacion.webp",
+      "/catalogo-img/Girly/labios/girly - tinta labios y mejillas peptidos - grape - modelo.webp"
+    ],
+    "image": "/catalogo-img/Girly/labios/girly - tinta labios y mejillas peptidos - grape.webp",
+    "tone": "Grape",
+    "toneImage": "/catalogo-img/Girly/labios/girly - tinta labios y mejillas peptidos - grape.webp",
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2027-01-02",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
