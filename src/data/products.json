@@ -16129,10 +16129,10 @@
     "description": "🌸✨ KIT DE BROCHAS EN CAJA X10 – ROMANTIC STORY ✨\n\nEl Kit de 10 Brochas Rosadas Romantic Story es perfecto para complementar tu rutina de maquillaje con herramientas prácticas, versátiles y de diseño delicado. Incluye diferentes tipos de brochas para aplicar, distribuir y difuminar productos en el rostro y los ojos, logrando acabados suaves y uniformes.\n\nSus brochas cuentan con cerdas suaves en tonos rosados, mangos rosa pastel y detalles metálicos en tono rose gold. La variedad de tamaños y formas permite trabajar desde áreas amplias del rostro hasta pequeños detalles que requieren mayor precisión.\n\nViene en una cajita decorativa con ventana transparente y diseño floral, ideal para mantenerlas organizadas o para regalar.",
     "benefits": "• Kit de 10 brochas de maquillaje para rostro y ojos en diferentes tamaños y formas\n• Ideales para aplicar y difuminar polvo, rubor, contorno, iluminador y sombras\n• Incluye brochas pequeñas para detalles y aplicaciones de precisión\n• Cerdas suaves en tonos rosados, mangos rosa pastel y detalles metálicos rose gold\n• Cajita decorativa con ventana transparente y diseño floral, ideal para regalo",
     "howToUse": "Utiliza las brochas amplias y tupidas para polvo, rubor y contorno en el rostro, y las brochas medianas y pequeñas para iluminador, corrector y difuminado de sombras. Límpialas periódicamente para mantener sus cerdas suaves.",
-    "mainImage": "/catalogo-img/Otros/accesorios/otros - kit de brochas en caja x10 - 1.avif",
+    "mainImage": "/catalogo-img/Otros/accesorios/otros - kit de brochas en caja x10 - 2.avif",
     "images": [
-      "/catalogo-img/Otros/accesorios/otros - kit de brochas en caja x10 - 1.avif",
-      "/catalogo-img/Otros/accesorios/otros - kit de brochas en caja x10 - 2.avif"
+      "/catalogo-img/Otros/accesorios/otros - kit de brochas en caja x10 - 2.avif",
+      "/catalogo-img/Otros/accesorios/otros - kit de brochas en caja x10 - 1.avif"
     ],
     "lunaRecommends": false,
     "isNew": true,
@@ -25556,6 +25556,33 @@
     "lunaRecommends": false,
     "isNew": true,
     "addedAt": "2026-12-31",
+    "isBestseller": false,
+    "hidden": false
+  },
+  {
+    "id": "LV-1987",
+    "sku": "LV-1987",
+    "barcode": "7709539944283",
+    "name": "Mantequilla glittery Marshmallow",
+    "brand": "Girly",
+    "category": "Corporal",
+    "subcategory": "Corporal",
+    "price": 28000,
+    "stock": 1,
+    "available": true,
+    "isOut": false,
+    "description": "✨🧴 MANTEQUILLA GLITTERY MARSHMALLOW – GIRLY (180 g) 💖\n\nMantequilla corporal con dulce fragancia a marshmallow y delicados glitters dorados. Hidrata profundamente y deja la piel suave, sedosa y luminosa.\n\nEnriquecida con manteca de karité, aceite de coco y vitamina E para nutrir y consentir tu piel en tu rutina diaria de cuidado corporal.\n\nAROMA: Marshmallow 🍡 · CONTENIDO NETO: 180 g",
+    "benefits": "💧 Hidratación profunda con textura cremosa suave y sedosa\n✨ Delicados glitters dorados que dejan un acabado luminoso en la piel\n🍬 Dulce y deliciosa fragancia a marshmallow\n🥥 Fórmula enriquecida con manteca de karité, aceite de coco y vitamina E (180 g)",
+    "howToUse": "Aplica una cantidad generosa sobre la piel limpia y seca de todo el cuerpo, especialmente después del baño o cuando quieras resaltar tu piel con un brillo dorado. Masajea suavemente hasta su absorción.",
+    "mainImage": "/catalogo-img/Girly/corporal/girly - mantequilla glittery marshmallow.webp",
+    "images": [
+      "/catalogo-img/Girly/corporal/girly - mantequilla glittery marshmallow.webp",
+      "/catalogo-img/Girly/corporal/girly - mantequilla glittery marshmallow - textura.webp",
+      "/catalogo-img/Girly/corporal/girly - mantequilla glittery marshmallow - glow.webp"
+    ],
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2027-01-02",
     "isBestseller": false,
     "hidden": false
   }
