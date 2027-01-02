@@ -25585,5 +25585,36 @@
     "addedAt": "2027-01-02",
     "isBestseller": false,
     "hidden": false
+  },
+  {
+    "id": "LV-1988",
+    "sku": "LV-1988",
+    "barcode": "7709632257211",
+    "name": "Delineador de labios tono Cardigan",
+    "brand": "Girly",
+    "category": "Maquillaje",
+    "subcategory": "Maquillaje",
+    "price": 14000,
+    "stock": 5,
+    "available": true,
+    "isOut": false,
+    "description": "💋✨ DELINEADOR DE LABIOS – GIRLY (TONO CARDIGAN) 💖\n\nLápiz delineador de labios de colores intensos, fórmula cremosa y larga duración. Resistente al agua, pero fácil de remover, con vitaminas E y C. Úsalo para delinear y rellenar tus labios.\n\nTono: Cardigan.",
+    "benefits": "🎨 Color intenso de alta pigmentación en tono Cardigan\n🪶 Fórmula cremosa de textura suave para delinear o rellenar todo el labio\n💧 Larga duración y resistente al agua, fácil de remover\n✨ Enriquecido con vitaminas E y C para cuidar tus labios",
+    "howToUse": "Delinea suavemente siguiendo el contorno natural de tus labios para definirlos y evitar que tu labial se corra, o rellénalos por completo para lucir un color uniforme y duradero.",
+    "mainImage": "/catalogo-img/Girly/labios/girly - delineador de labios - cardigan.webp",
+    "images": [
+      "/catalogo-img/Girly/labios/girly - delineador de labios - cardigan.webp",
+      "/catalogo-img/Girly/labios/girly - delineador de labios - cardigan - labios.webp",
+      "/catalogo-img/Girly/labios/girly - delineador de labios - cardigan - puntas.webp",
+      "/catalogo-img/Girly/labios/girly - delineador de labios - cardigan - modelo.webp"
+    ],
+    "image": "/catalogo-img/Girly/labios/girly - delineador de labios - cardigan.webp",
+    "tone": "Cardigan",
+    "toneImage": "/catalogo-img/Girly/labios/girly - delineador de labios - cardigan.webp",
+    "lunaRecommends": false,
+    "isNew": true,
+    "addedAt": "2027-01-02",
+    "isBestseller": false,
+    "hidden": false
   }
 ]
